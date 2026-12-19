@@ -53,8 +53,9 @@ def default_judge(question, context):
 
 
 class World:
-    def __init__(self, judge=default_judge):
+    def __init__(self, judge=default_judge, chat=lambda prompt: "This is a fake chat answer."):
         self.judge = judge
+        self.chat = chat  # only for the agent's chat(), gets the whole prompt as text
         self.queries = []
         self.selector_calls = 0
         self.selector_hints = []
@@ -80,7 +81,7 @@ class FakeTokenizer:
         self.pending = []
 
     def apply_chat_template(self, msgs, add_generation_prompt=True, tokenize=False):
-        return msgs[0]["content"] + "\n<<USER>>\n" + msgs[1]["content"]
+        return "\n<<USER>>\n".join(m["content"] for m in msgs)
 
     def __call__(self, prompts, **kw):
         self.pending = list(prompts)
@@ -116,6 +117,8 @@ def install_world(s2g, world):
             world.selector_calls += 1
             world.selector_hints.append(re.search(r"MISSING FACTS TO FILL:\n(.*?)\n\n", prompt, re.S).group(1))
             return '{"evidence_global_ids": [1, 2]}'
+        if not prompt.startswith((s2g.force_answer_prompt, s2g.TRIVIAQA_FORCE_ANSWER_PROMPT)):
+            return world.chat(prompt)
         world.answer_calls += 1
         world.answer_prompts.append(prompt)
         return "Answer: Chris Columbus Rationale: it says so"
