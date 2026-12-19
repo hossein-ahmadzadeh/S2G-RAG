@@ -28,7 +28,7 @@ def insufficient(*gaps):
 def mixed_judge(question, context):
     """Questions stop at different turns, so the batches get smaller."""
     rounds = int(question[-2])
-    return insufficient(GAP) if context.count("EVIDENCE:") < 3 * rounds else '{"sufficient": true}'
+    return insufficient(GAP) if context.count("EVIDENCE:") < rounds else '{"sufficient": true}'
 
 
 JUDGES = {

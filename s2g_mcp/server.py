@@ -67,7 +67,8 @@ def _batcher(models, **settings):
     with _batchers_lock:
         if key not in _batchers:
             fns = {name: getattr(models, name) for name in ("extract_evidence", "judge", "answer", "chat")}
-            _batchers[key] = MicroBatcher(fns, models.gpu_lock, **settings)
+            _batchers[key] = MicroBatcher(fns, models.gpu_lock, log_extra=lambda: {"peak_gib": models.peak_gib()},
+                                           **settings)
         return _batchers[key]
 
 
