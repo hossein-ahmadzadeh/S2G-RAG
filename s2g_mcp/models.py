@@ -1,6 +1,6 @@
 """The models behind the tools. load_all() gives one Models object with the authors' functions inside.
 
-The GPU functions (extract_evidence, judge, answer) take a list of items and return one result per item, in
+The GPU functions (extract_evidence, judge, answer, chat) take a list of items and return one result per item, in
 the same order. They are not safe to run at the same time, so the caller must hold gpu_lock.
 """
 
@@ -23,12 +23,13 @@ class BadInput(ValueError):
 
 class Models:
     def __init__(self, s2g, dataset):
-        from variant_runner import _RecordingTokenizer  # keeps the judge's raw text
+        from variant_runner import _oom_safe, _RecordingTokenizer  # the second one keeps the judge's raw text
 
         self.s2g = s2g  # the authors' inference_bm25 module with models, searcher and corpus loaded
         self.dataset = dataset
         self._recording_tokenizer = _RecordingTokenizer
-        self.gpu_lock = threading.Lock()  # judge, extract_evidence and answer share the two GPUs
+        self._oom_safe = _oom_safe
+        self.gpu_lock = threading.Lock()  # all GPU functions share the two GPUs
         self.search_lock = threading.Lock()
         # A3 adds "e5" and "hybrid" here: fn(query, k, exclude) -> page ids, best first
         self.search_modes = {"bm25": self._bm25}
@@ -94,6 +95,30 @@ class Models:
             do_sample=False,
         )
         return [Answer(answer=self.s2g.extract_final_answer_and_rationale(o, "OEQ")[0], raw_output=o) for o in outputs]
+
+    def chat(self, items):
+        """Free text from the reasoner, greedy, for the agent (A4). Not an MCP tool.
+        Items: {"messages": [{"role": str, "content": str}], "max_new_tokens": int}, all with the same limit."""
+        import torch
+
+        s2g = self.s2g
+        prompts = [s2g.tokenizer.apply_chat_template(item["messages"], add_generation_prompt=True, tokenize=False)
+                   for item in items]
+
+        def call(indices):  # the same steps as call_reasoner_batch, which only takes one system and one user text
+            inputs = s2g.tokenizer([prompts[i] for i in indices], padding=True, truncation=True,
+                                   return_tensors="pt").to(s2g.accelerator.device)
+            with torch.no_grad():
+                out = s2g.model.generate(input_ids=inputs["input_ids"], attention_mask=inputs["attention_mask"],
+                                         max_new_tokens=items[0]["max_new_tokens"],
+                                         eos_token_id=s2g.tokenizer.eos_token_id, do_sample=False)
+            texts = s2g.tokenizer.batch_decode(out[:, inputs["input_ids"].shape[1]:], skip_special_tokens=True)
+            return [t.strip() for t in texts]
+
+        def on_retry(action, n_prompts, error):
+            print(f"[s2g_mcp] out of GPU memory in chat ({n_prompts} prompts) -> {action}", flush=True)
+
+        return self._oom_safe(call, len(items), on_retry)
 
 
 # --------------------------------------------------------------------------- loading

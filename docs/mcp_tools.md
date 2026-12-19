@@ -2,7 +2,7 @@
 
 Version 1 draft, 19 Dec 2026. Owner: Hossein (A1). For Anahita (A2), Sina (A3), Alessandro (A4), Giampiero (A5).
 
-This page fixes the names, inputs and outputs of the server, so you can write your part before the server is finished. The four tools already run with fake models, see [Running the server](#running-the-server). Not built yet: batches, strict mode, timings, the resource, the prompt and `chat`. If something here does not work for you, tell Hossein before you code around it.
+This page fixes the names, inputs and outputs of the server, so you can write your part before the server is finished. Everything on this page already runs with fake models, see [Running the server](#running-the-server). It is not tested on a GPU yet, and the `e5` and `hybrid` search modes come with A3. If something here does not work for you, tell Hossein before you code around it.
 
 ## What to check for your part
 
@@ -199,7 +199,9 @@ await c.call_tool("judge", args, meta={
 - The server waits until all `size` calls of one tool and group have arrived, then runs them in `pos` order.
 - Run the 8 questions in step: all judge calls first, then search and extract for the questions that need more, then answer for the finished ones. Only then do you know `size`, because it gets smaller when questions finish.
 - Keep the order of the questions inside the batch, and take the batches as in Task 1: questions 1 to 8, 9 to 16, and so on.
-- If a call is missing, the whole group gets an error after a time limit.
+- If a call is missing, the whole group gets an error after 60 seconds (`--group_timeout`). A wrong size or a repeated place gives an error at once.
+- Start the server with `--batch_mode strict`. Then every `judge`, `extract_evidence` and `answer` call needs these three values. The other batch modes ignore them.
+- `strict_loop` in `s2g_team/tests/test_mcp_server.py` is a small working example. With fake models it makes the same batches as the runner.
 - `search` ignores this data, because it does not use the GPU.
 
 ## Timings (A2, A5)
@@ -215,6 +217,12 @@ Every successful result has these values in `r.meta`:
 Overhead per call = client time - `wait_ms` - `compute_ms`. For GPU time per question, divide `compute_ms` by `batch_size`, or a batch of 8 is counted 8 times.
 
 You can also send `"s2g/qid"` in `meta`. The server writes it in its log, so you can match the log with your traces.
+
+With `--batch_log FILE` the server adds one JSON line per batch to a file. Search calls are in it too. Giampiero, tell Hossein if you need another field.
+
+```json
+{"tool": "judge", "batch_size": 2, "compute_ms": 812.4, "wait_ms": [30.1, 12.7], "qid": ["q1", "q2"], "group": null, "error": null, "time": 1797706983.12}
+```
 
 ## Adding a search mode (A3)
 
@@ -239,10 +247,14 @@ def search_e5(query: str, k: int, exclude: list[str]) -> list[str]:
 **How the agent gets its model (default).** The agent uses the same Llama-3-8B as the server, and the two T4s have no room for a second copy. So the agent runs in the same Python process as the server, with the in-memory client. Hossein gives you this function:
 
 ```python
-text = await chat(messages, max_new_tokens=256)   # uses the loaded Llama-3-8B, greedy
+from mcp import Client
+from s2g_mcp.server import build_server, chat
+
+async with Client(build_server()) as c:                   # the server must run in this process
+    text = await chat(messages, max_new_tokens=256)       # uses the loaded Llama-3-8B, greedy
 ```
 
-It uses the same GPU lock as the tools and it is not an MCP tool. The function is not built yet. Until then, use a fake `chat` that returns fixed text.
+It waits in the same line as the tools, so the GPU never does two things at once, and it is not an MCP tool. With the fake models it always returns the same text.
 
 You do not have to do anything to choose this. If you want another way, tell Hossein before 22 Dec.
 
@@ -256,8 +268,11 @@ You do not have to do anything to choose this. If you want another way, tell Hos
 | `--port` | port for `http` | 8000 |
 | `--judge_dir` | folder of a LoRA adapter | the released judge |
 | `--platform` | runner switches for the GPU | chosen from the GPU, `--fp16 --t4x2` on 2 T4 |
-| batch mode, not built yet | `off`, `normal` (8 calls or 30 ms), `strict` | `normal` |
+| `--batch_mode` | `off`, `normal` (8 calls or 30 ms), `strict` | `normal` |
+| `--max_batch`, `--max_wait_ms` | size and longest wait of a batch | 8, 30 |
+| `--group_timeout` | seconds to wait for a full strict group | 60 |
+| `--batch_log` | JSONL file for the batch log | none |
 
-For in-memory, pass the first two and `judge_dir` to `build_server`, for example `build_server(dataset="triviaqa")`. Until the batcher is built, every GPU call runs alone.
+For in-memory, pass the same settings to `build_server`, for example `build_server(dataset="triviaqa", batch_mode="strict")`. Transport and port are not needed there, and the timeout is called `group_timeout_s`.
 
 With `stub` you can test your code on a laptop without GPU, Java or the index. The fake answers are not real results.
