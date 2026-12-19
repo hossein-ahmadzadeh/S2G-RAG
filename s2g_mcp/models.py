@@ -23,12 +23,13 @@ class BadInput(ValueError):
 
 class Models:
     def __init__(self, s2g, dataset):
-        from variant_runner import _oom_safe, _RecordingTokenizer  # the second one keeps the judge's raw text
+        from variant_runner import _cuda, _oom_safe, _RecordingTokenizer  # the second one keeps the judge's raw text
 
         self.s2g = s2g  # the authors' inference_bm25 module with models, searcher and corpus loaded
         self.dataset = dataset
         self._recording_tokenizer = _RecordingTokenizer
         self._oom_safe = _oom_safe
+        self._cuda = _cuda
         self.gpu_lock = threading.Lock()  # all GPU functions share the two GPUs
         self.search_lock = threading.Lock()
         # A3 adds "e5" and "hybrid" here: fn(query, k, exclude) -> page ids, best first
@@ -54,6 +55,11 @@ class Models:
         self.check_page_ids([page_id])
         doc = self.s2g.corpus[page_id]
         return Page(id=page_id, title=doc.get("title") or "", text=doc.get("text") or "")
+
+    def peak_gib(self):
+        """Highest GPU memory since the start, per GPU, measured as in the runner. Empty on CPU."""
+        cuda = self._cuda()
+        return [round(cuda.max_memory_allocated(d) / 2**30, 2) for d in range(cuda.device_count())] if cuda else []
 
     # ----------------------------------------------------------------------- GPU, in batches
     def extract_evidence(self, items):

@@ -4,9 +4,10 @@
 """
 
 import asyncio
+import inspect
 import json
 import os
-import random
+import re
 import socket
 import subprocess
 import sys
@@ -18,11 +19,14 @@ import pytest
 pytest.importorskip("mcp.server.mcpserver")  # needs mcp version 2
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
+sys.path.insert(0, os.path.join(REPO, "s2g_team"))
 SERVER = os.path.join(REPO, "s2g_mcp", "server.py")
 
 from mcp import Client, StdioServerParameters  # noqa: E402
 
+from mcp_check import check_batch, strict_loop  # noqa: E402
 from s2g_mcp import models  # noqa: E402
+from s2g_mcp import server as server_module  # noqa: E402
 from s2g_mcp.fakes import World, default_judge, install_world  # noqa: E402
 from s2g_mcp.server import build_server, chat  # noqa: E402
 
@@ -64,7 +68,8 @@ def test_http():
     with socket.socket() as s:
         s.bind(("127.0.0.1", 0))
         port = s.getsockname()[1]
-    p = subprocess.Popen([sys.executable, SERVER, "--transport", "http", "--port", str(port)],
+    p = subprocess.Popen([sys.executable, SERVER, "--transport", "http", "--port", str(port),
+                          "--max_wait_ms", "300"],
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for _ in range(300):
@@ -74,7 +79,9 @@ def test_http():
                 break
             except OSError:
                 time.sleep(0.1)
-        asyncio.run(use_every_tool(f"http://127.0.0.1:{port}/mcp"))
+        url = f"http://127.0.0.1:{port}/mcp"
+        asyncio.run(use_every_tool(url))
+        assert asyncio.run(check_batch(url))["batch_sizes"] == [8] * 8  # 8 clients share one batch
     finally:
         p.terminate()
         p.wait()
@@ -133,6 +140,36 @@ def test_clients_share_the_models_and_gpu_calls_never_overlap(monkeypatch):
     results = asyncio.run(main())
     assert not any(r.is_error for rs in results for r in rs)
     assert loads == ["hotpotqa"] and most[0] == 1
+
+
+def test_a_failed_batch_reaches_all_callers():
+    async def main():
+        async with Client(build_server(max_wait_ms=2000)) as c:
+            m = models.load_all().s2g
+            works, m.gate_model.generate = m.gate_model.generate, lambda *a, **k: 1 / 0
+            rs = await asyncio.gather(*[c.call_tool("judge", {"question": f"q{i}"}) for i in range(8)])
+            assert all(r.is_error and "ZeroDivisionError" in r.content[0].text for r in rs)
+            m.gate_model.generate = works
+            assert not (await c.call_tool("judge", {"question": "q"})).is_error
+    asyncio.run(main())
+
+
+def test_command_line_settings_reach_the_server(monkeypatch):
+    class Server:
+        def run(self, *args, **kwargs):
+            ran.append((args, kwargs))
+    ran, built = [], []
+    signature = inspect.signature(build_server)
+    monkeypatch.setattr(server_module, "build_server",
+                        lambda *a, **k: built.append(signature.bind(*a, **k).arguments) or Server())
+    monkeypatch.setattr(sys, "argv", "server.py --backend real --dataset triviaqa --judge_dir J --platform=--fp16 "
+                        "--batch_mode strict --max_batch 4 --max_wait_ms 5 --group_timeout 7 --batch_log L "
+                        "--transport http --port 9".split())
+    server_module.main()
+    assert built == [{"backend": "real", "dataset": "triviaqa", "judge_dir": "J", "platform": "--fp16",
+                      "batch_mode": "strict", "max_batch": 4, "max_wait_ms": 5.0, "group_timeout_s": 7.0,
+                      "batch_log": "L"}]
+    assert ran == [(("streamable-http",), {"host": "127.0.0.1", "port": 9})]
 
 
 # --------------------------------------------------------------------------- resource, prompt, timings
@@ -198,49 +235,11 @@ def record_batches(s2g):
     return batches
 
 
-async def strict_loop(c, s2g, questions, batch, max_turns=4):
-    """One runner batch in step. The calls of a batch are sent in a random order on purpose."""
-    async def together(tool, turn, args):
-        async def one(pos, a):
-            r = await c.call_tool(tool, a, meta={"s2g/group": f"b{batch}-t{turn}", "s2g/size": len(args), "s2g/pos": pos})
-            assert not r.is_error, r.content[0].text
-            return pos, r.structured_content
-        calls = [one(pos, a) for pos, a in enumerate(args)]
-        random.Random(turn).shuffle(calls)
-        return [r for _, r in sorted(await asyncio.gather(*calls), key=lambda x: x[0])]
-
-    state = [{"q": q, "evidence": "", "seen": [], "task": f"Question: {q}\nContext:\n"} for q in questions]
-    active = state
-    for turn in range(max_turns + 1):
-        more, done = [], []
-        for s, v in zip(active, await together("judge", turn, [{"question": s["q"], "evidence": s["evidence"]}
-                                                               for s in active])):
-            enough, s["gaps"] = v["sufficient"], v["gap_items"]
-            if s2g.should_force_first_retrieval(turn, s["evidence"], enough):
-                enough, s["gaps"] = False, []
-            (done if enough or turn == max_turns else more).append(s)
-        for s in more:
-            s["query"] = s2g.build_query_from_missing(s["q"], s["gaps"], dataset_name="hotpotqa")
-            r = await c.call_tool("search", {"query": s["query"], "exclude": s["seen"]})
-            s["ids"] = [p["id"] for p in r.structured_content["pages"]]
-            s["seen"] = s["seen"] + s["ids"]
-        for s, e in zip(more, await together("extract_evidence", turn, [
-                {"question": s["q"], "page_ids": s["ids"], "gap_items": s["gaps"]} for s in more])):
-            s["evidence"] = s2g.append_evidence_context(s["evidence"], e["evidence"])
-            s["task"] = s2g.update_task_with_evidence(s["task"], s["query"], e["evidence"])
-        for s, a in zip(done, await together("answer", turn, [{"task_content": s["task"]} for s in done])):
-            s["answer"] = s2g.normalize_answer(a["answer"])
-        active = more
-        if not active:
-            break
-    return [s["answer"] for s in state]
-
-
 def test_strict_mode_makes_the_same_batches_as_the_runner():
     questions = [f"Who directed film number {i}?" for i in range(11)]  # batches of 8 and 3, questions stop at
     def judge(q, c):                                                   # different turns, so batches get smaller
         rounds = int(q.split()[-1][:-1]) % 5
-        return default_judge(q, "") if c.count("EVIDENCE:") < 6 * rounds else '{"sufficient": true}'
+        return default_judge(q, "") if c.count("EVIDENCE:") < rounds else '{"sufficient": true}'
     theirs = models.load_stub(world=World(judge))
     want, answers = record_batches(theirs.s2g), {}
     for i in (0, 8):
@@ -256,10 +255,45 @@ def test_strict_mode_makes_the_same_batches_as_the_runner():
             got = record_batches(s2g)
             out = []
             for b, i in enumerate((0, 8)):
-                out += await strict_loop(c, s2g, questions[i:i + 8], b)
+                out += [s["answer"] for s in await strict_loop(c, s2g, questions[i:i + 8], b)]
+            got = list(got)  # without the calls below
             r = await c.call_tool("judge", {"question": "q"})
             assert r.is_error and "strict mode needs s2g/group" in r.content[0].text
+            assert await chat([{"role": "user", "content": "hi"}])  # chat needs no group
             return got, out
     got, out = asyncio.run(main())
     assert got == want and out == [answers[q] for q in questions]
     assert len({len(prompts) for _, prompts in want}) > 4  # many batch sizes were really used
+
+
+# --------------------------------------------------------------------------- the client loop that the team copies
+@pytest.mark.parametrize("dataset", ["hotpotqa", "triviaqa"])
+def test_client_loop_of_the_contract_equals_the_runner(dataset):
+    text = open(os.path.join(REPO, "docs", "mcp_tools.md"), encoding="utf-8").read()
+    code = [b for b in re.findall(r"```python\n(.*?)```", text, re.S) if "async def s2g_loop" in b][0]
+    gaps = [{"target": f"T{i}", "slot": "s"} for i in range(4)]
+
+    def judge(q, c):
+        return json.dumps({"sufficient": c.count("EVIDENCE:") >= 2, "gap_items": gaps})
+    theirs, ours = World(judge), World(judge)
+    q = "Who directed film number 1?"
+    s2g = models.load_stub(dataset, theirs).s2g
+    row = s2g.main_batch([f"Question: {q}\nContext:\n"], "OEQ", ["x"], [["x"]], [["x"]], None, 4, dataset, False, 6,
+                         True, [q], False)[-1]
+
+    async def main():
+        async with Client(build_server(dataset=dataset)) as c:
+            install_world(models.load_all("stub", dataset).s2g, ours)
+            names = {}
+            exec(code, names)
+            return await names["s2g_loop"](c, q, dataset)
+    assert s2g.normalize_answer(asyncio.run(main())) == row["Reasoner Answer"]
+    assert ours.queries == theirs.queries and len(ours.queries) == 2
+    assert ours.selector_hints == theirs.selector_hints and ours.answer_prompts == theirs.answer_prompts
+
+
+def test_check_script_runs_with_the_stub(tmp_path):
+    p = subprocess.run([sys.executable, os.path.join(REPO, "s2g_team", "mcp_check.py"), "--out", str(tmp_path),
+                        "--questions", "0", "--port", "18732"], capture_output=True, text=True, encoding="utf-8")
+    report = json.load(open(tmp_path / "check.json", encoding="utf-8"))
+    assert p.returncode == 0 and report["ok"] and set(report["checks"]) == {"tools", "batch", "chat"}

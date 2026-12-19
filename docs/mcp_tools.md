@@ -201,7 +201,7 @@ await c.call_tool("judge", args, meta={
 - Keep the order of the questions inside the batch, and take the batches as in Task 1: questions 1 to 8, 9 to 16, and so on.
 - If a call is missing, the whole group gets an error after 60 seconds (`--group_timeout`). A wrong size or a repeated place gives an error at once.
 - Start the server with `--batch_mode strict`. Then every `judge`, `extract_evidence` and `answer` call needs these three values. The other batch modes ignore them.
-- `strict_loop` in `s2g_team/tests/test_mcp_server.py` is a small working example. With fake models it makes the same batches as the runner.
+- `strict_loop` in `s2g_team/mcp_check.py` is a small working example. With fake models it makes the same batches as the runner.
 - `search` ignores this data, because it does not use the GPU.
 
 ## Timings (A2, A5)
@@ -218,10 +218,10 @@ Overhead per call = client time - `wait_ms` - `compute_ms`. For GPU time per que
 
 You can also send `"s2g/qid"` in `meta`. The server writes it in its log, so you can match the log with your traces.
 
-With `--batch_log FILE` the server adds one JSON line per batch to a file. Search calls are in it too. Giampiero, tell Hossein if you need another field.
+By default the log goes to stderr. With `--batch_log FILE` the server writes it to a file instead, one JSON line per batch. Search calls are in it too. `peak_gib` is the highest GPU memory since the server started, one value per GPU. Giampiero, tell Hossein if you need another field.
 
 ```json
-{"tool": "judge", "batch_size": 2, "compute_ms": 812.4, "wait_ms": [30.1, 12.7], "qid": ["q1", "q2"], "group": null, "error": null, "time": 1797706983.12}
+{"tool": "judge", "batch_size": 2, "compute_ms": 812.4, "wait_ms": [30.1, 12.7], "qid": ["q1", "q2"], "group": null, "error": null, "time": 1797706983.12, "peak_gib": [12.5, 12.7]}
 ```
 
 ## Adding a search mode (A3)

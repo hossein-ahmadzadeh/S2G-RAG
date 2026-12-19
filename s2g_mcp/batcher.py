@@ -44,15 +44,17 @@ class _Call:
 
 
 class MicroBatcher:
-    def __init__(self, fns, lock, mode="normal", max_batch=8, max_wait_ms=30, group_timeout_s=60, log_path=None):
-        """fns: tool name -> function(list of items) -> list of results. lock: held while a batch runs."""
+    def __init__(self, fns, lock, mode="normal", max_batch=8, max_wait_ms=30, group_timeout_s=60, log_path=None,
+                 log_extra=dict):
+        """fns: tool name -> function(list of items) -> list of results. lock: held while a batch runs.
+        log_extra: function that returns more fields for each log line."""
         if mode not in MODES:
             raise ValueError(f"batch mode must be one of {', '.join(MODES)}, not '{mode}'")
         self.fns, self.lock, self.mode = fns, lock, mode
         self.max_batch = 1 if mode == "off" else max_batch
         self.max_wait = 0 if mode == "off" else max_wait_ms / 1000
         self.group_timeout = group_timeout_s
-        self.log_path, self._log_lock = log_path, threading.Lock()
+        self.log_path, self.log_extra, self._log_lock = log_path, log_extra, threading.Lock()
         self._queues = {}  # (tool, key) -> calls that wait, oldest first
         self._wake = threading.Condition()
         threading.Thread(target=self._work, name="s2g-batcher", daemon=True).start()
@@ -153,9 +155,10 @@ class MicroBatcher:
     def write_log(self, record):
         """One JSON line per batch. The server also calls this for search."""
         try:
-            line = json.dumps(record, ensure_ascii=False)
-            log.info("batch %s", line)
-            if self.log_path:
+            line = json.dumps({**record, **self.log_extra()}, ensure_ascii=False)
+            if not self.log_path:
+                log.info("batch %s", line)
+            else:
                 with self._log_lock, open(self.log_path, "a", encoding="utf-8") as f:
                     f.write(line + "\n")
         except Exception:
