@@ -1,13 +1,16 @@
 """The models behind the tools. load_all() gives one Models object with the authors' functions inside.
 
 The GPU functions (extract_evidence, judge, answer) take a list of items and return one result per item, in
-the same order. They are not safe to run at the same time: the batcher runs them one by one.
+the same order. They are not safe to run at the same time, so the caller must hold gpu_lock.
 """
 
+import contextlib
 import importlib.util
 import os
+import shlex
 import sys
 import threading
+import types
 
 from s2g_mcp.schemas import Answer, Evidence, Gap, Page, Verdict
 
@@ -25,6 +28,8 @@ class Models:
         self.s2g = s2g  # the authors' inference_bm25 module with models, searcher and corpus loaded
         self.dataset = dataset
         self._recording_tokenizer = _RecordingTokenizer
+        self.gpu_lock = threading.Lock()  # judge, extract_evidence and answer share the two GPUs
+        self.search_lock = threading.Lock()
         # A3 adds "e5" and "hybrid" here: fn(query, k, exclude) -> page ids, best first
         self.search_modes = {"bm25": self._bm25}
 
@@ -115,20 +120,74 @@ def load_stub(dataset="hotpotqa", world=None):
     return Models(s2g, s2g.infer_dataset_name(dataset))
 
 
-def load_real(dataset="hotpotqa"):
-    raise NotImplementedError("the real backend is not built yet (Step 5), use backend='stub'")
+def _platform_flags():
+    """The runner switches for this machine, as in the Kaggle notebook (Task 1: --fp16 --t4x2)."""
+    import torch
+
+    gpus = range(torch.cuda.device_count())
+    if not gpus:
+        raise RuntimeError("the real backend needs a GPU, use backend='stub' on a laptop")
+    if len(gpus) >= 2 and all("T4" in torch.cuda.get_device_name(i) for i in gpus):
+        return ["--fp16", "--t4x2"]  # the memory caps 6GiB and 12GiB are the runner's defaults
+    if min(torch.cuda.get_device_capability(i) for i in gpus) < (8, 0):
+        return ["--fp16"]  # no native bf16
+    return []
+
+
+def load_real(dataset="hotpotqa", judge_dir="", platform="auto"):
+    """The real models, loaded by the authors' code with the runner's patches, so they sit as in Task 1.
+
+    Needs LLAMA_PATH, SUFF_BASE_PATH and the BM25 index, like the runner. judge_dir is the judge's LoRA
+    folder; "" means SUFF_LORA_PATH, or the released LoraCheckpoint if that is not set either.
+    """
+    if getattr(sys.modules.get("pyserini"), "_is_stub", False):
+        raise RuntimeError("the stub backend was used in this process, start a new one for the real backend")
+    missing = [name for name in ("LLAMA_PATH", "SUFF_BASE_PATH") if not os.getenv(name)]
+    if missing:
+        raise RuntimeError(f"not set: {', '.join(missing)}")
+    judge_dir = os.path.abspath(judge_dir or os.getenv("SUFF_LORA_PATH") or os.path.join(REPO_ROOT, "LoraCheckpoint"))
+    if not os.path.isfile(os.path.join(judge_dir, "adapter_config.json")):
+        raise FileNotFoundError(f"no LoRA adapter in {judge_dir}")
+    os.environ["SUFF_LORA_PATH"] = judge_dir
+    os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"  # as in the authors' main()
+
+    s2g = _authors_module()
+    dataset = s2g.infer_dataset_name(dataset)
+    import variant_runner
+
+    argv = _platform_flags() if platform == "auto" else shlex.split(platform)
+    flags, unknown = variant_runner.parse_flags(argv)
+    if unknown:
+        raise ValueError(f"unknown platform switches: {unknown}")
+    state = variant_runner.apply_patches(s2g, flags)
+
+    s2g.accelerator = s2g.Accelerator()
+    with contextlib.chdir(REPO_ROOT):  # the index paths are relative to the repo
+        s2g.corpus, s2g.searcher = s2g.load_corpus_and_searcher(dataset)
+    s2g.tokenizer, s2g.model, s2g.gate_tokenizer, s2g.gate_model = \
+        s2g.load_reasoner_and_gate(types.SimpleNamespace(gpt=False))
+    if not state["models"]["judge"]["has_lora"] and not flags.no_sft:
+        raise RuntimeError(f"the judge has no LoRA, expected {judge_dir}")
+    print(f"[s2g_mcp] loaded: dataset={dataset} pages={len(s2g.corpus)} judge_dir={judge_dir} switches={argv}",
+          flush=True)
+    return Models(s2g, dataset)
 
 
 _loaded = {}
 _load_lock = threading.Lock()
 
 
-def load_all(backend="stub", dataset="hotpotqa"):
+def load_all(backend="stub", dataset="hotpotqa", judge_dir="", platform="auto"):
     """Load once per process and share it: in-memory clients start the server's lifespan again each time."""
-    loaders = {"stub": load_stub, "real": load_real}
-    if backend not in loaders:
+    if backend not in ("stub", "real"):
         raise ValueError(f"backend must be stub or real, not '{backend}'")
+    key = (backend, dataset) if backend == "stub" else (backend, dataset, judge_dir, platform)
     with _load_lock:
-        if (backend, dataset) not in _loaded:
-            _loaded[backend, dataset] = loaders[backend](dataset)
-        return _loaded[backend, dataset]
+        if key not in _loaded:
+            if backend == "stub":
+                _loaded[key] = load_stub(dataset)
+            elif any(k[0] == "real" for k in _loaded):
+                raise RuntimeError("the real models are already loaded with other settings, start a new process")
+            else:
+                _loaded[key] = load_real(dataset, judge_dir, platform)
+        return _loaded[key]

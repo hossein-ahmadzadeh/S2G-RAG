@@ -2,7 +2,7 @@
 
 Version 1 draft, 19 Dec 2026. Owner: Hossein (A1). For Anahita (A2), Sina (A3), Alessandro (A4), Giampiero (A5).
 
-This page fixes the names, inputs and outputs of the server, so you can write your part before the server is finished. The server itself is not built yet. If something here does not work for you, tell Hossein before you code around it.
+This page fixes the names, inputs and outputs of the server, so you can write your part before the server is finished. The four tools already run with fake models, see [Running the server](#running-the-server). Not built yet: batches, strict mode, timings, the resource, the prompt and `chat`. If something here does not work for you, tell Hossein before you code around it.
 
 ## What to check for your part
 
@@ -114,8 +114,9 @@ Bad input (for example `k = "six"`), an unknown page id, a search mode that is n
 
 ```python
 from mcp import Client, StdioServerParameters
+from s2g_mcp.server import build_server          # run from the repo root
 
-Client(server)                                   # in-memory, same Python process
+Client(build_server())                           # in-memory, same Python process
 Client(StdioServerParameters(command="python", args=["s2g_mcp/server.py"]))   # stdio
 Client("http://127.0.0.1:8000/mcp")              # streamable HTTP
 
@@ -126,7 +127,26 @@ async with Client(target) as c:
 
 **Several clients:** with HTTP, all clients share one server and one set of models. With in-memory and stdio, every new client starts the server again. So open one client and share it between your coroutines, because parallel calls on one client work.
 
-Install with `pip install -r s2g_mcp/requirements.txt`.
+## Running the server
+
+Run these from the repo root.
+
+```bash
+pip install -r s2g_mcp/requirements.txt
+pip install torch pandas scikit-learn            # only on a laptop, the CPU version is enough
+
+python s2g_mcp/server.py                         # stdio, fake models
+python s2g_mcp/server.py --transport http        # http://127.0.0.1:8000/mcp
+npx -y @modelcontextprotocol/inspector --cli python s2g_mcp/server.py --method tools/list
+```
+
+With stdio the server waits for a client and prints nothing, so this is normal. Usually your client starts it.
+
+The real models need a GPU, the BM25 index, and `LLAMA_PATH` and `SUFF_BASE_PATH` as for the runner. They are not tested on a GPU yet.
+
+```bash
+python s2g_mcp/server.py --backend real --transport http
+```
 
 ## Client loop (A2)
 
@@ -230,10 +250,14 @@ You do not have to do anything to choose this. If you want another way, tell Hos
 
 | Setting | Values | Default |
 |---|---|---|
-| dataset | `hotpotqa`, `2wikimultihopqa`, `triviaqa` | `hotpotqa` |
-| backend | `stub` (fake models, CPU), `real` | `stub` |
-| transport | `stdio`, `http` | `stdio` |
-| batch mode | `off`, `normal` (8 calls or 30 ms), `strict` | `normal` |
-| judge folder | path of a LoRA adapter | the released judge |
+| `--dataset` | `hotpotqa`, `2wikimultihopqa`, `triviaqa` | `hotpotqa` |
+| `--backend` | `stub` (fake models, CPU), `real` | `stub` |
+| `--transport` | `stdio`, `http` | `stdio` |
+| `--port` | port for `http` | 8000 |
+| `--judge_dir` | folder of a LoRA adapter | the released judge |
+| `--platform` | runner switches for the GPU | chosen from the GPU, `--fp16 --t4x2` on 2 T4 |
+| batch mode, not built yet | `off`, `normal` (8 calls or 30 ms), `strict` | `normal` |
+
+For in-memory, pass the first two and `judge_dir` to `build_server`, for example `build_server(dataset="triviaqa")`. Until the batcher is built, every GPU call runs alone.
 
 With `stub` you can test your code on a laptop without GPU, Java or the index. The fake answers are not real results.

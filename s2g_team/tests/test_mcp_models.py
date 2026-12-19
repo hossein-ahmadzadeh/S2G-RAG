@@ -13,6 +13,7 @@ pytest.importorskip("pydantic")
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
 
+from s2g_mcp import models  # noqa: E402
 from s2g_mcp.fakes import GAP, World, default_judge  # noqa: E402
 from s2g_mcp.models import BadInput, load_all, load_stub  # noqa: E402
 from s2g_mcp.schemas import Gap  # noqa: E402
@@ -141,9 +142,49 @@ def test_answer():
 def test_load_all_loads_once_per_process():
     assert load_all() is load_all("stub", "hotpotqa")
     assert load_all("stub", "triviaqa") is not load_all()
-    with pytest.raises(NotImplementedError):
-        load_all("real")
     with pytest.raises(ValueError):
         load_all("gpu")
     with pytest.raises(ValueError):
         load_all("stub", "nq")
+
+
+# --------------------------------------------------------------------------- real backend, only what a CPU can check
+def test_real_backend_stops_early_with_a_clear_message(monkeypatch, tmp_path):
+    load_stub()
+    with pytest.raises(RuntimeError, match="start a new one"):  # the stub replaced pyserini in this process
+        load_all("real")
+    monkeypatch.delitem(sys.modules, "pyserini")
+    monkeypatch.delenv("LLAMA_PATH", raising=False)
+    monkeypatch.setenv("SUFF_BASE_PATH", "x")
+    with pytest.raises(RuntimeError, match="not set: LLAMA_PATH$"):
+        load_all("real")
+    monkeypatch.setenv("LLAMA_PATH", "x")
+    with pytest.raises(FileNotFoundError, match="no LoRA adapter"):
+        load_all("real", judge_dir=str(tmp_path))
+
+
+def test_real_models_load_only_once(monkeypatch):
+    calls = []
+    monkeypatch.setattr(models, "_loaded", {})
+    monkeypatch.setattr(models, "load_real", lambda *a: calls.append(a) or object())
+    assert load_all("real", judge_dir="a") is load_all("real", judge_dir="a") and len(calls) == 1
+    with pytest.raises(RuntimeError, match="already loaded"):
+        load_all("real", judge_dir="b")
+
+
+@pytest.mark.parametrize("names, capability, want", [
+    (["Tesla T4", "Tesla T4"], (7, 5), ["--fp16", "--t4x2"]),
+    (["Tesla T4"], (7, 5), ["--fp16"]),
+    (["NVIDIA L4"], (8, 9), []),
+])
+def test_platform_flags(monkeypatch, names, capability, want):
+    monkeypatch.setattr("torch.cuda.device_count", lambda: len(names))
+    monkeypatch.setattr("torch.cuda.get_device_name", lambda i: names[i])
+    monkeypatch.setattr("torch.cuda.get_device_capability", lambda i: capability)
+    assert models._platform_flags() == want
+
+
+def test_platform_flags_need_a_gpu(monkeypatch):
+    monkeypatch.setattr("torch.cuda.device_count", lambda: 0)
+    with pytest.raises(RuntimeError, match="needs a GPU"):
+        models._platform_flags()
