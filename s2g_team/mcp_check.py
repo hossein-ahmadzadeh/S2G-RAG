@@ -11,6 +11,7 @@
 
 import argparse
 import asyncio
+import contextlib
 import gzip
 import json
 import logging
@@ -150,7 +151,8 @@ def load_reference(folder, n):
         last = rows.sort_values("Turn").iloc[-1]
         task = last["Reasoner Task Content"]
         refs.append({"id": last["ID"], "q": task[len("Question: "):task.index("\nContext:\n")], "task": task,
-                     "turns": int(last["Turn"]), "answer": str(last["Reasoner Answer"]), "judge_raw": []})
+                     "turns": int(last["Turn"]), "answer": str(last["Reasoner Answer"]), "gold": last["Gold Answer"],
+                     "judge_raw": []})
     by_question = {r["q"]: r for r in refs}
     with gzip.open(os.path.join(folder, "judge_log.jsonl.gz"), "rt", encoding="utf-8") as f:
         for line in f:
@@ -173,14 +175,34 @@ async def check_parity(c, s2g, refs, batch_size=8):
             for key in same:
                 same[key] += equal[key]
             if not all(equal.values()):
-                different.append({"id": r["id"], "equal": equal, "answers": [o["answer"], r["answer"]],
-                                  "turns": [o["turns"], r["turns"]]})
+                different.append({"id": r["id"], "equal": equal,  # in every list: ours first, then the runner
+                                  "answers": [o["answer"], r["answer"]], "turns": [o["turns"], r["turns"]],
+                                  "judge_raw": [{"turn": t + 1, "texts": [x, y]} for t, (x, y)
+                                                in enumerate(zip(o["judge_raw"], r["judge_raw"])) if x != y]})
         print(f"[mcp_check] parity batch {b + 1}: {seconds[-1]} s, same so far {same} of {i + len(batch)}", flush=True)
     return {"ok": all(v == len(refs) for v in same.values()), "questions": len(refs), "same": same,
             "seconds_per_batch": seconds, "different": different}
 
 
 # --------------------------------------------------------------------------- main
+@contextlib.asynccontextmanager
+async def serve_http(server, port):
+    """Run the server over HTTP in this process. Gives the URL for the clients."""
+    app = server.streamable_http_app()
+    logging.getLogger().setLevel(logging.WARNING)  # no line per HTTP request
+    http = uvicorn.Server(uvicorn.Config(app, host="127.0.0.1", port=port, log_level="warning"))
+    serving = asyncio.create_task(http.serve())
+    while not http.started:
+        if serving.done():
+            raise RuntimeError(f"the HTTP server did not start on port {port}")
+        await asyncio.sleep(0.05)
+    try:
+        yield f"http://127.0.0.1:{port}/mcp"
+    finally:
+        http.should_exit = True
+        await asyncio.gather(serving, return_exceptions=True)
+
+
 async def run(a):
     os.makedirs(a.out, exist_ok=True)
     batch_log = os.path.join(a.out, "batches.jsonl")
@@ -188,6 +210,9 @@ async def run(a):
     t = time.perf_counter()
     m = models.load_all(a.backend, "hotpotqa", "", a.platform)  # the servers below share these models
     report = {"backend": a.backend, "load_seconds": round(time.perf_counter() - t, 1), "checks": {}}
+    if a.backend == "real":
+        report["index_gib"], report["index_seconds"] = models.read_index_once()
+        print(f"[mcp_check] read the index: {report['index_gib']} GiB in {report['index_seconds']} s", flush=True)
 
     async def check(name, coroutine):
         print(f"[mcp_check] {name} ...", flush=True)
@@ -203,18 +228,10 @@ async def run(a):
             json.dump(report, f, indent=2, ensure_ascii=False)
 
     # Over HTTP, normal mode. A long wait, so slow connections cannot split the batch of 8.
-    app = build_server(**settings, max_wait_ms=500).streamable_http_app()
-    logging.getLogger().setLevel(logging.WARNING)  # no line per HTTP request
-    http = uvicorn.Server(uvicorn.Config(app, host="127.0.0.1", port=a.port, log_level="warning"))
-    serving = asyncio.create_task(http.serve())
-    while not http.started and not serving.done():
-        await asyncio.sleep(0.1)
-    url = f"http://127.0.0.1:{a.port}/mcp"
-    await check("tools", check_tools(url))
-    await check("batch", check_batch(url))
-    await check("chat", check_chat())
-    http.should_exit = True
-    await asyncio.gather(serving, return_exceptions=True)
+    async with serve_http(build_server(**settings, max_wait_ms=500), a.port) as url:
+        await check("tools", check_tools(url))
+        await check("batch", check_batch(url))
+        await check("chat", check_chat())
 
     if a.questions:
         async with Client(build_server(**settings, batch_mode="strict")) as c:

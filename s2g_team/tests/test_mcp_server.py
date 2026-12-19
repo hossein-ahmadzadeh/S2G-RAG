@@ -24,7 +24,8 @@ SERVER = os.path.join(REPO, "s2g_mcp", "server.py")
 
 from mcp import Client, StdioServerParameters  # noqa: E402
 
-from mcp_check import check_batch, strict_loop  # noqa: E402
+from mcp_check import TASK1, check_batch, check_parity, load_reference, strict_loop  # noqa: E402
+from mcp_throughput import parse_settings, percentile  # noqa: E402
 from s2g_mcp import models  # noqa: E402
 from s2g_mcp import server as server_module  # noqa: E402
 from s2g_mcp.fakes import World, default_judge, install_world  # noqa: E402
@@ -297,3 +298,53 @@ def test_check_script_runs_with_the_stub(tmp_path):
                         "--questions", "0", "--port", "18732"], capture_output=True, text=True, encoding="utf-8")
     report = json.load(open(tmp_path / "check.json", encoding="utf-8"))
     assert p.returncode == 0 and report["ok"] and set(report["checks"]) == {"tools", "batch", "chat"}
+
+
+def test_parity_check_saves_both_texts_when_they_differ():
+    refs = [{"id": i, "q": f"Who directed film number {i}?"} for i in range(3)]
+
+    async def main():
+        async with Client(build_server(batch_mode="strict")) as c:
+            s2g = models.load_all().s2g
+            for r, o in zip(refs, await strict_loop(c, s2g, [r["q"] for r in refs], 0)):
+                r.update(answer=o["answer"], turns=o["turns"], task=o["task"], judge_raw=list(o["judge_raw"]))
+            same = await check_parity(c, s2g, refs)
+            ours = refs[1]["judge_raw"][1]
+            refs[1]["judge_raw"][1] = "other text"
+            return same, await check_parity(c, s2g, refs), ours
+    same, different, ours = asyncio.run(main())
+    assert same["ok"] and same["different"] == []
+    assert not different["ok"] and different["same"] == {"answer": 3, "turns": 3, "task": 3, "judge_raw": 2}
+    assert [d["id"] for d in different["different"]] == [1]
+    assert different["different"][0]["judge_raw"] == [{"turn": 2, "texts": [ours, "other text"]}]
+
+
+def test_reference_is_task_1():
+    refs = load_reference(TASK1, 16)
+    assert len(refs) == 16 and refs[0]["q"] == "Were Scott Derrickson and Ed Wood of the same nationality?"
+    assert all(len(r["judge_raw"]) == r["turns"] and r["gold"] for r in refs)
+
+
+def test_throughput_settings_and_percentile():
+    assert parse_settings("8on, 1off") == [("8on", 8, True), ("1off", 1, False)]
+    for bad in ("8", "on", "0on", "8onoff", "8on,"):
+        with pytest.raises(ValueError):
+            parse_settings(bad)
+    assert percentile(range(1, 101), 50) == 50 and percentile(range(1, 101), 95) == 95
+    assert percentile([7], 95) == 7 and percentile([], 50) is None
+
+
+def test_throughput_script_runs_with_the_stub(tmp_path):
+    p = subprocess.run([sys.executable, os.path.join(REPO, "s2g_team", "mcp_throughput.py"), "--out", str(tmp_path),
+                        "--questions", "8", "--settings", "4on,2off", "--port", "18742"],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert p.returncode == 0, p.stderr[-2000:]
+    on, off = json.load(open(tmp_path / "throughput.json", encoding="utf-8"))["settings"]
+    assert (on["setting"], on["clients"], on["batcher"]) == ("4on", 4, True)
+    assert on["questions"] == off["questions"] == 8 and on["errors"] == off["errors"] == 0
+    assert off["tools"]["judge"]["mean_batch"] == 1 < on["tools"]["judge"]["mean_batch"]
+    assert on["tools"]["answer"]["calls"] == 8 and on["questions_per_hour"] > 0
+    calls = [json.loads(x) for x in open(tmp_path / "calls.jsonl", encoding="utf-8")]
+    assert {c["client"] for c in calls if c["setting"] == "4on"} == {0, 1, 2, 3}
+    assert len(calls) == sum(t["calls"] for r in (on, off) for t in r["tools"].values())
+    assert {"ms", "compute_ms", "wait_ms", "batch_size", "qid", "tool"} <= set(calls[0])

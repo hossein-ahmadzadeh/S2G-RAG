@@ -7,10 +7,13 @@ the same order. They are not safe to run at the same time, so the caller must ho
 import contextlib
 import importlib.util
 import os
+import pickle
 import shlex
 import sys
 import threading
+import time
 import types
+from concurrent.futures import ThreadPoolExecutor
 
 from s2g_mcp.schemas import Answer, Evidence, Gap, Page, Verdict
 
@@ -202,6 +205,28 @@ def load_real(dataset="hotpotqa", judge_dir="", platform="auto"):
     print(f"[s2g_mcp] loaded: dataset={dataset} pages={len(s2g.corpus)} judge_dir={judge_dir} switches={argv}",
           flush=True)
     return Models(s2g, dataset)
+
+
+def read_index_once(dataset="hotpotqa"):
+    """Read every file of the BM25 index, so it is in memory before something is timed. The first searches on
+    Kaggle took up to 9 s, because the index is on a slow disk. Returns (GiB, seconds)."""
+    from utils.corpus_selection import get_bm25_resource_paths
+
+    with contextlib.chdir(REPO_ROOT):
+        with open(get_bm25_resource_paths(dataset)[1], "rb") as f:
+            folder = os.path.abspath(pickle.load(f)["index_dir"])
+    step = 64 * 2**20
+    parts = [(os.path.join(root, name), start) for root, _, names in os.walk(folder) for name in names
+             for start in range(0, os.path.getsize(os.path.join(root, name)), step)]
+
+    def read(part):
+        with open(part[0], "rb") as f:
+            f.seek(part[1])
+            return len(f.read(step))
+    t = time.perf_counter()
+    with ThreadPoolExecutor(8) as pool:
+        size = sum(pool.map(read, parts))
+    return round(size / 2**30, 2), round(time.perf_counter() - t, 1)
 
 
 _loaded = {}
