@@ -1,0 +1,91 @@
+{
+  "task": "T9",
+  "experiment": "hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge",
+  "dataset": "hotpotqa",
+  "retriever": "e5",
+  "runner": "table_runner.py (variant_runner.py + precomputed ranking)",
+  "variant_flags": [
+    "--no_judge",
+    "--no_extractor"
+  ],
+  "platform_flags": [
+    "--fp16",
+    "--t4x2",
+    "--max_mem0",
+    "6GiB",
+    "--max_mem1",
+    "12GiB"
+  ],
+  "n": 1000,
+  "EM": 34.7,
+  "F1": 44.234,
+  "correct_retrieval": 0.438,
+  "average_turn": 2.0,
+  "paper": {
+    "EM": 25.1,
+    "F1": 35.3,
+    "source": "Table 1, panel B (E5); Table 3 gives the same numbers under BM25"
+  },
+  "batch_size": 8,
+  "max_turns": 1,
+  "top_docs": 6,
+  "remove_repeat_docs": true,
+  "start_index": 0,
+  "gpu": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "sessions": 1,
+  "models": {
+    "reasoner": {
+      "class": "LlamaForCausalLM",
+      "dtype": "torch.float16",
+      "modules_per_device": {
+        "0": 10,
+        "1": 26
+      },
+      "has_lora": false
+    },
+    "judge": {
+      "class": "PeftModelForCausalLM",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "has_lora": true
+    }
+  },
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.9.1+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.18.0",
+    "accelerate": "1.12.0",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  },
+  "timing": {
+    "batches": 125,
+    "loop_seconds": 2237.1,
+    "sec_per_question": 2.239,
+    "first_batch_excluded": true,
+    "peak_gib_per_gpu": [
+      12.38,
+      12.51
+    ]
+  },
+  "fork_branch": "main",
+  "fork_commit": "2f112b870b5a85e1cf67430b69d06f8835615929",
+  "judge_lora": "authors LoraCheckpoint (loaded, never called)",
+  "finished": "2026-12-20 06:22",
+  "e5": {
+    "model": "intfloat/e5-base-v2",
+    "embeddings": "/kaggle/working/s2g_e5_hotpotqa/e5_intfloat_e5-base-v2_ircot_hotpotqa_fullwiki_kirag_title_context_v1_title__context_",
+    "docs_limit": null,
+    "query": "query: <question>",
+    "document": "passage: title: <title>, context: <text>",
+    "max_length": 512,
+    "pooling": "masked mean, L2 normalised",
+    "stored_as": "float16"
+  }
+}
