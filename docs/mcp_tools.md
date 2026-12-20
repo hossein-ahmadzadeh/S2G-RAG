@@ -2,7 +2,7 @@
 
 Version 1 draft, 19 Dec 2026. Owner: Hossein (A1). For Anahita (A2), Sina (A3), Alessandro (A4), Giampiero (A5).
 
-This page fixes the names, inputs and outputs of the server, so you can write your part before the server is finished. Everything on this page already runs with fake models, see [Running the server](#running-the-server). It is not tested on a GPU yet, and the `e5` and `hybrid` search modes come with A3. If something here does not work for you, tell Hossein before you code around it.
+This page fixes the names, inputs and outputs of the server, so you can write your part before the server is finished. Everything on this page runs with fake models on a laptop and with the real models on Kaggle (2 T4), see [Running the server](#running-the-server). The `e5` and `hybrid` search modes come with A3. If something here does not work for you, tell Hossein before you code around it.
 
 ## What to check for your part
 
@@ -11,7 +11,7 @@ This page fixes the names, inputs and outputs of the server, so you can write yo
 | Anahita, A2 client loop | [Client loop](#client-loop-a2), [Strict batches](#strict-batches-a2) |
 | Sina, A3 search modes | [search](#search), [Adding a search mode](#adding-a-search-mode-a3) |
 | Alessandro, A4 agent | [Notes for the agent](#notes-for-the-agent-a4), with the default way to run the agent |
-| Giampiero, A5 traces | [Timings](#timings-a2-a5) |
+| Giampiero, A5 traces and demo | [Timings](#timings-a2-a5), [Demo without a GPU](#demo-without-a-gpu-a5) |
 
 ## Changes from the plan page
 
@@ -142,11 +142,31 @@ npx -y @modelcontextprotocol/inspector --cli python s2g_mcp/server.py --method t
 
 With stdio the server waits for a client and prints nothing, so this is normal. Usually your client starts it.
 
-The real models need a GPU, the BM25 index, and `LLAMA_PATH` and `SUFF_BASE_PATH` as for the runner. They are not tested on a GPU yet.
+The real models need a GPU, the BM25 index, and `LLAMA_PATH` and `SUFF_BASE_PATH` as for the runner.
 
 ```bash
 python s2g_mcp/server.py --backend real --transport http
 ```
+
+## Demo without a GPU (A5)
+
+`--record FILE` saves every good tool call with its full input and output. `--replay FILE` answers from that file, so a laptop shows the real outputs without models, GPU or index. It only needs `mcp`.
+
+```bash
+# on Kaggle: run any client or agent on this server, every call is added to the file
+python s2g_mcp/server.py --backend real --transport http --record demo_calls.jsonl
+
+# on a laptop: the Inspector in the browser, or any other client
+npx -y @modelcontextprotocol/inspector python s2g_mcp/server.py --replay demo_calls.jsonl
+```
+
+In the same process use `build_server(backend="real", record="demo_calls.jsonl")` and `build_server(replay="demo_calls.jsonl")`.
+
+- One line per call: `tool`, `args` (with the defaults filled in), `result`, `meta` and `dataset`. Calls with an error are not saved. A second run adds to the same file.
+- Replay only knows the calls in the file. All inputs must be the same, only spaces and line ends may differ. Any other call gives a tool error that lists some recorded inputs. For the demo, copy the inputs from the file.
+- The timings in `meta` are those of the recorded call, and `s2g/replay` is true.
+- `doc://{id}` works for the pages of the recorded searches. Use the same `--dataset` as in the recording.
+- Do not measure time with replay or with the fake models.
 
 ## Client loop (A2)
 
