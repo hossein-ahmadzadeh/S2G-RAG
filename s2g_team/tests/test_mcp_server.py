@@ -165,11 +165,16 @@ def test_command_line_settings_reach_the_server(monkeypatch):
                         lambda *a, **k: built.append(signature.bind(*a, **k).arguments) or Server())
     monkeypatch.setattr(sys, "argv", "server.py --backend real --dataset triviaqa --judge_dir J --platform=--fp16 "
                         "--batch_mode strict --max_batch 4 --max_wait_ms 5 --group_timeout 7 --batch_log L "
+                        "--record R "
                         "--transport http --port 9".split())
     server_module.main()
+    with monkeypatch.context() as m:
+        m.setattr(sys, "argv", "server.py --backend real --replay R".split())
+        with pytest.raises(SystemExit):
+            server_module.main()
     assert built == [{"backend": "real", "dataset": "triviaqa", "judge_dir": "J", "platform": "--fp16",
                       "batch_mode": "strict", "max_batch": 4, "max_wait_ms": 5.0, "group_timeout_s": 7.0,
-                      "batch_log": "L"}]
+                      "batch_log": "L", "record": "R", "replay": None}]
     assert ran == [(("streamable-http",), {"host": "127.0.0.1", "port": 9})]
 
 
@@ -348,3 +353,64 @@ def test_throughput_script_runs_with_the_stub(tmp_path):
     assert {c["client"] for c in calls if c["setting"] == "4on"} == {0, 1, 2, 3}
     assert len(calls) == sum(t["calls"] for r in (on, off) for t in r["tools"].values())
     assert {"ms", "compute_ms", "wait_ms", "batch_size", "qid", "tool"} <= set(calls[0])
+
+
+# --------------------------------------------------------------------------- record and replay
+def test_replay_gives_the_recorded_results_without_torch(tmp_path):
+    path = str(tmp_path / "demo.jsonl")
+    q = "Who directed film number 1?"
+    asyncio.run(use_every_tool(build_server(record=path)))
+    lines = [json.loads(line) for line in open(path, encoding="utf-8")]
+    assert [x["tool"] for x in lines] == ["search", "judge", "extract_evidence", "answer"]
+    assert lines[0]["args"] == {"query": q, "k": 6, "mode": "bm25", "exclude": []}  # with the defaults
+
+    # a new process where torch cannot be imported, like a laptop with only mcp installed
+    code = f"import runpy, sys; sys.modules['torch'] = None; sys.argv = [{SERVER!r}, '--replay', {path!r}]; " \
+           f"runpy.run_path({SERVER!r}, run_name='__main__')"
+    stdio = StdioServerParameters(command=sys.executable, args=["-c", code])
+    asyncio.run(use_every_tool(stdio))
+
+    async def same_and_unknown():
+        async with Client(stdio) as c:
+            for x in lines:
+                r = await c.call_tool(x["tool"], x["args"])
+                assert r.structured_content == x["result"] and json.loads(r.content[0].text) == x["result"]
+                assert r.meta["s2g/replay"] is True
+                assert {k: r.meta[k] for k in x["meta"]} == x["meta"]
+            r = await c.call_tool("answer", {"task_content": f"Question: {q} Context:"})  # only spaces differ
+            assert not r.is_error
+            for args in ({"query": "something else"}, {"query": q, "k": 5}):
+                r = await c.call_tool("search", args)
+                assert r.is_error and "not in the recording" in r.content[0].text and q in r.content[0].text
+            page = lines[0]["result"]["pages"][0]
+            r = await c.read_resource(f"doc://{page['id']}")
+            assert json.loads(r.contents[0].text) == page
+            with pytest.raises(Exception, match="not in the recording"):
+                await c.read_resource("doc://unknown")
+    asyncio.run(same_and_unknown())
+
+
+def test_record_skips_errors_and_keeps_old_calls(tmp_path):
+    path = str(tmp_path / "demo.jsonl")
+
+    async def calls(server):
+        async with Client(server) as c:
+            assert (await c.call_tool("extract_evidence", {"question": "q", "page_ids": ["no"]})).is_error
+            assert (await c.call_tool("search", {"query": "q", "k": "six"})).is_error
+            assert not (await c.call_tool("judge", {"question": "q"})).is_error
+    asyncio.run(calls(build_server(record=path)))
+    asyncio.run(calls(build_server(record=path)))
+    assert [json.loads(line)["tool"] for line in open(path, encoding="utf-8")] == ["judge", "judge"]
+
+
+def test_replay_refuses_wrong_settings(tmp_path):
+    path = tmp_path / "demo.jsonl"
+    path.write_text("")
+    with pytest.raises(ValueError, match="no calls"):
+        build_server(replay=str(path))
+    path.write_text(json.dumps({"tool": "judge", "args": {"question": "q", "evidence": ""}, "result": {}, "meta": {},
+                                "dataset": "triviaqa"}))
+    with pytest.raises(ValueError, match="triviaqa"):
+        build_server(replay=str(path))
+    with pytest.raises(ValueError, match="not both"):
+        build_server(record="a", replay="b")

@@ -3,6 +3,7 @@
     python s2g_mcp/server.py                                        # stdio, fake models
     python s2g_mcp/server.py --transport http --port 8000           # http://127.0.0.1:8000/mcp
     python s2g_mcp/server.py --transport http --backend real        # real models, needs a GPU
+    python s2g_mcp/server.py --replay demo_calls.jsonl              # recorded outputs, no models (see replay.py)
 
 In the same Python process (tests, agent):
 
@@ -15,6 +16,7 @@ In the same Python process (tests, agent):
 
 import argparse
 import asyncio
+import functools
 import logging
 import os
 import sys
@@ -30,9 +32,11 @@ from mcp.server.mcpserver import Context, MCPServer  # noqa: E402
 from mcp.server.mcpserver.exceptions import ResourceNotFoundError, ToolError  # noqa: E402
 from mcp.types import CallToolResult, TextContent  # noqa: E402
 from pydantic import Field  # noqa: E402
+from pydantic_core import to_jsonable_python  # noqa: E402
 
 from s2g_mcp.batcher import MODES, Group, GroupError, MicroBatcher  # noqa: E402
 from s2g_mcp.models import BadInput, load_all  # noqa: E402
+from s2g_mcp.replay import Recorder, Replay  # noqa: E402
 from s2g_mcp.schemas import Answer, Evidence, Gap, Pages, Verdict  # noqa: E402
 
 log = logging.getLogger("s2g_mcp")
@@ -102,9 +106,17 @@ def _result(value, timings):
 
 
 def build_server(backend="stub", dataset="hotpotqa", judge_dir="", platform="auto", batch_mode="normal",
-                 max_batch=8, max_wait_ms=30, group_timeout_s=60, batch_log=None):
+                 max_batch=8, max_wait_ms=30, group_timeout_s=60, batch_log=None, record=None, replay=None):
+    if record and replay:
+        raise ValueError("use record or replay, not both")
+    recorder = Recorder(record, dataset) if record else None
+    recording = Replay(replay, dataset) if replay else None
+
     @asynccontextmanager
     async def lifespan(server):
+        if recording:
+            yield recording, None
+            return
         # Load here and not before run(): with stdio, prints only go to stderr once the server has started.
         m = load_all(backend, dataset, judge_dir, platform)
         batcher = _batcher(m, mode=batch_mode, max_batch=max_batch, max_wait_ms=max_wait_ms,
@@ -117,6 +129,21 @@ def build_server(backend="stub", dataset="hotpotqa", judge_dir="", platform="aut
 
     server = MCPServer("s2g-rag", lifespan=lifespan)
 
+    def recordable(tool):
+        """With replay the tool does not run, the answer comes from the file. With record a good call is saved."""
+        @functools.wraps(tool)
+        async def wrapper(ctx, **args):
+            if recording:
+                try:
+                    return recording.call(tool.__name__, to_jsonable_python(args))
+                except BadInput as e:
+                    raise _tool_error(e) from e
+            result = await tool(ctx, **args)
+            if recorder:
+                recorder.write(tool.__name__, to_jsonable_python(args), result)
+            return result
+        return wrapper
+
     async def gpu(ctx, tool, item):
         _, batcher = ctx.request_context.lifespan_context
         meta = ctx.request_context.meta or {}
@@ -127,6 +154,7 @@ def build_server(backend="stub", dataset="hotpotqa", judge_dir="", platform="aut
             raise _tool_error(e) from e
 
     @server.tool()
+    @recordable
     async def search(
         ctx: Context,
         query: Annotated[str, Field(description="Search text.")],
@@ -156,6 +184,7 @@ def build_server(backend="stub", dataset="hotpotqa", judge_dir="", platform="aut
         return _result(Pages(pages=pages), {"s2g/compute_ms": compute, "s2g/wait_ms": wait, "s2g/batch_size": 1})
 
     @server.tool()
+    @recordable
     async def extract_evidence(
         ctx: Context,
         question: Annotated[str, Field(description="The original question, not the search query.")],
@@ -172,6 +201,7 @@ def build_server(backend="stub", dataset="hotpotqa", judge_dir="", platform="aut
                          {"question": question, "page_ids": page_ids, "gap_items": gap_items})
 
     @server.tool()
+    @recordable
     async def judge(
         ctx: Context,
         question: Annotated[str, Field(description="The original question.")],
@@ -181,6 +211,7 @@ def build_server(backend="stub", dataset="hotpotqa", judge_dir="", platform="aut
         return await gpu(ctx, "judge", {"question": question, "evidence": evidence})
 
     @server.tool()
+    @recordable
     async def answer(
         ctx: Context,
         task_content: Annotated[str, Field(description="Question, search queries and evidence in the format "
@@ -217,12 +248,16 @@ def main():
     p.add_argument("--max_wait_ms", type=float, default=30, help="normal mode: longest wait for more calls")
     p.add_argument("--group_timeout", type=float, default=60, help="strict mode: seconds to wait for a full group")
     p.add_argument("--batch_log", default=None, help="JSONL file: one line per GPU batch")
+    p.add_argument("--record", default=None, help="JSONL file: add every good tool call with its full input and output")
+    p.add_argument("--replay", default=None, help="answer from a --record file, without models")
     p.add_argument("--transport", choices=["stdio", "http"], default="stdio")
     p.add_argument("--host", default="127.0.0.1")
     p.add_argument("--port", type=int, default=8000)
     a = p.parse_args()
+    if a.replay and (a.record or a.backend == "real"):
+        p.error("--replay does not work with --record or --backend real")
     server = build_server(a.backend, a.dataset, a.judge_dir, a.platform, a.batch_mode, a.max_batch, a.max_wait_ms,
-                          a.group_timeout, a.batch_log)
+                          a.group_timeout, a.batch_log, a.record, a.replay)
     if a.transport == "http":
         server.run("streamable-http", host=a.host, port=a.port)
     else:
