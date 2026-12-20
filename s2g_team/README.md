@@ -7,6 +7,11 @@ Nothing in the authors' folders is edited. Everything of ours lives here.
 | `variant_runner.py` | Runs the authors' `inference/inference_bm25.py` with on/off switches (ablations, baselines, extensions, logging, T4 settings). `python s2g_team/variant_runner.py --runner_help` lists them. |
 | `kaggle/run_template.ipynb` | The one notebook for every Kaggle run: setup, index, models, run, resume, `result.json`. Edit only cell 1. |
 | `tests/test_variant_runner.py` | CPU tests (fake models, fake index) for every switch. `python -m pytest s2g_team/tests -q` |
+| `../s2g_mcp/` | The MCP server (Extension A, part A1), see [MCP server](#mcp-server-extension-a-part-a1). |
+| `mcp_check.py` | Checks the server with the real models: tools, one shared batch, chat, parity with Task 1. |
+| `mcp_throughput.py` | Experiment A-E3: questions per hour with 1, 4 and 8 clients, batcher on and off. |
+| `kaggle/a1_server.ipynb` | Runs these two scripts on Kaggle. Choose `JOB` in cell 1. |
+| `tests/test_mcp_*.py` | CPU tests for the server, with fake models. |
 
 ## Switches
 
@@ -26,6 +31,74 @@ Nothing in the authors' folders is edited. Everything of ours lives here.
 | `--fp16` `--t4x2` | Kaggle | float16 (T4 has no bf16); reasoner split over the two T4s |
 | *(always on)* | all runs | a model call that runs out of GPU memory is retried with memory-saving attention, then with a halved batch; calls that fit are unchanged. Counted as `oom_retries` in `run_meta.jsonl` and `timing.jsonl` |
 | `--plain` | regression | turns off the two output-preserving speed-ups and the out-of-memory retry |
+
+## MCP server (Extension A, part A1)
+
+`s2g_mcp/` serves the authors' search, extractor, judge and reasoner as four MCP tools: `search`,
+`extract_evidence`, `judge` and `answer`. Calls from several clients share GPU batches. The inputs, outputs and all
+server settings are in [docs/mcp_tools.md](../docs/mcp_tools.md). Run all commands from the repo root.
+
+**Install on a laptop** (fake models, no GPU, Java or index needed)
+
+```bash
+python -m venv .venv                          # then activate it
+pip install -r s2g_mcp/requirements.txt
+pip install torch pandas scikit-learn pytest  # the CPU version of torch is enough
+```
+
+On the GPU machine, install `s2g_mcp/requirements.txt` after the packages of the runner.
+
+**Test** (CPU, about one minute)
+
+```bash
+python -m pytest s2g_team/tests -q
+```
+
+**Start**
+
+```bash
+python s2g_mcp/server.py                                     # stdio, fake models
+python s2g_mcp/server.py --transport http                    # http://127.0.0.1:8000/mcp, fake models
+python s2g_mcp/server.py --backend real --transport http     # real models
+python s2g_mcp/server.py --replay demo_calls.jsonl           # recorded outputs, no models
+npx -y @modelcontextprotocol/inspector --cli python s2g_mcp/server.py --method tools/list    # list the tools
+```
+
+The real models need a GPU, the BM25 index, and `LLAMA_PATH` and `SUFF_BASE_PATH` as for the runner. `--judge_dir`
+loads another judge. `--record` makes the file for `--replay`.
+
+**Run the experiments**
+
+On Kaggle, import `kaggle/a1_server.ipynb`, set `JOB` in cell 1 and use *Save & Run All*:
+
+| `JOB` | What it does | Time on 2 × T4 |
+|---|---|---|
+| `"check"` | tools, one batch of 8, chat, parity with Task 1 on 16 questions | about 11 minutes |
+| `"throughput"` | A-E3 with 100 questions per setting | 3.8 hours |
+
+The same without the notebook:
+
+```bash
+python s2g_team/mcp_check.py --backend real --out OUT_DIR
+python s2g_team/mcp_throughput.py --backend real --questions 100 --out OUT_DIR
+```
+
+Without `--backend real` both use the fake models, which only shows that the scripts run
+(`mcp_check.py` then needs `--questions 0`).
+
+**Result of A-E3** (20 Dec 2026, HotpotQA, 100 questions per setting, 2 × T4, no errors)
+
+Files and Figure A2 are in `results/runs/a1_throughput/`.
+
+| Clients | Batcher on, questions per hour | Batcher off, questions per hour |
+|---|---|---|
+| 1 | 143 | 144 |
+| 4 | 204 | 146 |
+| 8 | 268 | 144 |
+
+Each setting gave the same answer as Task 1 on 98 or 99 of the 100 questions. The Task 1 runner made 326 questions
+per hour over its 1,000 questions, but about 255 on these 100. Part of the reason is that its first searches were slow,
+and the server had read the index before the test. So this does not show that the server is faster than the runner.
 
 ## Rules
 
