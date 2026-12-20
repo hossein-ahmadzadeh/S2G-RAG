@@ -1,0 +1,23 @@
+{
+  "a_T9_bm25_pages_equal_the_bm25_table": {
+    "same": 1.0,
+    "questions": 1000
+  },
+  "a_T9_bm25_pages_equal_task8_one_search": {
+    "same": 1.0,
+    "questions": 1000
+  },
+  "b_table_runner_rows_identical_to_the_runner": {
+    "same": 1.0,
+    "rows": [
+      32,
+      32
+    ]
+  },
+  "c_T9_e5_pages_equal_the_e5_table": {
+    "same": 1.0,
+    "questions": 1000
+  },
+  "d_T9_bm25_correct_retrieval_equals_the_table": true,
+  "d_T9_e5_correct_retrieval_equals_the_table": true
+}

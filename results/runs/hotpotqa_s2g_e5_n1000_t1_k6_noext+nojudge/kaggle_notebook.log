@@ -1,0 +1,832 @@
+8.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s 3 0.00s - to python to disable frozen modules.
+8.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s 7 0.00s - to python to disable frozen modules.
+8.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.4s 9 GPUs: ['Tesla T4', 'Tesla T4'] | platform switches: ['--fp16', '--t4x2', '--max_mem0', '6GiB', '--max_mem1', '12GiB'] | OUT /kaggle/working | WORK /tmp/s2g
+11.4s 10 total        used        free      shared  buff/cache   available
+11.4s 11 Mem:              31           1          25           0           5          30
+11.4s 12 Filesystem      Size  Used Avail Use% Mounted on
+11.4s 13 overlay         8.0T  5.6T  2.5T  70% /
+11.4s 14 /dev/loop2       20G  248K   20G   1% /kaggle/working
+11.4s 15 cpus: 4
+11.4s 16 
+11.8s 17 java 21 /usr/lib/jvm/java-21-openjdk-amd64
+11.8s 18 $ /usr/bin/python3 -m pip install -q uv
+16.8s 19 $ /usr/bin/python3 -m uv venv /tmp/s2g/venv --python 3.12 -q
+17.4s 20 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv/bin/python torch==2.9.1 --index-url https://download.pytorch.org/whl/cu126
+59.8s 21 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv/bin/python --exclude-newer 2026-01-17T00:00:00Z transformers==4.57.6 peft==0.18.0 accelerate==1.12.0 datasets==4.4.2 pyserini==1.3.0 faiss-cpu pysbd==0.3.4 sentencepiece protobuf openai pandas scikit-learn
+79.1s 22 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv/bin/python --no-deps beir==2.2.0
+84.1s 23 torch 2.9.1+cu126 | cuda True 2
+84.1s 24 {'transformers': '4.57.6', 'peft': '0.18.0', 'accelerate': '1.12.0', 'pyserini': '1.3.0', 'numpy': '2.4.1'}
+84.1s 25 
+85.1s 26 access OK: meta-llama/Meta-Llama-3-8B-Instruct
+85.1s 27 access OK: meta-llama/Llama-3.2-3B-Instruct
+85.1s 28 model download started (log: /tmp/s2g/download.log)
+85.1s 29 $ git clone -q --depth 1 --branch main https://github.com/hossein-ahmadzadeh/S2G-RAG.git /tmp/s2g/repo
+115.0s 30 fork main 2f112b870b
+115.5s 31 $ /tmp/s2g/venv/bin/python data/prepare_hotpotqa.py
+208.8s 32 10000
+208.8s 33 7405
+216.8s 34 Train data saved to data/original/hotpotqa_train.csv
+216.8s 35 Dev data saved to data/original/hotpotqa_dev.csv
+219.0s 36 7,405 dev questions; the run uses the first 1000
+221.5s 37 corpus: /kaggle/input/datasets/hosseinahmadzadeh/s2g-hotpotqa-bm25/s2g_bm25_hotpotqa/corpus/corpus.pkl
+221.5s 38 index:  /kaggle/input/datasets/hosseinahmadzadeh/s2g-hotpotqa-bm25/s2g_bm25_hotpotqa/pyserini_index/hotpotqa_ircot_fullwiki
+221.5s 39 BM25:   {'k1': 0.9, 'b': 0.4, 'source': 'official_fullwiki'}
+221.5s 40 Writing /tmp/s2g_scripts/retrieval_tables.py
+221.7s 41 E5 embeddings: /kaggle/working/s2g_e5_hotpotqa/e5_intfloat_e5-base-v2_ircot_hotpotqa_fullwiki_kirag_title_context_v1_title__context_ (missing: built now, about 1-2 h)
+221.7s 42 $ /tmp/s2g/venv/bin/python /tmp/s2g_scripts/retrieval_tables.py --repo /tmp/s2g/repo --dev_csv /tmp/s2g/repo/data/original/hotpotqa_dev.csv --n 1000 --out_dir /kaggle/working/results/retrieval --bm25 --e5 --e5_dir /kaggle/working/s2g_e5_hotpotqa/e5_intfloat_e5-base-v2_ircot_hotpotqa_fullwiki_kirag_title_context_v1_title__context_ --e5_model intfloat/e5-base-v2 --e5_name e5
+240.2s 43 corpus: 5,233,329 paragraphs, loaded in 15 s
+900.0s 44 [bm25] 1000 searches in 641 s
+900.2s 45 [bm25] every gold page in the top 6: 0.355 (355/1000) -> /kaggle/working/results/retrieval/retrieval_bm25.jsonl
+901.4s 46 `torch_dtype` is deprecated! Use `dtype` instead!
+916.9s 47 [e5] embedding 5,233,329 paragraphs on ['cuda:0', 'cuda:1'] in 9,638 batches
+1410.7s 48 [e5] 250,089/5,233,329 paragraphs, 506/s, about 164 min left
+1785.5s 49 [e5] 500,321/5,233,329 paragraphs, 576/s, about 137 min left
+2112.3s 50 [e5] 750,489/5,233,329 paragraphs, 628/s, about 119 min left
+2410.2s 51 [e5] 1,000,835/5,233,329 paragraphs, 670/s, about 105 min left
+2684.7s 52 [e5] 1,251,209/5,233,329 paragraphs, 708/s, about 94 min left
+2937.9s 53 [e5] 1,501,338/5,233,329 paragraphs, 743/s, about 84 min left
+3171.3s 54 [e5] 1,751,745/5,233,329 paragraphs, 777/s, about 75 min left
+3388.4s 55 [e5] 2,001,915/5,233,329 paragraphs, 810/s, about 66 min left
+3590.9s 56 [e5] 2,252,029/5,233,329 paragraphs, 842/s, about 59 min left
+3786.8s 57 [e5] 2,502,531/5,233,329 paragraphs, 872/s, about 52 min left
+3970.2s 58 [e5] 2,753,155/5,233,329 paragraphs, 902/s, about 46 min left
+4142.7s 59 [e5] 3,003,787/5,233,329 paragraphs, 931/s, about 40 min left
+4304.1s 60 [e5] 3,253,941/5,233,329 paragraphs, 961/s, about 34 min left
+4454.4s 61 [e5] 3,504,442/5,233,329 paragraphs, 991/s, about 29 min left
+4595.5s 62 [e5] 3,754,561/5,233,329 paragraphs, 1,021/s, about 24 min left
+4729.2s 63 [e5] 4,005,371/5,233,329 paragraphs, 1,051/s, about 19 min left
+4850.7s 64 [e5] 4,255,702/5,233,329 paragraphs, 1,082/s, about 15 min left
+4964.2s 65 [e5] 4,506,062/5,233,329 paragraphs, 1,113/s, about 11 min left
+5072.8s 66 [e5] 4,757,130/5,233,329 paragraphs, 1,145/s, about 7 min left
+5170.7s 67 [e5] 5,007,579/5,233,329 paragraphs, 1,177/s, about 3 min left
+5246.1s 68 [e5] 5,233,329/5,233,329 paragraphs, 1,209/s, about 0 min left
+5253.2s 69 [e5] 5,233,329 embeddings in 72.3 min -> /kaggle/working/s2g_e5_hotpotqa/e5_intfloat_e5-base-v2_ircot_hotpotqa_fullwiki_kirag_title_context_v1_title__context_
+5261.3s 70 [e5] 1000 questions searched over 5,233,329 paragraphs in 5 s
+5261.7s 71 [e5] every gold page in the top 6: 0.438 (438/1000) -> /kaggle/working/results/retrieval/retrieval_e5.jsonl
+5268.4s 72 Writing /tmp/s2g_scripts/prompt_preview.py
+5268.4s 73 $ /tmp/s2g/venv/bin/python /tmp/s2g_scripts/prompt_preview.py /tmp/s2g/repo /tmp/s2g/repo/data/original/hotpotqa_dev.csv meta-llama/Meta-Llama-3-8B-Instruct 0 /kaggle/working/results/retrieval
+5279.5s 74 SYSTEM PROMPT, the same in every run:
+5279.5s 75 You are a knowledgeable question-answering assistant. Based on the context provided (if any), answer the following multihop question. Provide a brief multihop explanation. Prefer the shortest exact answer span that fully answers the question. Respond only with the following format, nothing else:
+5279.5s 76 Answer: [Provide the answer here]
+5279.5s 77 Rationale: [Provide the rationale here]
+5279.5s 78 
+5279.5s 79 Do not include any additional text, headers, or explanations outside this format.
+5279.5s 80 
+5279.6s 81 
+5279.6s 82 ==================== Standard RAG, bm25: answered at turn 1 from this (719 tokens with the system prompt) ====================
+5279.6s 83 Question: Were Scott Derrickson and Ed Wood of the same nationality?
+5279.6s 84 Context:
+5279.6s 85 Query: Were Scott Derrickson and Ed Wood of the same nationality?
+5279.6s 86 Retrieved Document: [Scott Derrickson]
+5279.6s 87 Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer. He lives in Los Angeles, California. He is best known for directing horror films such as "Sinister", "The Exorcism of Emily Rose", and "Deliver Us From Evil", as well as the 2016 Marvel Cinematic Universe installment, "Doctor Strange."
+5279.6s 88 
+5279.6s 89 ---
+5279.6s 90 
+5279.6s 91 [Sinister (film)]
+5279.6s 92 Sinister is a 2012 supernatural horror film directed by Scott Derrickson and written by Derrickson and C. Robert Cargill. It stars Ethan Hawke as fictional true-crime writer Ellison Oswalt who discovers a box of home movies in his attic that puts his family in danger.
+5279.6s 93 
+5279.6s 94 ---
+5279.6s 95 
+5279.6s 96 [Hellraiser: Inferno]
+5279.6s 97 Hellraiser: Inferno (also known as Hellraiser V: Inferno) is a 2000 American horror film. It is the fifth installment in the "Hellraiser" series and the first "Hellraiser" film to go straight-to-DVD. It was directed by Scott Derrickson and released on October 3, 2000. The film concerns a corrupt detective who discovers Lemarchand's box at a crime scene. The film's reviews were mixed.
+5279.6s 98 
+5279.6s 99 ---
+5279.6s 100 
+5279.6s 101 [Doctor Strange (2016 film)]
+5279.6s 102 Doctor Strange is a 2016 American superhero film based on the Marvel Comics character of the same name, produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures. It is the fourteenth film of the Marvel Cinematic Universe (MCU). The film was directed by Scott Derrickson, who wrote it with Jon Spaihts and C. Robert Cargill, and stars Benedict Cumberbatch as Stephen Strange, along with Chiwetel Ejiofor, Rachel McAdams, Benedict Wong, Michael Stuhlbarg, Benjamin Bratt, Scott Adkins, Mads Mikkelsen, and Tilda Swinton. In "Doctor Strange", surgeon Strange learns the mystic arts after a career-ending car accident.
+5279.6s 103 
+5279.6s 104 ---
+5279.6s 105 
+5279.6s 106 [Codependent Lesbian Space Alien Seeks Same]
+5279.6s 107 Codependent Lesbian Space Alien Seeks Same is an American independent 2011 comedy film written and directed by Madeleine Olnek. It parodies lesbian culture and low-budget American 1950s science-fiction films in the style of Ed Wood.
+5279.6s 108 
+5279.6s 109 ---
+5279.6s 110 
+5279.6s 111 [Sinister 2]
+5279.6s 112 Sinister 2 is a 2015 American supernatural horror film directed by Ciaran Foy and written by Scott Derrickson and C. Robert Cargill. The sequel to the 2012 film "Sinister", the film stars James Ransone, reprising his role from the original film, and Shannyn Sossamon as a mother whose sons are tormented by the ghostly children taken by Bughuul at their rural farmhouse.
+5279.6s 113 
+5279.6s 114 -> every gold page among these 6: False
+5279.6s 115 
+5279.6s 116 ==================== Standard RAG, e5: answered at turn 1 from this (738 tokens with the system prompt) ====================
+5279.6s 117 Question: Were Scott Derrickson and Ed Wood of the same nationality?
+5279.6s 118 Context:
+5279.6s 119 Query: Were Scott Derrickson and Ed Wood of the same nationality?
+5279.6s 120 Retrieved Document: [Scott Derrickson]
+5279.6s 121 Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer. He lives in Los Angeles, California. He is best known for directing horror films such as "Sinister", "The Exorcism of Emily Rose", and "Deliver Us From Evil", as well as the 2016 Marvel Cinematic Universe installment, "Doctor Strange."
+5279.6s 122 
+5279.6s 123 ---
+5279.6s 124 
+5279.6s 125 [Ashley Wood]
+5279.6s 126 Ashley Wood (born 1971) is Australian comic book artist and award-winning illustrator known for his cover art, concept design and his work as an art director. Wood initially worked in both the UK and international comic book industries, working on characters such as the British character Judge Dredd, before breaking into the US market, where he worked for such companies as Marvel Comics and DC Comics. Wood later worked for Image, creating graphic novels and cover art for the various "Spawn" properties of Todd McFarlane, and projects with IDW Publishing.
+5279.6s 127 
+5279.6s 128 ---
+5279.6s 129 
+5279.6s 130 [Duncan Wood]
+5279.6s 131 Duncan Wood (24 March 1925 in Bristol, England – 11 January 1997) was a British comedy producer, director and writer. His best-known achievements were to produce all of Tony Hancock's "Half Hours" for BBC TV during the late 1950s and early 1960s, and later, also with Hancock's former writers Ray Galton and Alan Simpson, the classic British sitcom "Steptoe and Son" for most of its run. He also produced the first series of "The Bed-Sit Girl".
+5279.6s 132 
+5279.6s 133 ---
+5279.6s 134 
+5279.6s 135 [Ed Wood]
+5279.6s 136 Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.
+5279.6s 137 
+5279.6s 138 ---
+5279.6s 139 
+5279.6s 140 [Duncan Preston]
+5279.6s 141 Duncan Preston (born 11 August 1946) is an English actor. He is known for his appearances in television productions written by Victoria Wood, including his roles of Clifford in the soap opera parody sketches "Acorn Antiques", and Stan in the sitcom "Dinnerladies" (1998–2000). He reprised his role of Clifford in Acorn Antiques The Musical in 2005. His other television roles include Jonathan Haslam in the sitcom "Surgical Spirit" (1989–95); playing Kevin's dad in "Harry Enfield and Chums" (1994), and Douglas Potts in the soap opera "Emmerdale" (2007–11, 2014–present).
+5279.6s 142 
+5279.6s 143 ---
+5279.6s 144 
+5279.6s 145 [Steve Wood (bishop)]
+5279.6s 146 Stephen Dwain "Steve" Wood (born October 12, 1963 in Cleveland, Ohio) is an American bishop. He is currently serving as the first bishop of the Diocese of the Carolinas, a diocese of the Anglican Church in North America (ACNA), as well as rector of St. Andrew's Anglican Church in Mount Pleasant, South Carolina.
+5279.6s 147 
+5279.6s 148 -> every gold page among these 6: True
+5280.8s 149 --- inference/inference_bm25.py, lines 190-215
+5280.8s 150 190      prompts = [
+5280.8s 151 191          tokenizer.apply_chat_template(msgs, add_generation_prompt=True, tokenize=False)
+5280.8s 152 192          for msgs in messages
+5280.8s 153 193      ]
+5280.8s 154 194      inputs = tokenizer(
+5280.8s 155 195          prompts,
+5280.8s 156 196          padding=True,
+5280.8s 157 197          truncation=True,
+5280.8s 158 198          return_tensors="pt",
+5280.8s 159 199      ).to(accelerator.device)
+5280.8s 160 200
+5280.8s 161 201      with torch.no_grad():
+5280.8s 162 202          generated = model.generate(
+5280.8s 163 203              input_ids=inputs["input_ids"],
+5280.8s 164 204              attention_mask=inputs["attention_mask"],
+5280.8s 165 205              max_new_tokens=max_new_tokens,
+5280.8s 166 206              eos_token_id=tokenizer.eos_token_id,
+5280.8s 167 207              do_sample=do_sample,
+5280.8s 168 208              temperature=temperature,
+5280.8s 169 209              top_p=top_p,
+5280.8s 170 210          )
+5280.8s 171 211
+5280.8s 172 212      prompt_len = inputs["input_ids"].shape[1]
+5280.8s 173 213      generated_ids = generated[:, prompt_len:]
+5280.8s 174 214      decoded = tokenizer.batch_decode(generated_ids, skip_special_tokens=True)
+5280.8s 175 215      return [text.strip() for text in decoded]
+5280.8s 176 
+5280.8s 177 --- inference/inference_bm25.py, lines 664-672
+5280.8s 178 664              done_outputs = call_reasoner_batch(
+5280.8s 179 665                  system_prefixes=get_answer_system_prompt(dataset_name),
+5280.8s 180 666                  task_contents=done_tasks,
+5280.8s 181 667                  gpt=gpt,
+5280.8s 182 668                  temperature=0.0,
+5280.8s 183 669                  top_p=1.0,
+5280.8s 184 670                  max_new_tokens=128,
+5280.8s 185 671                  do_sample=False,
+5280.8s 186 672              )
+5280.8s 187 
+5280.8s 188 LLAMA_PATH     /tmp/s2g/hf/hub/models--meta-llama--Meta-Llama-3-8B-Instruct/snapshots/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2
+5280.8s 189 SUFF_BASE_PATH /tmp/s2g/hf/hub/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95
+5280.8s 190 platform       ['--fp16', '--t4x2', '--max_mem0', '6GiB', '--max_mem1', '12GiB']
+5280.9s 191 --- utils/text_processing.py, lines 13-13
+5280.9s 192 13  FINAL_ANSWER_AND_RATIONALE_RE = re.compile(r"Answer:\s*(.*?)\s*Rationale:\s*(.*)", re.DOTALL)
+5280.9s 193 
+5280.9s 194 --- utils/evaluation.py, lines 46-61
+5280.9s 195 46  def normalize_answer(text):
+5280.9s 196 47      """Lower text and remove punctuation, articles, and extra whitespace."""
+5280.9s 197 48
+5280.9s 198 49      def remove_articles(value):
+5280.9s 199 50          return re.sub(r"\b(a|an|the)\b", " ", value)
+5280.9s 200 51
+5280.9s 201 52      def white_space_fix(value):
+5280.9s 202 53          return " ".join(value.split())
+5280.9s 203 54
+5280.9s 204 55      def remove_punctuation(value):
+5280.9s 205 56          return "".join(ch for ch in value if ch not in string.punctuation)
+5280.9s 206 57
+5280.9s 207 58      def lower(value):
+5280.9s 208 59          return value.lower()
+5280.9s 209 60
+5280.9s 210 61      return white_space_fix(remove_articles(remove_punctuation(lower(str(text)))))
+5280.9s 211 
+5280.9s 212 --- evaluate_S2G-RAG.py, lines 10-19
+5280.9s 213 10  def get_em(df):
+5280.9s 214 11      """Compute final-turn EM and F1 from the last row of each trajectory."""
+5280.9s 215 12      last_entries = df.groupby("ID").tail(1)
+5280.9s 216 13      em = accuracy_score(last_entries["Correct Answer"], [1] * len(last_entries)) * 100
+5280.9s 217 14      f1 = get_f1_score(last_entries) * 100
+5280.9s 218 15
+5280.9s 219 16      print(f"S2G-RAG EM: {em:.3f}")
+5280.9s 220 17      print(f"S2G-RAG F1: {f1:.3f}")
+5280.9s 221 18      print(f"Total Data Points: {len(last_entries)}")
+5280.9s 222 19      return em
+5280.9s 223 
+5280.9s 224 --- inference/inference_bm25.py, lines 582-596
+5280.9s 225 582      while turn <= max_turns and task_contents:
+5280.9s 226 583          verdicts, missing_facts_list = call_suff_gate_batch(
+5280.9s 227 584              batch_questions,
+5280.9s 228 585              evidence_context_so_far,
+5280.9s 229 586              gate_model,
+5280.9s 230 587              gate_tokenizer,
+5280.9s 231 588          )
+5280.9s 232 589
+5280.9s 233 590          for i, verdict in enumerate(verdicts):
+5280.9s 234 591              if should_force_first_retrieval(turn, evidence_context_so_far[i], verdict):
+5280.9s 235 592                  verdicts[i] = False
+5280.9s 236 593                  missing_facts_list[i] = []
+5280.9s 237 594
+5280.9s 238 595          done_idx = [i for i, verdict in enumerate(verdicts) if verdict or turn == max_turns]
+5280.9s 239 596          need_retrieve_idx = [i for i, verdict in enumerate(verdicts) if (not verdict) and turn < max_turns]
+5280.9s 240 
+5280.9s 241 Writing /tmp/s2g_scripts/table_runner.py
+5281.0s 242 
+5281.0s 243 ######################### T9_bm25 #########################
+5281.3s 244 T9_bm25: questions 0..999 -> /kaggle/working/results/runs/hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge
+5281.3s 245 $ /tmp/s2g/venv/bin/python s2g_team/variant_runner.py --no_judge --no_extractor --fp16 --t4x2 --max_mem0 6GiB --max_mem1 12GiB --meta_out /kaggle/working/results/runs/hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge/run_meta.jsonl --timing_log /kaggle/working/results/runs/hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge/timing.jsonl --experiment_name hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge --dataset_name hotpotqa --input_path /tmp/s2g/repo/data/original/hotpotqa_dev.csv --output_path /kaggle/working/results/runs/hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge/predictions.csv --log_path /kaggle/working/results/runs/hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge/log.txt --start_index 0 --end_index 1000 --batch_size 8 --max_turns 1 --top_docs 6 --remove_repeat_docs
+5288.9s 246 [variant_runner] variant=noext+nojudge  switches={'no_extractor': True, 'no_judge': True, 'timing_log': '/kaggle/working/results/runs/hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge/timing.jsonl', 'meta_out': '/kaggle/working/results/runs/hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge/run_meta.jsonl', 'fp16': True, 't4x2': True, 'max_mem0': '6GiB', 'max_mem1': '12GiB'}
+5303.4s 247 `torch_dtype` is deprecated! Use `dtype` instead!
+5398.5s 248 [INFO] Loading sufficiency LoRA from /tmp/s2g/repo/LoraCheckpoint
+5401.4s 249 [variant_runner] loaded: {"reasoner": {"class": "LlamaForCausalLM", "dtype": "torch.float16", "modules_per_device": {"0": 10, "1": 26}, "has_lora": false}, "judge": {"class": "PeftModelForCausalLM", "dtype": "torch.float16", "device": "cuda:0", "has_lora": true}}
+5401.8s 250 [Subset] Using rows [0, 1000) -> 1000 rows
+5435.5s 251 Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+5435.5s 252 The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+5435.5s 253 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5457.1s 254 [variant_runner] batch 1: 8 q in 55.2s (8 q this session), judge calls 2, peak GiB [12.14, 12.2]
+5481.4s 255 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5496.3s 256 [variant_runner] batch 2: 8 q in 39.2s (16 q this session), judge calls 2, peak GiB [11.79, 11.73]
+5517.5s 257 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5538.3s 258 [variant_runner] batch 3: 8 q in 42.0s (24 q this session), judge calls 2, peak GiB [11.73, 11.65]
+5558.0s 259 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5575.5s 260 [variant_runner] batch 4: 8 q in 37.2s (32 q this session), judge calls 2, peak GiB [12.31, 12.42]
+5593.0s 261 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5613.0s 262 [variant_runner] batch 5: 8 q in 37.4s (40 q this session), judge calls 2, peak GiB [12.03, 12.05]
+5629.0s 263 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5648.7s 264 [variant_runner] batch 6: 8 q in 35.7s (48 q this session), judge calls 2, peak GiB [12.17, 12.24]
+5665.1s 265 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5682.1s 266 [variant_runner] batch 7: 8 q in 33.4s (56 q this session), judge calls 2, peak GiB [11.89, 11.86]
+5695.8s 267 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5718.5s 268 [variant_runner] batch 8: 8 q in 36.4s (64 q this session), judge calls 2, peak GiB [12.01, 12.03]
+5732.4s 269 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5747.4s 270 [variant_runner] batch 9: 8 q in 28.9s (72 q this session), judge calls 2, peak GiB [11.92, 11.91]
+5761.4s 271 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5776.4s 272 [variant_runner] batch 10: 8 q in 29.0s (80 q this session), judge calls 2, peak GiB [11.84, 11.81]
+5788.4s 273 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5808.6s 274 [variant_runner] batch 11: 8 q in 32.2s (88 q this session), judge calls 2, peak GiB [11.99, 11.99]
+5819.5s 275 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5831.5s 276 [variant_runner] batch 12: 8 q in 22.9s (96 q this session), judge calls 2, peak GiB [11.7, 11.62]
+5842.6s 277 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5856.3s 278 [variant_runner] batch 13: 8 q in 24.8s (104 q this session), judge calls 2, peak GiB [11.84, 11.81]
+5867.1s 279 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5884.6s 280 [variant_runner] batch 14: 8 q in 28.2s (112 q this session), judge calls 2, peak GiB [11.93, 11.92]
+5895.2s 281 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5911.5s 282 [variant_runner] batch 15: 8 q in 26.9s (120 q this session), judge calls 2, peak GiB [11.95, 11.95]
+5922.2s 283 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5937.8s 284 [variant_runner] batch 16: 8 q in 26.3s (128 q this session), judge calls 2, peak GiB [11.87, 11.84]
+5948.0s 285 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5966.8s 286 [variant_runner] batch 17: 8 q in 29.0s (136 q this session), judge calls 2, peak GiB [11.96, 11.96]
+5975.8s 287 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+5992.3s 288 [variant_runner] batch 18: 8 q in 25.5s (144 q this session), judge calls 2, peak GiB [11.94, 11.93]
+6002.8s 289 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6019.5s 290 [variant_runner] batch 19: 8 q in 27.2s (152 q this session), judge calls 2, peak GiB [11.96, 11.97]
+6028.4s 291 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6048.0s 292 [variant_runner] batch 20: 8 q in 28.5s (160 q this session), judge calls 2, peak GiB [12.19, 12.26]
+6057.4s 293 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6072.6s 294 [variant_runner] batch 21: 8 q in 24.6s (168 q this session), judge calls 2, peak GiB [12.08, 12.12]
+6080.4s 295 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6096.5s 296 [variant_runner] batch 22: 8 q in 23.9s (176 q this session), judge calls 2, peak GiB [11.73, 11.65]
+6105.0s 297 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6123.4s 298 [variant_runner] batch 23: 8 q in 26.9s (184 q this session), judge calls 2, peak GiB [12.15, 12.21]
+6132.9s 299 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6151.7s 300 [variant_runner] batch 24: 8 q in 28.3s (192 q this session), judge calls 2, peak GiB [12.27, 12.36]
+6159.6s 301 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6178.3s 302 [variant_runner] batch 25: 8 q in 26.6s (200 q this session), judge calls 2, peak GiB [12.1, 12.14]
+6185.6s 303 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6200.4s 304 [variant_runner] batch 26: 8 q in 22.0s (208 q this session), judge calls 2, peak GiB [11.76, 11.7]
+6207.1s 305 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6224.4s 306 [variant_runner] batch 27: 8 q in 24.1s (216 q this session), judge calls 2, peak GiB [12.0, 12.01]
+6231.5s 307 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6246.5s 308 [variant_runner] batch 28: 8 q in 22.0s (224 q this session), judge calls 2, peak GiB [12.06, 12.09]
+6253.5s 309 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6270.9s 310 [variant_runner] batch 29: 8 q in 24.5s (232 q this session), judge calls 2, peak GiB [12.01, 12.03]
+6276.9s 311 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6296.7s 312 [variant_runner] batch 30: 8 q in 25.7s (240 q this session), judge calls 2, peak GiB [11.93, 11.92]
+6302.3s 313 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6321.1s 314 [variant_runner] batch 31: 8 q in 24.5s (248 q this session), judge calls 2, peak GiB [12.22, 12.3]
+6327.8s 315 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6345.0s 316 [variant_runner] batch 32: 8 q in 23.8s (256 q this session), judge calls 2, peak GiB [11.9, 11.88]
+6350.2s 317 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6369.1s 318 [variant_runner] batch 33: 8 q in 24.1s (264 q this session), judge calls 2, peak GiB [11.8, 11.75]
+6375.6s 319 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6394.7s 320 [variant_runner] batch 34: 8 q in 25.6s (272 q this session), judge calls 2, peak GiB [12.15, 12.21]
+6399.7s 321 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6414.4s 322 [variant_runner] batch 35: 8 q in 19.7s (280 q this session), judge calls 2, peak GiB [11.86, 11.83]
+6419.2s 323 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6435.4s 324 [variant_runner] batch 36: 8 q in 21.0s (288 q this session), judge calls 2, peak GiB [11.85, 11.82]
+6440.0s 325 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6458.5s 326 [variant_runner] batch 37: 8 q in 23.1s (296 q this session), judge calls 2, peak GiB [12.09, 12.14]
+6462.9s 327 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6481.3s 328 [variant_runner] batch 38: 8 q in 22.8s (304 q this session), judge calls 2, peak GiB [12.11, 12.16]
+6486.3s 329 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6501.5s 330 [variant_runner] batch 39: 8 q in 20.1s (312 q this session), judge calls 2, peak GiB [11.95, 11.95]
+6505.5s 331 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6522.7s 332 [variant_runner] batch 40: 8 q in 21.2s (320 q this session), judge calls 2, peak GiB [11.97, 11.97]
+6526.2s 333 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6548.4s 334 [variant_runner] batch 41: 8 q in 25.7s (328 q this session), judge calls 2, peak GiB [12.01, 12.02]
+6553.1s 335 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6567.4s 336 [variant_runner] batch 42: 8 q in 19.0s (336 q this session), judge calls 2, peak GiB [11.99, 12.0]
+6573.1s 337 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6586.6s 338 [variant_runner] batch 43: 8 q in 19.1s (344 q this session), judge calls 2, peak GiB [11.8, 11.75]
+6590.3s 339 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6603.1s 340 [variant_runner] batch 44: 8 q in 16.5s (352 q this session), judge calls 2, peak GiB [11.79, 11.74]
+6607.3s 341 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6629.2s 342 [variant_runner] batch 45: 8 q in 26.1s (360 q this session), judge calls 2, peak GiB [12.07, 12.1]
+6633.6s 343 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6646.8s 344 [variant_runner] batch 46: 8 q in 17.6s (368 q this session), judge calls 2, peak GiB [11.82, 11.78]
+6650.2s 345 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6666.1s 346 [variant_runner] batch 47: 8 q in 19.3s (376 q this session), judge calls 2, peak GiB [11.99, 12.0]
+6670.4s 347 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6695.6s 348 [variant_runner] batch 48: 8 q in 29.5s (384 q this session), judge calls 2, peak GiB [11.87, 11.84]
+6699.3s 349 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6716.3s 350 [variant_runner] batch 49: 8 q in 20.6s (392 q this session), judge calls 2, peak GiB [11.92, 11.9]
+6719.0s 351 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6738.8s 352 [variant_runner] batch 50: 8 q in 22.5s (400 q this session), judge calls 2, peak GiB [11.94, 11.94]
+6741.5s 353 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6755.9s 354 [variant_runner] batch 51: 8 q in 17.2s (408 q this session), judge calls 2, peak GiB [11.82, 11.78]
+6759.0s 355 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6776.5s 356 [variant_runner] batch 52: 8 q in 20.5s (416 q this session), judge calls 2, peak GiB [11.77, 11.71]
+6779.3s 357 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6797.6s 358 [variant_runner] batch 53: 8 q in 21.1s (424 q this session), judge calls 2, peak GiB [12.05, 12.08]
+6800.1s 359 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6813.6s 360 [variant_runner] batch 54: 8 q in 16.0s (432 q this session), judge calls 2, peak GiB [11.74, 11.67]
+6816.1s 361 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6830.5s 362 [variant_runner] batch 55: 8 q in 16.9s (440 q this session), judge calls 2, peak GiB [11.81, 11.76]
+6833.6s 363 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6855.6s 364 [variant_runner] batch 56: 8 q in 25.0s (448 q this session), judge calls 2, peak GiB [12.18, 12.25]
+6858.2s 365 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6878.5s 366 [variant_runner] batch 57: 8 q in 22.9s (456 q this session), judge calls 2, peak GiB [12.03, 12.06]
+6881.1s 367 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6895.0s 368 [variant_runner] batch 58: 8 q in 16.5s (464 q this session), judge calls 2, peak GiB [11.81, 11.76]
+6898.6s 369 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6921.3s 370 [variant_runner] batch 59: 8 q in 26.3s (472 q this session), judge calls 2, peak GiB [11.74, 11.67]
+6923.8s 371 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6936.2s 372 [variant_runner] batch 60: 8 q in 14.9s (480 q this session), judge calls 2, peak GiB [11.8, 11.75]
+6938.8s 373 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6961.6s 374 [variant_runner] batch 61: 8 q in 25.5s (488 q this session), judge calls 2, peak GiB [11.73, 11.65]
+6964.4s 375 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6979.7s 376 [variant_runner] batch 62: 8 q in 18.1s (496 q this session), judge calls 2, peak GiB [12.01, 12.03]
+6981.8s 377 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+6996.7s 378 [variant_runner] batch 63: 8 q in 17.0s (504 q this session), judge calls 2, peak GiB [11.94, 11.94]
+6999.0s 379 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7019.7s 380 [variant_runner] batch 64: 8 q in 23.0s (512 q this session), judge calls 2, peak GiB [12.06, 12.1]
+7022.6s 381 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7037.0s 382 [variant_runner] batch 65: 8 q in 17.3s (520 q this session), judge calls 2, peak GiB [12.0, 12.02]
+7038.7s 383 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7054.9s 384 [variant_runner] batch 66: 8 q in 17.9s (528 q this session), judge calls 2, peak GiB [11.99, 12.0]
+7057.0s 385 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7078.4s 386 [variant_runner] batch 67: 8 q in 23.6s (536 q this session), judge calls 2, peak GiB [11.98, 11.98]
+7080.6s 387 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7094.5s 388 [variant_runner] batch 68: 8 q in 16.1s (544 q this session), judge calls 2, peak GiB [11.92, 11.91]
+7096.5s 389 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7116.1s 390 [variant_runner] batch 69: 8 q in 21.6s (552 q this session), judge calls 2, peak GiB [11.95, 11.94]
+7118.2s 391 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7133.7s 392 [variant_runner] batch 70: 8 q in 17.6s (560 q this session), judge calls 2, peak GiB [11.6, 11.49]
+7135.8s 393 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7149.8s 394 [variant_runner] batch 71: 8 q in 16.1s (568 q this session), judge calls 2, peak GiB [11.66, 11.57]
+7152.1s 395 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7169.4s 396 [variant_runner] batch 72: 8 q in 19.6s (576 q this session), judge calls 2, peak GiB [12.01, 12.02]
+7171.3s 397 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7189.0s 398 [variant_runner] batch 73: 8 q in 19.6s (584 q this session), judge calls 2, peak GiB [12.2, 12.28]
+7190.4s 399 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7215.3s 400 [variant_runner] batch 74: 8 q in 26.3s (592 q this session), judge calls 2, peak GiB [11.85, 11.82]
+7217.0s 401 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7233.7s 402 [variant_runner] batch 75: 8 q in 18.4s (600 q this session), judge calls 2, peak GiB [12.13, 12.18]
+7235.7s 403 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7251.3s 404 [variant_runner] batch 76: 8 q in 17.6s (608 q this session), judge calls 2, peak GiB [12.05, 12.08]
+7253.8s 405 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7273.7s 406 [variant_runner] batch 77: 8 q in 22.4s (616 q this session), judge calls 2, peak GiB [12.04, 12.07]
+7275.5s 407 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7296.7s 408 [variant_runner] batch 78: 8 q in 22.9s (624 q this session), judge calls 2, peak GiB [11.97, 11.97]
+7298.8s 409 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7315.3s 410 [variant_runner] batch 79: 8 q in 18.6s (632 q this session), judge calls 2, peak GiB [11.81, 11.77]
+7317.3s 411 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7335.8s 412 [variant_runner] batch 80: 8 q in 20.5s (640 q this session), judge calls 2, peak GiB [12.02, 12.04]
+7337.2s 413 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7352.8s 414 [variant_runner] batch 81: 8 q in 17.0s (648 q this session), judge calls 2, peak GiB [12.13, 12.18]
+7354.4s 415 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7369.1s 416 [variant_runner] batch 82: 8 q in 16.2s (656 q this session), judge calls 2, peak GiB [11.94, 11.94]
+7370.9s 417 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7384.4s 418 [variant_runner] batch 83: 8 q in 15.3s (664 q this session), judge calls 2, peak GiB [11.85, 11.82]
+7385.5s 419 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7401.5s 420 [variant_runner] batch 84: 8 q in 17.1s (672 q this session), judge calls 2, peak GiB [11.87, 11.84]
+7403.2s 421 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7419.8s 422 [variant_runner] batch 85: 8 q in 18.3s (680 q this session), judge calls 2, peak GiB [11.96, 11.97]
+7421.1s 423 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7440.6s 424 [variant_runner] batch 86: 8 q in 20.8s (688 q this session), judge calls 2, peak GiB [11.87, 11.85]
+7441.7s 425 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7460.3s 426 [variant_runner] batch 87: 8 q in 19.7s (696 q this session), judge calls 2, peak GiB [12.08, 12.12]
+7461.3s 427 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7477.2s 428 [variant_runner] batch 88: 8 q in 16.9s (704 q this session), judge calls 2, peak GiB [11.71, 11.63]
+7478.6s 429 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7494.2s 430 [variant_runner] batch 89: 8 q in 17.0s (712 q this session), judge calls 2, peak GiB [11.85, 11.81]
+7495.1s 431 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7513.7s 432 [variant_runner] batch 90: 8 q in 19.5s (720 q this session), judge calls 2, peak GiB [12.13, 12.19]
+7515.1s 433 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7534.7s 434 [variant_runner] batch 91: 8 q in 21.0s (728 q this session), judge calls 2, peak GiB [11.91, 11.89]
+7535.8s 435 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7552.6s 436 [variant_runner] batch 92: 8 q in 17.9s (736 q this session), judge calls 2, peak GiB [11.96, 11.96]
+7553.7s 437 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7570.9s 438 [variant_runner] batch 93: 8 q in 18.3s (744 q this session), judge calls 2, peak GiB [11.88, 11.85]
+7572.4s 439 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7594.5s 440 [variant_runner] batch 94: 8 q in 23.5s (752 q this session), judge calls 2, peak GiB [12.0, 12.02]
+7595.4s 441 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7609.5s 442 [variant_runner] batch 95: 8 q in 15.0s (760 q this session), judge calls 2, peak GiB [11.99, 12.0]
+7610.5s 443 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7627.5s 444 [variant_runner] batch 96: 8 q in 18.0s (768 q this session), judge calls 2, peak GiB [11.9, 11.88]
+7628.8s 445 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7645.9s 446 [variant_runner] batch 97: 8 q in 18.4s (776 q this session), judge calls 2, peak GiB [12.12, 12.17]
+7647.4s 447 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7666.5s 448 [variant_runner] batch 98: 8 q in 20.7s (784 q this session), judge calls 2, peak GiB [12.43, 12.58]
+7667.6s 449 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7687.6s 450 [variant_runner] batch 99: 8 q in 21.1s (792 q this session), judge calls 2, peak GiB [11.94, 11.93]
+7688.6s 451 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7704.2s 452 [variant_runner] batch 100: 8 q in 16.5s (800 q this session), judge calls 2, peak GiB [11.9, 11.88]
+7704.9s 453 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7728.8s 454 [variant_runner] batch 101: 8 q in 24.6s (808 q this session), judge calls 2, peak GiB [12.26, 12.35]
+7729.7s 455 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7750.0s 456 [variant_runner] batch 102: 8 q in 21.2s (816 q this session), judge calls 2, peak GiB [12.14, 12.2]
+7751.0s 457 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7766.0s 458 [variant_runner] batch 103: 8 q in 15.9s (824 q this session), judge calls 2, peak GiB [11.83, 11.79]
+7767.0s 459 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7783.0s 460 [variant_runner] batch 104: 8 q in 17.0s (832 q this session), judge calls 2, peak GiB [12.14, 12.19]
+7783.9s 461 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7806.4s 462 [variant_runner] batch 105: 8 q in 23.4s (840 q this session), judge calls 2, peak GiB [12.01, 12.02]
+7807.4s 463 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7824.1s 464 [variant_runner] batch 106: 8 q in 17.7s (848 q this session), judge calls 2, peak GiB [11.91, 11.89]
+7825.0s 465 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7841.0s 466 [variant_runner] batch 107: 8 q in 16.9s (856 q this session), judge calls 2, peak GiB [11.88, 11.86]
+7841.9s 467 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7857.7s 468 [variant_runner] batch 108: 8 q in 16.7s (864 q this session), judge calls 2, peak GiB [11.78, 11.73]
+7858.5s 469 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7880.6s 470 [variant_runner] batch 109: 8 q in 22.9s (872 q this session), judge calls 2, peak GiB [12.24, 12.33]
+7881.8s 471 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7900.8s 472 [variant_runner] batch 110: 8 q in 20.2s (880 q this session), judge calls 2, peak GiB [11.84, 11.81]
+7901.9s 473 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7917.7s 474 [variant_runner] batch 111: 8 q in 16.9s (888 q this session), judge calls 2, peak GiB [11.87, 11.84]
+7918.8s 475 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7934.0s 476 [variant_runner] batch 112: 8 q in 16.3s (896 q this session), judge calls 2, peak GiB [11.88, 11.86]
+7935.0s 477 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7951.5s 478 [variant_runner] batch 113: 8 q in 17.5s (904 q this session), judge calls 2, peak GiB [11.81, 11.76]
+7952.0s 479 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7967.2s 480 [variant_runner] batch 114: 8 q in 15.7s (912 q this session), judge calls 2, peak GiB [11.81, 11.76]
+7968.3s 481 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+7985.1s 482 [variant_runner] batch 115: 8 q in 17.9s (920 q this session), judge calls 2, peak GiB [11.81, 11.76]
+7985.8s 483 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8003.7s 484 [variant_runner] batch 116: 8 q in 18.6s (928 q this session), judge calls 2, peak GiB [11.85, 11.82]
+8004.4s 485 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8019.1s 486 [variant_runner] batch 117: 8 q in 15.4s (936 q this session), judge calls 2, peak GiB [11.85, 11.82]
+8019.7s 487 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8046.5s 488 [variant_runner] batch 118: 8 q in 27.4s (944 q this session), judge calls 2, peak GiB [12.09, 12.13]
+8047.4s 489 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8067.8s 490 [variant_runner] batch 119: 8 q in 21.3s (952 q this session), judge calls 2, peak GiB [12.05, 12.08]
+8068.6s 491 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8084.0s 492 [variant_runner] batch 120: 8 q in 16.2s (960 q this session), judge calls 2, peak GiB [11.92, 11.9]
+8084.8s 493 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8101.9s 494 [variant_runner] batch 121: 8 q in 17.9s (968 q this session), judge calls 2, peak GiB [12.02, 12.04]
+8102.9s 495 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8120.1s 496 [variant_runner] batch 122: 8 q in 18.1s (976 q this session), judge calls 2, peak GiB [11.87, 11.84]
+8120.9s 497 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8141.5s 498 [variant_runner] batch 123: 8 q in 21.5s (984 q this session), judge calls 2, peak GiB [12.43, 12.58]
+8142.2s 499 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8167.7s 500 [variant_runner] batch 124: 8 q in 26.2s (992 q this session), judge calls 2, peak GiB [12.05, 12.08]
+8168.6s 501 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8185.1s 502 [variant_runner] batch 125: 8 q in 17.4s (1000 q this session), judge calls 2, peak GiB [11.86, 11.83]
+8185.3s 503 Generation complete.
+8189.0s 504 $ /tmp/s2g/venv/bin/python evaluate_S2G-RAG.py --experiment_name hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge
+8191.4s 505 S2G-RAG EM: 36.900
+8191.4s 506 S2G-RAG F1: 48.352
+8191.4s 507 Total Data Points: 1000
+8192.2s 508 {"experiment": "hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge", "n": 1000, "EM": 36.9, "F1": 48.352, "correct_retrieval": 0.355}
+8192.2s 509 
+8192.2s 510 ######################### T9_e5 #########################
+8192.2s 511 T9_e5: questions 0..999 -> /kaggle/working/results/runs/hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge
+8192.2s 512 $ /tmp/s2g/venv/bin/python /tmp/s2g_scripts/table_runner.py --no_judge --no_extractor --fp16 --t4x2 --max_mem0 6GiB --max_mem1 12GiB --meta_out /kaggle/working/results/runs/hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge/run_meta.jsonl --timing_log /kaggle/working/results/runs/hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge/timing.jsonl --experiment_name hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge --dataset_name hotpotqa --input_path /tmp/s2g/repo/data/original/hotpotqa_dev.csv --output_path /kaggle/working/results/runs/hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge/predictions.csv --log_path /kaggle/working/results/runs/hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge/log.txt --start_index 0 --end_index 1000 --batch_size 8 --max_turns 1 --top_docs 6 --remove_repeat_docs
+8201.1s 513 [table_runner] retrieval from /kaggle/working/results/retrieval/retrieval_e5.jsonl (1000 questions)
+8201.1s 514 [variant_runner] variant=noext+nojudge  switches={'no_extractor': True, 'no_judge': True, 'timing_log': '/kaggle/working/results/runs/hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge/timing.jsonl', 'meta_out': '/kaggle/working/results/runs/hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge/run_meta.jsonl', 'fp16': True, 't4x2': True, 'max_mem0': '6GiB', 'max_mem1': '12GiB'}
+8211.8s 515 `torch_dtype` is deprecated! Use `dtype` instead!
+8295.3s 516 [INFO] Loading sufficiency LoRA from /tmp/s2g/repo/LoraCheckpoint
+8298.1s 517 [variant_runner] loaded: {"reasoner": {"class": "LlamaForCausalLM", "dtype": "torch.float16", "modules_per_device": {"0": 10, "1": 26}, "has_lora": false}, "judge": {"class": "PeftModelForCausalLM", "dtype": "torch.float16", "device": "cuda:0", "has_lora": true}}
+8298.6s 518 [Subset] Using rows [0, 1000) -> 1000 rows
+8298.6s 519 Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+8298.7s 520 The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+8298.7s 521 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8314.8s 522 [variant_runner] batch 1: 8 q in 16.2s (8 q this session), judge calls 2, peak GiB [12.06, 12.09]
+8314.9s 523 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8331.3s 524 [variant_runner] batch 2: 8 q in 16.5s (16 q this session), judge calls 2, peak GiB [11.81, 11.77]
+8331.4s 525 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8350.8s 526 [variant_runner] batch 3: 8 q in 19.4s (24 q this session), judge calls 2, peak GiB [11.86, 11.83]
+8350.8s 527 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8367.5s 528 [variant_runner] batch 4: 8 q in 16.7s (32 q this session), judge calls 2, peak GiB [12.05, 12.08]
+8367.5s 529 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8395.2s 530 [variant_runner] batch 5: 8 q in 27.8s (40 q this session), judge calls 2, peak GiB [12.08, 12.12]
+8395.3s 531 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8412.7s 532 [variant_runner] batch 6: 8 q in 17.4s (48 q this session), judge calls 2, peak GiB [12.27, 12.37]
+8412.7s 533 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8429.1s 534 [variant_runner] batch 7: 8 q in 16.5s (56 q this session), judge calls 2, peak GiB [11.83, 11.79]
+8429.1s 535 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8452.8s 536 [variant_runner] batch 8: 8 q in 23.6s (64 q this session), judge calls 2, peak GiB [11.94, 11.94]
+8452.8s 537 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8466.9s 538 [variant_runner] batch 9: 8 q in 14.1s (72 q this session), judge calls 2, peak GiB [11.96, 11.96]
+8466.9s 539 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8485.1s 540 [variant_runner] batch 10: 8 q in 18.1s (80 q this session), judge calls 2, peak GiB [11.96, 11.96]
+8485.1s 541 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8505.5s 542 [variant_runner] batch 11: 8 q in 20.5s (88 q this session), judge calls 2, peak GiB [11.84, 11.81]
+8505.5s 543 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8517.8s 544 [variant_runner] batch 12: 8 q in 12.2s (96 q this session), judge calls 2, peak GiB [11.74, 11.68]
+8517.8s 545 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8534.3s 546 [variant_runner] batch 13: 8 q in 16.5s (104 q this session), judge calls 2, peak GiB [11.91, 11.9]
+8534.3s 547 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8549.6s 548 [variant_runner] batch 14: 8 q in 15.2s (112 q this session), judge calls 2, peak GiB [11.73, 11.66]
+8549.6s 549 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8563.2s 550 [variant_runner] batch 15: 8 q in 13.7s (120 q this session), judge calls 2, peak GiB [11.85, 11.82]
+8563.3s 551 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8583.1s 552 [variant_runner] batch 16: 8 q in 19.8s (128 q this session), judge calls 2, peak GiB [11.89, 11.87]
+8583.1s 553 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8599.9s 554 [variant_runner] batch 17: 8 q in 16.9s (136 q this session), judge calls 2, peak GiB [11.89, 11.87]
+8600.0s 555 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8618.7s 556 [variant_runner] batch 18: 8 q in 18.8s (144 q this session), judge calls 2, peak GiB [12.17, 12.24]
+8618.7s 557 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8642.2s 558 [variant_runner] batch 19: 8 q in 23.5s (152 q this session), judge calls 2, peak GiB [12.32, 12.44]
+8642.3s 559 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8661.9s 560 [variant_runner] batch 20: 8 q in 19.6s (160 q this session), judge calls 2, peak GiB [11.87, 11.85]
+8661.9s 561 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8682.1s 562 [variant_runner] batch 21: 8 q in 20.2s (168 q this session), judge calls 2, peak GiB [11.95, 11.95]
+8682.1s 563 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8704.4s 564 [variant_runner] batch 22: 8 q in 22.3s (176 q this session), judge calls 2, peak GiB [11.94, 11.93]
+8704.4s 565 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8718.4s 566 [variant_runner] batch 23: 8 q in 14.0s (184 q this session), judge calls 2, peak GiB [11.79, 11.74]
+8718.4s 567 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8741.5s 568 [variant_runner] batch 24: 8 q in 23.0s (192 q this session), judge calls 2, peak GiB [12.3, 12.4]
+8741.5s 569 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8760.5s 570 [variant_runner] batch 25: 8 q in 19.1s (200 q this session), judge calls 2, peak GiB [12.35, 12.48]
+8760.6s 571 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8780.5s 572 [variant_runner] batch 26: 8 q in 19.9s (208 q this session), judge calls 2, peak GiB [12.06, 12.1]
+8780.5s 573 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8796.2s 574 [variant_runner] batch 27: 8 q in 15.7s (216 q this session), judge calls 2, peak GiB [11.86, 11.83]
+8796.2s 575 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8811.2s 576 [variant_runner] batch 28: 8 q in 14.9s (224 q this session), judge calls 2, peak GiB [12.03, 12.05]
+8811.2s 577 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8825.9s 578 [variant_runner] batch 29: 8 q in 14.7s (232 q this session), judge calls 2, peak GiB [11.8, 11.75]
+8825.9s 579 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8842.9s 580 [variant_runner] batch 30: 8 q in 17.0s (240 q this session), judge calls 2, peak GiB [11.84, 11.8]
+8842.9s 581 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8864.5s 582 [variant_runner] batch 31: 8 q in 21.6s (248 q this session), judge calls 2, peak GiB [12.12, 12.17]
+8864.6s 583 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8884.1s 584 [variant_runner] batch 32: 8 q in 19.5s (256 q this session), judge calls 2, peak GiB [12.03, 12.05]
+8884.1s 585 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8900.8s 586 [variant_runner] batch 33: 8 q in 16.8s (264 q this session), judge calls 2, peak GiB [11.77, 11.71]
+8900.9s 587 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8923.8s 588 [variant_runner] batch 34: 8 q in 22.9s (272 q this session), judge calls 2, peak GiB [12.1, 12.15]
+8923.8s 589 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8937.3s 590 [variant_runner] batch 35: 8 q in 13.6s (280 q this session), judge calls 2, peak GiB [11.84, 11.81]
+8937.4s 591 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8950.7s 592 [variant_runner] batch 36: 8 q in 13.3s (288 q this session), judge calls 2, peak GiB [11.86, 11.83]
+8950.7s 593 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8971.6s 594 [variant_runner] batch 37: 8 q in 20.9s (296 q this session), judge calls 2, peak GiB [12.04, 12.06]
+8971.7s 595 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+8988.9s 596 [variant_runner] batch 38: 8 q in 17.3s (304 q this session), judge calls 2, peak GiB [12.05, 12.08]
+8989.0s 597 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9002.3s 598 [variant_runner] batch 39: 8 q in 13.3s (312 q this session), judge calls 2, peak GiB [11.89, 11.87]
+9002.3s 599 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9019.6s 600 [variant_runner] batch 40: 8 q in 17.3s (320 q this session), judge calls 2, peak GiB [12.05, 12.08]
+9019.6s 601 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9042.7s 602 [variant_runner] batch 41: 8 q in 23.1s (328 q this session), judge calls 2, peak GiB [12.04, 12.07]
+9042.7s 603 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9055.4s 604 [variant_runner] batch 42: 8 q in 12.6s (336 q this session), judge calls 2, peak GiB [11.85, 11.81]
+9055.4s 605 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9076.2s 606 [variant_runner] batch 43: 8 q in 20.8s (344 q this session), judge calls 2, peak GiB [11.86, 11.83]
+9076.3s 607 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9094.9s 608 [variant_runner] batch 44: 8 q in 18.6s (352 q this session), judge calls 2, peak GiB [11.86, 11.83]
+9094.9s 609 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9110.3s 610 [variant_runner] batch 45: 8 q in 15.4s (360 q this session), judge calls 2, peak GiB [11.81, 11.76]
+9110.3s 611 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9125.0s 612 [variant_runner] batch 46: 8 q in 14.7s (368 q this session), judge calls 2, peak GiB [11.97, 11.98]
+9125.0s 613 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9139.1s 614 [variant_runner] batch 47: 8 q in 14.1s (376 q this session), judge calls 2, peak GiB [11.92, 11.91]
+9139.1s 615 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9156.4s 616 [variant_runner] batch 48: 8 q in 17.2s (384 q this session), judge calls 2, peak GiB [11.77, 11.71]
+9156.4s 617 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9174.4s 618 [variant_runner] batch 49: 8 q in 18.0s (392 q this session), judge calls 2, peak GiB [12.01, 12.02]
+9174.4s 619 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9196.4s 620 [variant_runner] batch 50: 8 q in 22.0s (400 q this session), judge calls 2, peak GiB [12.0, 12.01]
+9196.4s 621 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9216.2s 622 [variant_runner] batch 51: 8 q in 19.8s (408 q this session), judge calls 2, peak GiB [12.14, 12.2]
+9216.2s 623 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9235.3s 624 [variant_runner] batch 52: 8 q in 19.1s (416 q this session), judge calls 2, peak GiB [12.14, 12.2]
+9235.3s 625 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9253.8s 626 [variant_runner] batch 53: 8 q in 18.5s (424 q this session), judge calls 2, peak GiB [11.84, 11.8]
+9253.8s 627 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9270.7s 628 [variant_runner] batch 54: 8 q in 16.9s (432 q this session), judge calls 2, peak GiB [12.15, 12.21]
+9270.7s 629 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9285.6s 630 [variant_runner] batch 55: 8 q in 14.9s (440 q this session), judge calls 2, peak GiB [11.7, 11.62]
+9285.6s 631 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9301.4s 632 [variant_runner] batch 56: 8 q in 15.8s (448 q this session), judge calls 2, peak GiB [11.74, 11.67]
+9301.4s 633 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9325.6s 634 [variant_runner] batch 57: 8 q in 24.1s (456 q this session), judge calls 2, peak GiB [12.1, 12.15]
+9325.6s 635 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9342.0s 636 [variant_runner] batch 58: 8 q in 16.4s (464 q this session), judge calls 2, peak GiB [11.95, 11.95]
+9342.0s 637 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9362.5s 638 [variant_runner] batch 59: 8 q in 20.5s (472 q this session), judge calls 2, peak GiB [12.01, 12.03]
+9362.5s 639 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9387.1s 640 [variant_runner] batch 60: 8 q in 24.6s (480 q this session), judge calls 2, peak GiB [12.2, 12.28]
+9387.1s 641 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9412.0s 642 [variant_runner] batch 61: 8 q in 24.9s (488 q this session), judge calls 2, peak GiB [12.17, 12.24]
+9412.0s 643 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9429.2s 644 [variant_runner] batch 62: 8 q in 17.2s (496 q this session), judge calls 2, peak GiB [12.22, 12.31]
+9429.2s 645 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9445.8s 646 [variant_runner] batch 63: 8 q in 16.6s (504 q this session), judge calls 2, peak GiB [11.99, 12.0]
+9445.8s 647 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9464.9s 648 [variant_runner] batch 64: 8 q in 19.1s (512 q this session), judge calls 2, peak GiB [12.15, 12.21]
+9465.0s 649 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9480.6s 650 [variant_runner] batch 65: 8 q in 15.6s (520 q this session), judge calls 2, peak GiB [11.97, 11.98]
+9480.6s 651 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9496.3s 652 [variant_runner] batch 66: 8 q in 15.7s (528 q this session), judge calls 2, peak GiB [11.99, 12.0]
+9496.3s 653 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9510.7s 654 [variant_runner] batch 67: 8 q in 14.4s (536 q this session), judge calls 2, peak GiB [12.04, 12.07]
+9510.7s 655 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9524.8s 656 [variant_runner] batch 68: 8 q in 14.1s (544 q this session), judge calls 2, peak GiB [11.97, 11.98]
+9524.8s 657 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9539.7s 658 [variant_runner] batch 69: 8 q in 14.9s (552 q this session), judge calls 2, peak GiB [11.85, 11.81]
+9539.7s 659 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9560.1s 660 [variant_runner] batch 70: 8 q in 20.4s (560 q this session), judge calls 2, peak GiB [12.2, 12.27]
+9560.2s 661 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9579.0s 662 [variant_runner] batch 71: 8 q in 18.8s (568 q this session), judge calls 2, peak GiB [11.78, 11.72]
+9579.0s 663 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9595.9s 664 [variant_runner] batch 72: 8 q in 16.9s (576 q this session), judge calls 2, peak GiB [11.93, 11.92]
+9596.0s 665 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9615.5s 666 [variant_runner] batch 73: 8 q in 19.6s (584 q this session), judge calls 2, peak GiB [11.97, 11.97]
+9615.5s 667 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9640.7s 668 [variant_runner] batch 74: 8 q in 25.2s (592 q this session), judge calls 2, peak GiB [11.87, 11.85]
+9640.8s 669 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9654.6s 670 [variant_runner] batch 75: 8 q in 13.8s (600 q this session), judge calls 2, peak GiB [11.77, 11.71]
+9654.6s 671 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9674.4s 672 [variant_runner] batch 76: 8 q in 19.8s (608 q this session), judge calls 2, peak GiB [12.0, 12.02]
+9674.4s 673 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9696.2s 674 [variant_runner] batch 77: 8 q in 21.8s (616 q this session), judge calls 2, peak GiB [12.21, 12.28]
+9696.2s 675 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9716.0s 676 [variant_runner] batch 78: 8 q in 19.8s (624 q this session), judge calls 2, peak GiB [11.99, 12.0]
+9716.0s 677 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9732.1s 678 [variant_runner] batch 79: 8 q in 16.1s (632 q this session), judge calls 2, peak GiB [12.06, 12.1]
+9732.1s 679 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9748.8s 680 [variant_runner] batch 80: 8 q in 16.7s (640 q this session), judge calls 2, peak GiB [11.91, 11.9]
+9748.8s 681 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9763.7s 682 [variant_runner] batch 81: 8 q in 14.9s (648 q this session), judge calls 2, peak GiB [12.04, 12.07]
+9763.7s 683 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9780.7s 684 [variant_runner] batch 82: 8 q in 17.0s (656 q this session), judge calls 2, peak GiB [11.91, 11.89]
+9780.7s 685 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9797.2s 686 [variant_runner] batch 83: 8 q in 16.4s (664 q this session), judge calls 2, peak GiB [11.91, 11.89]
+9797.2s 687 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9819.0s 688 [variant_runner] batch 84: 8 q in 21.9s (672 q this session), judge calls 2, peak GiB [11.9, 11.89]
+9819.0s 689 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9833.6s 690 [variant_runner] batch 85: 8 q in 14.6s (680 q this session), judge calls 2, peak GiB [11.81, 11.77]
+9833.6s 691 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9853.6s 692 [variant_runner] batch 86: 8 q in 20.0s (688 q this session), judge calls 2, peak GiB [12.14, 12.19]
+9853.7s 693 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9872.4s 694 [variant_runner] batch 87: 8 q in 18.8s (696 q this session), judge calls 2, peak GiB [11.98, 11.98]
+9872.4s 695 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9889.3s 696 [variant_runner] batch 88: 8 q in 16.9s (704 q this session), judge calls 2, peak GiB [11.97, 11.97]
+9889.4s 697 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9905.7s 698 [variant_runner] batch 89: 8 q in 16.3s (712 q this session), judge calls 2, peak GiB [11.81, 11.76]
+9905.7s 699 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9920.3s 700 [variant_runner] batch 90: 8 q in 14.6s (720 q this session), judge calls 2, peak GiB [12.0, 12.01]
+9920.3s 701 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9938.2s 702 [variant_runner] batch 91: 8 q in 17.9s (728 q this session), judge calls 2, peak GiB [12.21, 12.29]
+9938.2s 703 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9957.3s 704 [variant_runner] batch 92: 8 q in 19.1s (736 q this session), judge calls 2, peak GiB [11.81, 11.76]
+9957.3s 705 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9973.9s 706 [variant_runner] batch 93: 8 q in 16.6s (744 q this session), judge calls 2, peak GiB [11.88, 11.86]
+9973.9s 707 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+9989.8s 708 [variant_runner] batch 94: 8 q in 15.9s (752 q this session), judge calls 2, peak GiB [11.87, 11.84]
+9989.8s 709 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10005.5s 710 [variant_runner] batch 95: 8 q in 15.7s (760 q this session), judge calls 2, peak GiB [11.93, 11.92]
+10005.5s 711 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10021.5s 712 [variant_runner] batch 96: 8 q in 16.0s (768 q this session), judge calls 2, peak GiB [11.94, 11.94]
+10021.5s 713 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10039.9s 714 [variant_runner] batch 97: 8 q in 18.4s (776 q this session), judge calls 2, peak GiB [12.13, 12.18]
+10039.9s 715 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10055.7s 716 [variant_runner] batch 98: 8 q in 15.8s (784 q this session), judge calls 2, peak GiB [12.08, 12.12]
+10055.7s 717 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10072.4s 718 [variant_runner] batch 99: 8 q in 16.7s (792 q this session), judge calls 2, peak GiB [11.92, 11.9]
+10072.4s 719 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10086.1s 720 [variant_runner] batch 100: 8 q in 13.7s (800 q this session), judge calls 2, peak GiB [11.87, 11.84]
+10086.1s 721 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10103.1s 722 [variant_runner] batch 101: 8 q in 17.0s (808 q this session), judge calls 2, peak GiB [11.93, 11.92]
+10103.1s 723 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10121.1s 724 [variant_runner] batch 102: 8 q in 18.0s (816 q this session), judge calls 2, peak GiB [12.12, 12.17]
+10121.1s 725 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10141.2s 726 [variant_runner] batch 103: 8 q in 20.1s (824 q this session), judge calls 2, peak GiB [12.22, 12.31]
+10141.2s 727 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10157.0s 728 [variant_runner] batch 104: 8 q in 15.9s (832 q this session), judge calls 2, peak GiB [11.99, 12.0]
+10157.0s 729 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10170.7s 730 [variant_runner] batch 105: 8 q in 13.6s (840 q this session), judge calls 2, peak GiB [11.85, 11.81]
+10170.7s 731 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10186.0s 732 [variant_runner] batch 106: 8 q in 15.3s (848 q this session), judge calls 2, peak GiB [11.96, 11.96]
+10186.0s 733 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10211.1s 734 [variant_runner] batch 107: 8 q in 25.1s (856 q this session), judge calls 2, peak GiB [12.38, 12.51]
+10211.1s 735 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10233.8s 736 [variant_runner] batch 108: 8 q in 22.7s (864 q this session), judge calls 2, peak GiB [12.0, 12.01]
+10233.8s 737 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10257.2s 738 [variant_runner] batch 109: 8 q in 23.4s (872 q this session), judge calls 2, peak GiB [11.95, 11.95]
+10257.3s 739 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10274.7s 740 [variant_runner] batch 110: 8 q in 17.4s (880 q this session), judge calls 2, peak GiB [11.94, 11.93]
+10274.7s 741 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10295.7s 742 [variant_runner] batch 111: 8 q in 21.0s (888 q this session), judge calls 2, peak GiB [11.96, 11.97]
+10295.7s 743 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10311.5s 744 [variant_runner] batch 112: 8 q in 15.7s (896 q this session), judge calls 2, peak GiB [11.89, 11.87]
+10311.5s 745 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10333.5s 746 [variant_runner] batch 113: 8 q in 22.1s (904 q this session), judge calls 2, peak GiB [11.91, 11.89]
+10333.5s 747 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10349.9s 748 [variant_runner] batch 114: 8 q in 16.3s (912 q this session), judge calls 2, peak GiB [11.65, 11.56]
+10349.9s 749 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10364.6s 750 [variant_runner] batch 115: 8 q in 14.7s (920 q this session), judge calls 2, peak GiB [11.71, 11.64]
+10364.6s 751 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10383.4s 752 [variant_runner] batch 116: 8 q in 18.8s (928 q this session), judge calls 2, peak GiB [11.97, 11.97]
+10383.4s 753 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10397.8s 754 [variant_runner] batch 117: 8 q in 14.4s (936 q this session), judge calls 2, peak GiB [12.02, 12.04]
+10397.8s 755 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10414.9s 756 [variant_runner] batch 118: 8 q in 17.1s (944 q this session), judge calls 2, peak GiB [11.9, 11.88]
+10414.9s 757 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10431.5s 758 [variant_runner] batch 119: 8 q in 16.6s (952 q this session), judge calls 2, peak GiB [12.01, 12.02]
+10431.6s 759 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10449.4s 760 [variant_runner] batch 120: 8 q in 17.8s (960 q this session), judge calls 2, peak GiB [12.03, 12.05]
+10449.4s 761 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10464.7s 762 [variant_runner] batch 121: 8 q in 15.3s (968 q this session), judge calls 2, peak GiB [11.99, 12.0]
+10464.7s 763 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10487.4s 764 [variant_runner] batch 122: 8 q in 22.7s (976 q this session), judge calls 2, peak GiB [12.01, 12.03]
+10487.4s 765 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10507.5s 766 [variant_runner] batch 123: 8 q in 20.2s (984 q this session), judge calls 2, peak GiB [12.07, 12.11]
+10507.6s 767 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10521.5s 768 [variant_runner] batch 124: 8 q in 14.0s (992 q this session), judge calls 2, peak GiB [11.92, 11.9]
+10521.6s 769 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10536.8s 770 [variant_runner] batch 125: 8 q in 15.3s (1000 q this session), judge calls 2, peak GiB [11.81, 11.76]
+10536.9s 771 Generation complete.
+10540.6s 772 $ /tmp/s2g/venv/bin/python evaluate_S2G-RAG.py --experiment_name hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge
+10542.5s 773 S2G-RAG EM: 34.700
+10542.5s 774 S2G-RAG F1: 44.234
+10542.5s 775 Total Data Points: 1000
+10543.3s 776 {"experiment": "hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge", "n": 1000, "EM": 34.7, "F1": 44.234, "correct_retrieval": 0.438}
+10543.5s 777 Standard RAG / full S2G-RAG time: ours 0.250, paper 0.235
+10543.5s 778 no extractor / full S2G-RAG time: ours 1.406, paper 1.216
+10543.6s 779 
+10543.6s 780 T9_bm25
+10543.8s 781 
+10543.8s 782 T9_e5
+10544.3s 783 T9_bm25: questions 0..15 -> /kaggle/working/results/checks/table_runner_with_bm25_n16
+10544.3s 784 $ /tmp/s2g/venv/bin/python /tmp/s2g_scripts/table_runner.py --no_judge --no_extractor --fp16 --t4x2 --max_mem0 6GiB --max_mem1 12GiB --meta_out /kaggle/working/results/checks/table_runner_with_bm25_n16/run_meta.jsonl --timing_log /kaggle/working/results/checks/table_runner_with_bm25_n16/timing.jsonl --experiment_name table_runner_with_bm25_n16 --dataset_name hotpotqa --input_path /tmp/s2g/repo/data/original/hotpotqa_dev.csv --output_path /kaggle/working/results/checks/table_runner_with_bm25_n16/predictions.csv --log_path /kaggle/working/results/checks/table_runner_with_bm25_n16/log.txt --start_index 0 --end_index 16 --batch_size 8 --max_turns 1 --top_docs 6 --remove_repeat_docs
+10552.8s 785 [table_runner] retrieval from /kaggle/working/results/retrieval/retrieval_bm25.jsonl (1000 questions)
+10552.8s 786 [variant_runner] variant=noext+nojudge  switches={'no_extractor': True, 'no_judge': True, 'timing_log': '/kaggle/working/results/checks/table_runner_with_bm25_n16/timing.jsonl', 'meta_out': '/kaggle/working/results/checks/table_runner_with_bm25_n16/run_meta.jsonl', 'fp16': True, 't4x2': True, 'max_mem0': '6GiB', 'max_mem1': '12GiB'}
+10563.5s 787 `torch_dtype` is deprecated! Use `dtype` instead!
+10647.8s 788 [INFO] Loading sufficiency LoRA from /tmp/s2g/repo/LoraCheckpoint
+10650.6s 789 [variant_runner] loaded: {"reasoner": {"class": "LlamaForCausalLM", "dtype": "torch.float16", "modules_per_device": {"0": 10, "1": 26}, "has_lora": false}, "judge": {"class": "PeftModelForCausalLM", "dtype": "torch.float16", "device": "cuda:0", "has_lora": true}}
+10651.1s 790 [Subset] Using rows [0, 16) -> 16 rows
+10651.1s 791 Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+10651.1s 792 The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+10651.1s 793 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10672.6s 794 [variant_runner] batch 1: 8 q in 21.5s (8 q this session), judge calls 2, peak GiB [12.14, 12.2]
+10672.6s 795 Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+10687.7s 796 [variant_runner] batch 2: 8 q in 15.0s (16 q this session), judge calls 2, peak GiB [11.79, 11.73]
+10687.7s 797 Generation complete.
+10691.7s 798 PASS a_T9_bm25_pages_equal_the_bm25_table {'same': 1.0, 'questions': 1000}
+10691.7s 799 PASS a_T9_bm25_pages_equal_task8_one_search {'same': 1.0, 'questions': 1000}
+10691.7s 800 PASS b_table_runner_rows_identical_to_the_runner {'same': 1.0, 'rows': [32, 32]}
+10691.7s 801 PASS c_T9_e5_pages_equal_the_e5_table {'same': 1.0, 'questions': 1000}
+10691.7s 802 PASS d_T9_bm25_correct_retrieval_equals_the_table True
+10691.7s 803 PASS d_T9_e5_correct_retrieval_equals_the_table True
+10691.9s 804 session time 2.97 h
+10691.9s 805 
+10692.4s 806 T9_bm25 -> /kaggle/working/results/runs/hotpotqa_s2g_bm25_n1000_t1_k6_noext+nojudge
+10692.4s 807 log.txt                      0.00 MB
+10692.4s 808 predictions.csv             17.64 MB
+10692.4s 809 predictions.csv.gz           2.56 MB
+10692.4s 810 result.json                  0.00 MB
+10692.4s 811 run_meta.jsonl               0.00 MB
+10692.4s 812 timing.jsonl                 0.02 MB
+10692.4s 813 T9_e5 -> /kaggle/working/results/runs/hotpotqa_s2g_e5_n1000_t1_k6_noext+nojudge
+10692.4s 814 log.txt                      0.00 MB
+10692.4s 815 predictions.csv             17.88 MB
+10692.4s 816 predictions.csv.gz           2.65 MB
+10692.4s 817 result.json                  0.00 MB
+10692.4s 818 run_meta.jsonl               0.00 MB
+10692.4s 819 timing.jsonl                 0.02 MB
+10692.4s 820 
+10692.4s 821 Commit to your branch, one folder per run, results/runs/<experiment>/: result.json, log.txt, timing.jsonl, run_meta.jsonl, predictions.csv.gz (not the plain predictions.csv).
+10692.4s 822 Also worth committing: results/retrieval/*.jsonl.gz (BM25 and E5 rankings, A3 can reuse them), results/checks/t9_checks.json and results/t9_summary.csv.
+10692.4s 823 
+10692.4s 824 New E5 embeddings in /kaggle/working/s2g_e5_hotpotqa/e5_intfloat_e5-base-v2_ircot_hotpotqa_fullwiki_kirag_title_context_v1_title__context_: open this version's Output -> New Dataset -> name it s2g-hotpotqa-e5, share it with the team, and attach it as Input next time.
+10696.5s 825 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+10696.5s 826 cells[i][c] = re.sub('\\\\\|', '|', cell)
+10696.8s 827 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+10696.8s 828 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+10698.6s 829 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+10698.8s 830 [NbConvertApp] Writing 191780 bytes to __notebook__.ipynb
+10701.3s 831 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+10702.4s 832 [NbConvertApp] Writing 634548 bytes to __results__.html
