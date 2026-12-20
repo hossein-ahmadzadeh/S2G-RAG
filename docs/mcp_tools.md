@@ -125,7 +125,7 @@ async with Client(target) as c:
     pages = r.structured_content["pages"]
 ```
 
-**Several clients:** with HTTP, all clients share one server and one set of models. With in-memory and stdio, every new client starts the server again. So open one client and share it between your coroutines, because parallel calls on one client work.
+**Several clients:** with HTTP, all clients share one server and one set of models. With in-memory, all clients in one Python process share the loaded models, and the batcher too if the server settings are the same. With stdio, every new client starts a new server process and loads the models again, so open one client and share it between your coroutines. Parallel calls on one client work.
 
 ## Running the server
 
