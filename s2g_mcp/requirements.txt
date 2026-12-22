@@ -1,0 +1,3 @@
+# MCP server (Extension A). Install next to the S2G-RAG packages, not instead of them
+mcp[cli]==2.3.0
+pydantic==2.14.4
