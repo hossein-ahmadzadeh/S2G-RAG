@@ -289,8 +289,11 @@ def sampling_world(mode):
 def test_mining_flags_parse_and_name():
     flags, _ = vr.parse_flags(["--split", "train", "--judge_samples", "4", "--judge_log", "j.jsonl"])
     assert flags.judge_temperature == 0.8 and vr.variant_name(flags) == "train+s4t0.8"
+    # The notebook names the run from VARIANT_FLAGS alone, before it adds --judge_log: that must parse.
+    alone, _ = vr.parse_flags(["--split", "train", "--judge_samples", "4", "--judge_temperature", "0.8"])
+    assert vr.variant_name(alone) == "train+s4t0.8"
     with pytest.raises(SystemExit):
-        vr.parse_flags(["--judge_samples", "4"])  # samples go only to the judge log
+        vr.main(["--judge_samples", "4"])  # a real run still needs the judge log: samples go only there
     with pytest.raises(SystemExit):
         vr.parse_flags(["--judge_samples", "4", "--judge_log", "j", "--no_judge"])
 

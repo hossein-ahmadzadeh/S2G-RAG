@@ -89,8 +89,6 @@ def parse_flags(argv):
         parser.error("--stop_only and --never_stop together equal --no_judge; use that instead")
     if flags.judge_samples < 0:
         parser.error("--judge_samples must be 0 or more")
-    if flags.judge_samples and not flags.judge_log:
-        parser.error("--judge_samples writes only to the judge log: also pass --judge_log")
     if flags.judge_samples and flags.no_judge:
         parser.error("--judge_samples needs the judge: do not combine it with --no_judge")
     return flags, rest
@@ -613,6 +611,10 @@ def _git_commit():
 # --------------------------------------------------------------------------- main
 def main(argv=None):
     flags, rest = parse_flags(sys.argv[1:] if argv is None else argv)
+    # Checked here, not in parse_flags(): the notebook parses VARIANT_FLAGS alone (to name the run) and adds
+    # --judge_log later on the command line.
+    if flags.judge_samples and not flags.judge_log:
+        build_parser().error("--judge_samples writes only to the judge log: also pass --judge_log")
     sys.argv = [os.path.join(REPO_ROOT, "inference", "inference_bm25.py")] + rest  # the authors' parse_args()
 
     import inference_bm25 as s2g
