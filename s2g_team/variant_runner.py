@@ -22,6 +22,7 @@ Switches (see docs/Team_Plan_Detailed.html, section 8 Hossein, step 2):
                        NaiveGen     = --no_judge + authors' --max_turns 0                  (Task 10)
     Extension A        --stop_only, --never_stop (A1)   --no_gap_hints (A2)
     Extension B        --reasoner_quant {8bit,4bit} (B2)
+                       --split train --judge_samples 4 --judge_temperature 0.8 (B1 mining, see _sample_judge)
     Sensitivity        --max_gap_items K  (paper says K=1, code uses up to 3; TriviaQA 1)
     Logging            --judge_log PATH  --timing_log PATH  --meta_out PATH  (outputs unchanged)
     Platform           --fp16 (no bf16 on T4)  --t4x2 [--max_mem0 6GiB --max_mem1 12GiB]
@@ -56,6 +57,14 @@ def build_parser():
     g.add_argument("--no_gap_hints", action="store_true", help="A2: extractor always gets 'MISSING FACTS: None.'")
     g.add_argument("--max_gap_items", type=int, default=None, help="K gap items used to build the query")
     g.add_argument("--reasoner_quant", choices=["8bit", "4bit"], default=None, help="B2: bitsandbytes reasoner")
+    g.add_argument("--split", choices=["dev", "train"], default="dev",
+                   help="B1: 'train' reads <dataset>_train.csv and drops the questions the judge was trained on")
+    g.add_argument("--seen_questions", default=os.path.join(REPO_ROOT, "data", "hotpotqa_lora", "train.jsonl"),
+                   help="--split train: JSONL whose 'question' texts are dropped (the judge's training examples)")
+    g.add_argument("--judge_samples", type=int, default=0,
+                   help="B1: at each judge call also sample N answers; they only go to --judge_log")
+    g.add_argument("--judge_temperature", type=float, default=0.8, help="B1: temperature of the sampled answers")
+    g.add_argument("--judge_seed", type=int, default=0, help="B1: seed of the sampled answers")
     g.add_argument("--judge_log", default=None, help="JSONL: one line per judge output (raw text, parse status)")
     g.add_argument("--timing_log", default=None, help="JSONL: one line per batch (seconds, peak GPU memory)")
     g.add_argument("--meta_out", default=None, help="JSON lines: run metadata (switches, dtype, devices, versions)")
@@ -78,6 +87,12 @@ def parse_flags(argv):
         parser.error("--no_judge cannot be combined with --stop_only / --never_stop")
     if flags.stop_only and flags.never_stop:
         parser.error("--stop_only and --never_stop together equal --no_judge; use that instead")
+    if flags.judge_samples < 0:
+        parser.error("--judge_samples must be 0 or more")
+    if flags.judge_samples and not flags.judge_log:
+        parser.error("--judge_samples writes only to the judge log: also pass --judge_log")
+    if flags.judge_samples and flags.no_judge:
+        parser.error("--judge_samples needs the judge: do not combine it with --no_judge")
     return flags, rest
 
 
@@ -88,6 +103,8 @@ def variant_name(flags):
         (flags.stop_only, "stoponly"), (flags.never_stop, "gaponly"), (flags.no_gap_hints, "nohints"),
         (flags.max_gap_items is not None, f"k{flags.max_gap_items}"),
         (flags.reasoner_quant is not None, f"q{flags.reasoner_quant}"),
+        (flags.split == "train", "train"),
+        (flags.judge_samples > 0, f"s{flags.judge_samples}t{flags.judge_temperature:g}"),
     ] if on]
     return "+".join(parts) or "full"
 
@@ -125,6 +142,54 @@ class _RecordingTokenizer:
 
     def __getattr__(self, name):
         return getattr(self._tok, name)
+
+
+# --------------------------------------------------------------------------- B1 mining: train split, judge samples
+def _norm_question(text):
+    return " ".join(str(text).lower().split())
+
+
+def load_seen_questions(path):
+    """Question texts (normalised) of the judge's training examples: one JSON object with 'question' per line."""
+    with open(path, encoding="utf-8") as f:
+        return {_norm_question(json.loads(line)["question"]) for line in f if line.strip()}
+
+
+def train_csv_path(input_file, dataset_name):
+    """<dataset>_train.csv next to the given input file, else in data/original/ of the repo."""
+    if input_file and os.path.basename(input_file).endswith("_train.csv"):
+        return input_file
+    name = f"{dataset_name}_train.csv"
+    folders = [os.path.dirname(os.path.abspath(input_file))] if input_file else []
+    folders.append(os.path.join(REPO_ROOT, "data", "original"))
+    for folder in folders:
+        if os.path.exists(os.path.join(folder, name)):
+            return os.path.join(folder, name)
+    raise SystemExit(f"[variant_runner] --split train: {name} not found in {folders}. "
+                     f"Run data/prepare_{dataset_name}.py first (it writes the train and dev files).")
+
+
+def drop_seen_questions(input_csv, seen, out_csv):
+    """Write input_csv without the rows whose question is in `seen`. Returns (kept, dropped)."""
+    import pandas as pd
+    data = pd.read_csv(input_csv)
+    seen_rows = data["Question"].map(_norm_question).isin(seen)
+    data[~seen_rows].to_csv(out_csv, index=False)
+    return int((~seen_rows).sum()), int(seen_rows.sum())
+
+
+class _SamplingModel:
+    """The judge model, but generate() samples (pure temperature: top_p 1, top_k off) instead of greedy."""
+
+    def __init__(self, model, temperature):
+        self._model, self._temperature = model, temperature
+
+    def generate(self, *args, **kwargs):
+        kwargs.update(do_sample=True, temperature=self._temperature, top_p=1.0, top_k=0)
+        return self._model.generate(*args, **kwargs)
+
+    def __getattr__(self, name):
+        return getattr(self._model, name)
 
 
 # --------------------------------------------------------------------------- out-of-memory retry
@@ -338,15 +403,44 @@ def apply_patches(s2g, flags, state=None):
     # 6) Judge switches (+ logging). Order: log the real judge first, then override its decision.
     _gate = s2g.call_suff_gate_batch
 
+    def sample_judge(questions, evidence_contexts, gate_model_obj, gate_tokenizer_obj, *args, **kwargs):
+        """B1: N extra sampled judge answers per prompt, for the judge log only.
+
+        Same prompts and batch size as the greedy call (so the same memory), one call per sample. The random
+        state is saved and restored, so the loop (which follows the greedy answer) runs exactly as without samples.
+        """
+        import torch
+        cpu_rng = torch.random.get_rng_state()
+        cuda_rng = torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None
+        model = _SamplingModel(gate_model_obj, flags.judge_temperature)
+        samples = [[] for _ in questions]
+        try:
+            for j in range(flags.judge_samples):
+                torch.manual_seed(flags.judge_seed * 1_000_003 + state["judge_calls"] * 101 + j)
+                rec = _RecordingTokenizer(gate_tokenizer_obj)
+                verdicts, gaps = _gate(questions, evidence_contexts, model, rec, *args, **kwargs)
+                texts = rec.last_texts or [None] * len(questions)
+                for i in range(len(questions)):
+                    raw = texts[i] if i < len(texts) else None
+                    samples[i].append({"raw": raw, "parsed_ok": isinstance(s2g.safe_json_load((raw or "").strip()), dict),
+                                       "verdict": bool(verdicts[i]), "n_gap_items": len(gaps[i])})
+        finally:
+            torch.random.set_rng_state(cpu_rng)
+            if cuda_rng is not None:
+                torch.cuda.set_rng_state_all(cuda_rng)
+        return samples
+
     def logged_gate(questions, evidence_contexts, gate_model_obj, gate_tokenizer_obj, *args, **kwargs):
         rec = _RecordingTokenizer(gate_tokenizer_obj)
         verdicts, gaps = _gate(questions, evidence_contexts, gate_model_obj, rec, *args, **kwargs)
         texts = rec.last_texts or [None] * len(questions)
+        samples = sample_judge(questions, evidence_contexts, gate_model_obj, gate_tokenizer_obj, *args, **kwargs) \
+            if flags.judge_samples else None
         for i, (q, ctx) in enumerate(zip(questions, evidence_contexts)):
             raw = texts[i] if i < len(texts) else None
             parsed = s2g.safe_json_load((raw or "").strip()) if raw is not None else None
             suff = parsed.get("sufficient", None) if isinstance(parsed, dict) else None
-            judge_writer.write({
+            record = {
                 "batch": state["batch_index"], "turn": state["turn_in_batch"], "question": q,
                 "context_words": len((ctx or "").split()), "raw": raw,
                 "parsed_ok": isinstance(parsed, dict),
@@ -355,7 +449,13 @@ def apply_patches(s2g, flags, state=None):
                 "string_bool": isinstance(suff, str),
                 "n_gap_items": len(gaps[i]) if isinstance(gaps[i], list) else None,
                 "verdict": bool(verdicts[i]),
-            })
+            }
+            if samples is not None:  # B1: the evidence the judge saw, and the sampled answers
+                record["context"] = ctx
+                record["samples"] = samples[i]
+                record["votes_sufficient"] = int(bool(verdicts[i])) + sum(s["verdict"] for s in samples[i])
+                record["votes_total"] = 1 + len(samples[i])
+            judge_writer.write(record)
         return verdicts, gaps
 
     gate = logged_gate if flags.judge_log else _gate
@@ -436,6 +536,25 @@ def apply_patches(s2g, flags, state=None):
         return loaded
 
     s2g.load_reasoner_and_gate = load_reasoner_and_gate
+
+    # 10) B1: train split without the judge's training questions. start/end index count the kept rows.
+    if flags.split == "train":
+        import tempfile
+        _run_system = s2g.run_system
+
+        def run_system(input_file, *args, **kwargs):
+            dataset_name = kwargs.get("dataset_name") or (args[3] if len(args) > 3 else None)
+            source = train_csv_path(input_file, dataset_name)
+            seen = load_seen_questions(flags.seen_questions)
+            kept_csv = os.path.join(tempfile.mkdtemp(prefix="s2g_train_"), os.path.basename(source))
+            kept, dropped = drop_seen_questions(source, seen, kept_csv)
+            state["data"] = {"split": "train", "source": source, "seen_questions": flags.seen_questions,
+                             "kept": kept, "dropped_seen": dropped}
+            print(f"[variant_runner] --split train: {source}: kept {kept}, dropped {dropped} questions "
+                  f"the judge was trained on", flush=True)
+            return _run_system(kept_csv, *args, **kwargs)
+
+        s2g.run_system = run_system
     return state
 
 
@@ -514,7 +633,7 @@ def main(argv=None):
                 "status": status, "wall_seconds": round(time.time() - t0, 1),
                 "judge_calls": state.get("judge_calls"),
                 "forced_first_retrievals": state.get("forced_first_retrievals"),
-                "oom_retries": state.get("oom_retries"),
+                "oom_retries": state.get("oom_retries"), "data": state.get("data"),
                 "batches": state.get("batch_index"), "models": state.get("models"),
                 "fork_commit": _git_commit(), "versions": _versions(),
                 "finished": time.strftime("%Y-%m-%d %H:%M:%S"),
