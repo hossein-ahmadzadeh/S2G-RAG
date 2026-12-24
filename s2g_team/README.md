@@ -27,6 +27,7 @@ Nothing in the authors' folders is edited. Everything of ours lives here.
 | `--no_gap_hints` | Ext A2 | extractor always sees "MISSING FACTS: None." |
 | `--max_gap_items K` | sensitivity | K gap items in the query (code default 3, TriviaQA 1) |
 | `--reasoner_quant 8bit\|4bit` | Ext B2 | bitsandbytes reasoner |
+| `--split train --judge_samples 4 --judge_temperature 0.8` | Ext B1 | reads `<dataset>_train.csv` without the judge's training questions (matched by question text); at each judge call also samples 4 answers, written only to the judge log with the evidence (`samples`, `votes_sufficient`). The loop still follows the greedy answer |
 | `--judge_log F` `--timing_log F` `--meta_out F` | all runs | JSONL logs; outputs unchanged (tested) |
 | `--fp16` `--t4x2` | Kaggle | float16 (T4 has no bf16); reasoner split over the two T4s |
 | *(always on)* | all runs | a model call that runs out of GPU memory is retried with memory-saving attention, then with a halved batch; calls that fit are unchanged. Counted as `oom_retries` in `run_meta.jsonl` and `timing.jsonl` |

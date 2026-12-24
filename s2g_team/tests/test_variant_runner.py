@@ -22,7 +22,7 @@ sys.path.insert(0, REPO)
 sys.path.insert(0, os.path.join(REPO, "s2g_team"))
 sys.path.insert(0, os.path.join(REPO, "inference"))
 
-from s2g_mcp.fakes import GAP, FakeModel, World, install_world, stub_heavy_packages  # noqa: E402
+from s2g_mcp.fakes import GAP, FakeModel, World, default_judge, install_world, stub_heavy_packages  # noqa: E402
 
 stub_heavy_packages()
 
@@ -263,3 +263,91 @@ def test_plain_has_no_oom_retry(monkeypatch, tmp_path, data_csv, saving_used):
     with pytest.raises(torch.OutOfMemoryError):
         run_with_models(monkeypatch, tmp_path, data_csv, ["--plain"], reasoner=OomModel(fail_first=1))
     assert not saving_used
+
+
+# --------------------------------------------------------------------------- B1 mining flags
+class SamplingJudgeModel(FakeModel):
+    """Records the generate() settings; while sampling, the fake judge below says 'sufficient'."""
+
+    def __init__(self, mode):
+        self.mode, self.calls = mode, []
+
+    def generate(self, input_ids, attention_mask=None, **kw):
+        self.calls.append({k: kw.get(k) for k in ("do_sample", "temperature", "top_p", "top_k")})
+        self.mode["sampling"] = bool(kw.get("do_sample"))
+        return super().generate(input_ids, attention_mask, **kw)
+
+
+def sampling_world(mode):
+    def judge(question, context):
+        if mode.get("sampling"):
+            return '{"sufficient": true, "gap_items": []}'
+        return default_judge(question, context)
+    return World(judge)
+
+
+def test_mining_flags_parse_and_name():
+    flags, _ = vr.parse_flags(["--split", "train", "--judge_samples", "4", "--judge_log", "j.jsonl"])
+    assert flags.judge_temperature == 0.8 and vr.variant_name(flags) == "train+s4t0.8"
+    with pytest.raises(SystemExit):
+        vr.parse_flags(["--judge_samples", "4"])  # samples go only to the judge log
+    with pytest.raises(SystemExit):
+        vr.parse_flags(["--judge_samples", "4", "--judge_log", "j", "--no_judge"])
+
+
+def test_judge_samples_go_only_to_the_judge_log(monkeypatch, tmp_path, data_csv):
+    plain_log, mine_log = tmp_path / "a.jsonl", tmp_path / "b.jsonl"
+    mode = {}
+    model = SamplingJudgeModel(mode)
+    original = install_world
+
+    def patched(s2g, world):
+        original(s2g, world)
+        s2g.gate_model = model
+    monkeypatch.setitem(globals(), "install_world", patched)
+    try:
+        normal, _, _ = run(tmp_path, data_csv, ["--judge_log", str(plain_log)], world=sampling_world(mode),
+                           name="normal")
+        model.calls.clear()
+        torch.manual_seed(123)
+        expected_next = torch.rand(1)
+        torch.manual_seed(123)
+        mined, _, _ = run(tmp_path, data_csv, ["--judge_log", str(mine_log), "--judge_samples", "4",
+                                               "--judge_temperature", "0.8"], world=sampling_world(mode), name="mined")
+    finally:
+        monkeypatch.setitem(globals(), "install_world", original)
+
+    pd.testing.assert_frame_equal(normal, mined)          # the loop follows the greedy judge only
+    assert torch.equal(torch.rand(1), expected_next)      # the random state is restored after sampling
+    greedy = [c for c in model.calls if not c["do_sample"]]
+    sampled = [c for c in model.calls if c["do_sample"]]
+    assert len(sampled) == 4 * len(greedy)                # 4 sampled calls per judge call, same batch
+    assert all(c == {"do_sample": True, "temperature": 0.8, "top_p": 1.0, "top_k": 0} for c in sampled)
+
+    a = [json.loads(x) for x in open(plain_log) if '"verdict"' in x]
+    b = [json.loads(x) for x in open(mine_log) if '"verdict"' in x]
+    assert [r["raw"] for r in a] == [r["raw"] for r in b]  # greedy texts unchanged
+    for r in b:
+        assert len(r["samples"]) == 4 and all(s["verdict"] and s["parsed_ok"] for s in r["samples"])
+        assert r["votes_total"] == 5 and r["votes_sufficient"] == 4 + int(r["verdict"])
+        assert "context" in r and r["context_words"] == len((r["context"] or "").split())
+    assert any(not r["verdict"] for r in b)                # so some decisions are mixed (right and wrong votes)
+
+
+def test_split_train_reads_train_file_and_drops_seen_questions(tmp_path, data_csv):
+    train = tmp_path / "hotpotqa_train.csv"
+    rows = [{"ID": f"t{i}", "Question": f"Who directed film number {i}?", "Answer": "Chris Columbus",
+             "Documents": str(["Doc 1", "Doc 2"])} for i in range(6)]
+    pd.DataFrame(rows).to_csv(train, index=False)
+    seen = tmp_path / "judge_train.jsonl"
+    with open(seen, "w") as f:  # matched by question text, ignoring case and spacing
+        for q in ["who directed  FILM number 1?", "Who directed film number 4?"]:
+            f.write(json.dumps({"id": "x", "question": q, "sufficient": False}) + "\n")
+    df, _, state = run(tmp_path, data_csv, ["--split", "train", "--seen_questions", str(seen)], name="train")
+    assert sorted(df.ID.unique()) == ["t0", "t2", "t3", "t5"]   # dev.csv was replaced by the train file
+    assert state["data"]["kept"] == 4 and state["data"]["dropped_seen"] == 2
+
+
+def test_real_judge_training_questions_are_loaded():
+    seen = vr.load_seen_questions(os.path.join(REPO, "data", "hotpotqa_lora", "train.jsonl"))
+    assert 0 < len(seen) <= 3000
