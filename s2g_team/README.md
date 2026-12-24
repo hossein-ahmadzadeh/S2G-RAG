@@ -10,7 +10,8 @@ Nothing in the authors' folders is edited. Everything of ours lives here.
 | `../s2g_mcp/` | The MCP server (Extension A, part A1), see [MCP server](#mcp-server-extension-a-part-a1). |
 | `mcp_check.py` | Checks the server with the real models: tools, one shared batch, chat, parity with Task 1. |
 | `mcp_throughput.py` | Experiment A-E3: questions per hour with 1, 4 and 8 clients, batcher on and off. |
-| `kaggle/a1_server.ipynb` | Runs these two scripts on Kaggle. Choose `JOB` in cell 1. |
+| `a2_client.py` | A2: the paper's loop as an MCP client. Parity with Task 1 (strict and normal batches) and ms per call for in-memory, stdio and HTTP: Table A1. |
+| `kaggle/a1_server.ipynb` | Runs these scripts on Kaggle. Choose `JOB` in cell 1. |
 | `tests/test_mcp_*.py` | CPU tests for the server, with fake models. |
 
 ## Switches
@@ -76,12 +77,15 @@ On Kaggle, import `kaggle/a1_server.ipynb`, set `JOB` in cell 1 and use *Save & 
 |---|---|---|
 | `"check"` | tools, one batch of 8, chat, parity with Task 1 on 16 questions | about 11 minutes |
 | `"throughput"` | A-E3 with 100 questions per setting | 3.8 hours |
+| `"a2"` | A2, Table A1: the client on 100 questions, strict, normal, HTTP, then stdio (set `BRANCH = "anahita"`) | about 1.5 hours (guess) |
 
 The same without the notebook:
 
 ```bash
 python s2g_team/mcp_check.py --backend real --out OUT_DIR
 python s2g_team/mcp_throughput.py --backend real --questions 100 --out OUT_DIR
+python s2g_team/a2_client.py --backend real --out OUT_DIR --parts strict,normal,http
+python s2g_team/a2_client.py --backend real --out OUT_DIR --parts stdio      # its own process: the server loads the models
 ```
 
 Without `--backend real` both use the fake models, which only shows that the scripts run
