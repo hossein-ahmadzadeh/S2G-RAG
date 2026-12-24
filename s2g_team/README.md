@@ -78,6 +78,7 @@ On Kaggle, import `kaggle/a1_server.ipynb`, set `JOB` in cell 1 and use *Save & 
 | `"check"` | tools, one batch of 8, chat, parity with Task 1 on 16 questions | about 11 minutes |
 | `"throughput"` | A-E3 with 100 questions per setting | 3.8 hours |
 | `"a2"` | A2, Table A1: the client on 100 questions, strict, normal, HTTP, then stdio (set `BRANCH = "anahita"`) | about 1.5 hours (guess) |
+| `"a2"`, `N_A2 = 1000`, `A2_PARTS = "strict,normal"` | A2: the long parity run, without HTTP and stdio, in its own folder `a2_n1000` | about 7 hours (guess) |
 
 The same without the notebook:
 

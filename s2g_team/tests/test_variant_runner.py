@@ -354,3 +354,18 @@ def test_split_train_reads_train_file_and_drops_seen_questions(tmp_path, data_cs
 def test_real_judge_training_questions_are_loaded():
     seen = vr.load_seen_questions(os.path.join(REPO, "data", "hotpotqa_lora", "train.jsonl"))
     assert 0 < len(seen) <= 3000
+
+
+def test_seen_questions_take_several_files_and_default_to_judge_train_and_validation(tmp_path):
+    folder = os.path.join(REPO, "data", "hotpotqa_lora")
+    flags, _ = vr.parse_flags(["--split", "train"])
+    assert flags.seen_questions == [os.path.join(folder, "train.jsonl"), os.path.join(folder, "validation.jsonl")]
+    train, validation = (vr.load_seen_questions(os.path.join(folder, f)) for f in ("train.jsonl", "validation.jsonl"))
+    assert vr.load_seen_questions(flags.seen_questions) == train | validation
+    assert len(validation - train) > 0  # the validation file really adds questions
+    a, b = tmp_path / "a.jsonl", tmp_path / "b.jsonl"
+    a.write_text(json.dumps({"question": "Q one?"}) + "\n")
+    b.write_text(json.dumps({"question": "q  ONE?"}) + "\n" + json.dumps({"question": "Q two?"}) + "\n")
+    flags, rest = vr.parse_flags(["--seen_questions", str(a), str(b), "--max_turns", "4"])
+    assert flags.seen_questions == [str(a), str(b)] and rest == ["--max_turns", "4"]
+    assert vr.load_seen_questions(flags.seen_questions) == {"q one?", "q two?"}
