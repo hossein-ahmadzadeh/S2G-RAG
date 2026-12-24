@@ -59,8 +59,10 @@ def build_parser():
     g.add_argument("--reasoner_quant", choices=["8bit", "4bit"], default=None, help="B2: bitsandbytes reasoner")
     g.add_argument("--split", choices=["dev", "train"], default="dev",
                    help="B1: 'train' reads <dataset>_train.csv and drops the questions the judge was trained on")
-    g.add_argument("--seen_questions", default=os.path.join(REPO_ROOT, "data", "hotpotqa_lora", "train.jsonl"),
-                   help="--split train: JSONL whose 'question' texts are dropped (the judge's training examples)")
+    g.add_argument("--seen_questions", nargs="+",
+                   default=[os.path.join(REPO_ROOT, "data", "hotpotqa_lora", name) for name in ("train.jsonl", "validation.jsonl")],
+                   help="--split train: JSONL files whose 'question' texts are dropped (default: the judge's training "
+                        "and validation examples; every judge is tested on the validation ones)")
     g.add_argument("--judge_samples", type=int, default=0,
                    help="B1: at each judge call also sample N answers; they only go to --judge_log")
     g.add_argument("--judge_temperature", type=float, default=0.8, help="B1: temperature of the sampled answers")
@@ -147,10 +149,13 @@ def _norm_question(text):
     return " ".join(str(text).lower().split())
 
 
-def load_seen_questions(path):
-    """Question texts (normalised) of the judge's training examples: one JSON object with 'question' per line."""
-    with open(path, encoding="utf-8") as f:
-        return {_norm_question(json.loads(line)["question"]) for line in f if line.strip()}
+def load_seen_questions(paths):
+    """Question texts (normalised) of one or more JSONL files: one JSON object with 'question' per line."""
+    seen = set()
+    for path in [paths] if isinstance(paths, str) else paths:
+        with open(path, encoding="utf-8") as f:
+            seen |= {_norm_question(json.loads(line)["question"]) for line in f if line.strip()}
+    return seen
 
 
 def train_csv_path(input_file, dataset_name):
@@ -549,7 +554,7 @@ def apply_patches(s2g, flags, state=None):
             state["data"] = {"split": "train", "source": source, "seen_questions": flags.seen_questions,
                              "kept": kept, "dropped_seen": dropped}
             print(f"[variant_runner] --split train: {source}: kept {kept}, dropped {dropped} questions "
-                  f"the judge was trained on", flush=True)
+                  f"the judge was trained or tested on", flush=True)
             return _run_system(kept_csv, *args, **kwargs)
 
         s2g.run_system = run_system
