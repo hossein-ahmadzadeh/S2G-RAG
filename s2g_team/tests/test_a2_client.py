@@ -8,6 +8,8 @@ import json
 import os
 import subprocess
 import sys
+import time
+import types
 
 import pytest
 
@@ -100,3 +102,32 @@ def test_stdio_needs_its_own_process_with_the_real_models(tmp_path):
     p = subprocess.run([sys.executable, SCRIPT, "--backend", "real", "--out", str(tmp_path), "--parts", "normal,stdio"],
                        capture_output=True, text=True, encoding="utf-8")
     assert p.returncode != 0 and "run stdio alone" in p.stderr
+
+
+class _DatedTokenizer:
+    """Like the Llama 3.2 chat template: the date is today's unless date_string is given."""
+
+    def apply_chat_template(self, msgs, add_generation_prompt=True, tokenize=False, date_string=None):
+        date = date_string or time.strftime("%d %b %Y")
+        return f"Cutting Knowledge Date: December 2023\nToday Date: {date}\n\n{msgs[-1]['content']}"
+
+
+def test_judge_prompt_gets_the_date_of_task_1():
+    s2g = types.SimpleNamespace(gate_tokenizer=_DatedTokenizer())
+    assert "Today Date: 12 Dec 2026\n" in a2_client.fix_judge_date(s2g)
+    prompt = s2g.gate_tokenizer.apply_chat_template([{"role": "user", "content": "Q?"}], add_generation_prompt=True,
+                                                    tokenize=False)
+    assert "Today Date: 12 Dec 2026\n" in prompt and prompt.endswith("Q?")
+    a2_client.fix_judge_date(s2g)  # a second call does not wrap twice
+    assert s2g.gate_tokenizer.apply_chat_template([{"role": "user", "content": "x"}], date_string="1 Jan 2000") \
+        .count("12 Dec 2026") == 1
+
+
+def test_judge_date_is_saved_in_the_table(tmp_path):
+    a2_client.write_jsonl(tmp_path / "answers_strict.jsonl", [])
+    with open(tmp_path / "part_strict.json", "w") as f:
+        json.dump({"part": "strict", "backend": "real", "questions": 1, "seconds": 1.0, "judge_date": "12 Dec 2026"}, f)
+    a2_client.write_jsonl(tmp_path / "calls_strict.jsonl", [])
+    rep = a2_client.build_table(str(tmp_path), 8)
+    assert rep["rows"]["client strict"]["judge_date"] == "12 Dec 2026"
+    assert "client strict: 12 Dec 2026" in (tmp_path / "table_a1.md").read_text(encoding="utf-8")

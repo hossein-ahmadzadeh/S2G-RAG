@@ -51,6 +51,25 @@ TRANSPORTS = {"normal": "in-memory", "http": "HTTP", "stdio": "stdio"}  # the no
 SECOND_RUNNER = os.path.join(REPO_ROOT, "results", "runs", "hotpotqa_s2g_bm25_n1000_t4_k6_noext")
 SERVER = os.path.join(REPO_ROOT, "s2g_mcp", "server.py")
 COMPARED = ("answer", "turns", "task", "judge_raw")
+# The Llama 3.2 chat template writes today's date into the judge prompt. Task 1 ran on this day, so the real judge
+# gets this date too; otherwise the judge input differs from Task 1 by the date line.
+JUDGE_DATE = "12 Dec 2026"
+
+
+def fix_judge_date(s2g, date=JUDGE_DATE):
+    """Make every judge prompt carry `date`. Returns a test prompt, after checking that it has the date."""
+    tok = s2g.gate_tokenizer
+    if getattr(tok, "_s2g_judge_date", None) != date:
+        original = getattr(tok, "_s2g_original_template", tok.apply_chat_template)
+
+        def apply_chat_template(*args, **kwargs):
+            return original(*args, **{**kwargs, "date_string": date})
+        tok.apply_chat_template = apply_chat_template
+        tok._s2g_original_template, tok._s2g_judge_date = original, date
+    prompt = tok.apply_chat_template([{"role": "user", "content": "x"}], add_generation_prompt=True, tokenize=False)
+    if date not in prompt:
+        raise RuntimeError(f"the judge prompt does not show the date {date}:\n{prompt[:500]}")
+    return prompt
 
 
 # --------------------------------------------------------------------------- client side
@@ -154,7 +173,7 @@ async def open_client(part, a, batch_log):
             yield c
 
 
-async def run_part(part, a, s2g, refs):
+async def run_part(part, a, s2g, refs, judge_date=None):
     batch_log = os.path.join(a.out, f"batches_{part}.jsonl")
     for name in (batch_log, os.path.join(a.out, f"calls_{part}.jsonl"), os.path.join(a.out, f"answers_{part}.jsonl")):
         if os.path.exists(name):
@@ -168,7 +187,8 @@ async def run_part(part, a, s2g, refs):
     write_jsonl(os.path.join(a.out, f"calls_{part}.jsonl"), calls)
     write_jsonl(os.path.join(a.out, f"answers_{part}.jsonl"), rows)
     with open(os.path.join(a.out, f"part_{part}.json"), "w", encoding="utf-8") as f:
-        json.dump({"part": part, "backend": a.backend, "questions": len(refs), "seconds": round(seconds, 1)}, f)
+        json.dump({"part": part, "backend": a.backend, "questions": len(refs), "seconds": round(seconds, 1),
+                   "judge_date": judge_date}, f)
     print(f"[a2] {part}: {len(rows)} questions in {seconds:.1f} s, {sum('error' in r for r in rows)} errors", flush=True)
 
 
@@ -260,6 +280,7 @@ def build_table(out, n, reference=TASK1):
         row = compare(refs, rows)
         row["seconds_per_question"] = round(meta["seconds"] / meta["questions"], 2)
         row["backend"] = meta["backend"]
+        row["judge_date"] = meta.get("judge_date")  # None: the date was not fixed (fake models, or older runs)
         report["rows"][f"client {part}" if part in ("strict", "normal") else f"client normal, {part}"] = row
         if part in TRANSPORTS:
             report["transports"][TRANSPORTS[part]] = transport(read_jsonl(os.path.join(out, f"calls_{part}.jsonl")), rows)
@@ -284,6 +305,9 @@ def markdown(rep):
         lines.append(f"| {name} | {r['same']['answer']}/{m} | {r['same']['first_judge']}/{m} | {r['same']['judge_raw']}/{m}"
                      f" | {r.get('EM')} (Task 1 {r.get('runner_EM')}) | {r.get('F1')} (Task 1 {r.get('runner_F1')})"
                      f" | {r.get('EM_diff_ci')} | {r.get('F1_diff_ci')} | {r['seconds_per_question']} |")
+    dates = {name: r.get("judge_date") for name, r in rep["rows"].items() if name != "runner against runner"}
+    lines += ["", "Date in the judge prompt: " + "; ".join(f"{n}: {d or 'not fixed (day of the run)'}" for n, d in dates.items())
+              + f". Task 1 ran on {JUDGE_DATE}."]
     rr = rep["rows"]["runner against runner"]["all_1000"]
     lines += ["", f"Runner against runner on all 1000 questions: {rr['first_judge']}/{rr['of']} identical first judge "
               "texts (Task 1 against Task 6, which has the same first judge input).", ""]
@@ -308,16 +332,22 @@ async def run(a):
         raise SystemExit("with the real models, run stdio alone: its server loads its own copy of the models")
     os.makedirs(a.out, exist_ok=True)
     refs = load_reference(a.reference, a.questions)
+    judge_date = None
     if parts == ["stdio"]:  # this process only needs the loop helpers, the models are in the child
         s2g = models.load_all("stub").s2g if a.backend == "stub" else models._authors_module()
     elif parts:
         s2g = models.load_all(a.backend, "hotpotqa", "", a.platform).s2g
         if a.backend == "real":
+            if a.judge_date:
+                fix_judge_date(s2g, a.judge_date)
+                judge_date = a.judge_date
+                print(f"[a2] judge prompts carry the date {judge_date}, as in Task 1", flush=True)
             gib, seconds = models.read_index_once()
             print(f"[a2] read the index: {gib} GiB in {seconds} s", flush=True)
     for part in parts:
         print(f"[a2] {part} ...", flush=True)
-        await run_part(part, a, s2g, refs)
+        # stdio: the server is another process with its own judge, so the date is not fixed there
+        await run_part(part, a, s2g, refs, None if part == "stdio" else judge_date)
     report = build_table(a.out, a.questions, a.reference)
     print(markdown(report), flush=True)
     return all(r.get("errors", 0) == 0 for r in report["rows"].values())
@@ -332,6 +362,8 @@ def main():
     p.add_argument("--parts", default="strict,normal,http", help=f"some of {','.join(PARTS)}; stdio alone with real models")
     p.add_argument("--reference", default=TASK1, help="runner run folder to compare with (default: Task 1)")
     p.add_argument("--port", type=int, default=8000)
+    p.add_argument("--judge_date", default=JUDGE_DATE,
+                   help=f"real models: date in the judge prompt (default {JUDGE_DATE}, the day of Task 1); \"\" = today")
     sys.exit(0 if asyncio.run(run(p.parse_args())) else 1)
 
 
