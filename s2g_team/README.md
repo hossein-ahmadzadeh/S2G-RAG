@@ -12,6 +12,7 @@ Nothing in the authors' folders is edited. Everything of ours lives here.
 | `mcp_throughput.py` | Experiment A-E3: questions per hour with 1, 4 and 8 clients, batcher on and off. |
 | `a2_client.py` | A2: the paper's loop as an MCP client. Parity with Task 1 (strict and normal batches) and ms per call for in-memory, stdio and HTTP: Table A1. |
 | `kaggle/a1_server.ipynb` | Runs these scripts on Kaggle. Choose `JOB` in cell 1. |
+| `b1_labels.py` | B1: labels for a mining run. Strict rule (a supporting sentence of every gold page in the evidence) and page rule, mixed decisions, 100 decisions for the hand check. |
 | `tests/test_mcp_*.py` | CPU tests for the server, with fake models. |
 
 ## Switches
