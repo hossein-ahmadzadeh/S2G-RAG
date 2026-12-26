@@ -1,0 +1,7 @@
+{"batch": 0, "n_questions": 8, "seconds": 260.911, "sec_per_question": 32.614, "judge_calls": 5, "peak_gib": [12.81, 13.08], "time": "2026-12-24 19:36:54"}
+{"batch": 1, "n_questions": 8, "seconds": 241.975, "sec_per_question": 30.247, "judge_calls": 5, "peak_gib": [12.42, 12.56], "time": "2026-12-24 19:40:56"}
+{"batch": 2, "n_questions": 8, "seconds": 201.276, "sec_per_question": 25.159, "judge_calls": 5, "peak_gib": [13.09, 13.44], "time": "2026-12-24 19:44:17"}
+{"batch": 3, "n_questions": 8, "seconds": 207.267, "sec_per_question": 25.908, "judge_calls": 5, "peak_gib": [12.41, 12.54], "time": "2026-12-24 19:47:44"}
+{"batch": 4, "n_questions": 8, "seconds": 123.149, "sec_per_question": 15.394, "judge_calls": 3, "peak_gib": [12.35, 12.47], "time": "2026-12-24 19:49:48"}
+{"batch": 5, "n_questions": 8, "seconds": 251.492, "sec_per_question": 31.437, "judge_calls": 5, "peak_gib": [12.84, 13.11], "time": "2026-12-24 19:53:59"}
+{"batch": 6, "n_questions": 2, "seconds": 43.666, "sec_per_question": 21.833, "judge_calls": 2, "peak_gib": [11.23, 11.0], "time": "2026-12-24 19:54:43"}
