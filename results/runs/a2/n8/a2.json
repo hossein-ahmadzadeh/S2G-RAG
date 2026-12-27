@@ -1,0 +1,109 @@
+{
+  "questions": 8,
+  "reference": "results/runs/hotpotqa_s2g_bm25_n1000_t4_k6_full",
+  "rows": {
+    "runner against runner": {
+      "questions": 8,
+      "same": {
+        "first_judge": 8
+      },
+      "all_1000": {
+        "first_judge": 972,
+        "of": 1000
+      },
+      "note": "Task 6 changes the evidence, so only the first judge text can be compared"
+    },
+    "client strict": {
+      "questions": 8,
+      "errors": 0,
+      "same": {
+        "answer": 8,
+        "turns": 8,
+        "task": 8,
+        "judge_raw": 8,
+        "first_judge": 8
+      },
+      "identical_answers_pct": 100.0,
+      "different": [],
+      "EM": 50.0,
+      "runner_EM": 50.0,
+      "EM_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "F1": 67.7,
+      "runner_F1": 67.7,
+      "F1_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "seconds_per_question": 10.05,
+      "backend": "real",
+      "judge_date": "12 Dec 2026"
+    },
+    "client normal": {
+      "questions": 8,
+      "errors": 0,
+      "same": {
+        "answer": 8,
+        "turns": 8,
+        "task": 8,
+        "judge_raw": 7,
+        "first_judge": 8
+      },
+      "identical_answers_pct": 100.0,
+      "different": [
+        {
+          "id": "5a85ea095542994775f606a8",
+          "answers": [
+            "animorphs",
+            "animorphs"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        }
+      ],
+      "EM": 50.0,
+      "runner_EM": 50.0,
+      "EM_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "F1": 67.7,
+      "runner_F1": 67.7,
+      "F1_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "seconds_per_question": 10.6,
+      "backend": "real",
+      "judge_date": "12 Dec 2026"
+    }
+  },
+  "transports": {
+    "in-memory": {
+      "calls": 64,
+      "client_ms_p50": 6552.89,
+      "overhead_ms_mean": 4.63,
+      "overhead_ms_p50": 3.38,
+      "overhead_ms_p95": 13.2,
+      "overhead_s_per_question": 0.037,
+      "question_latency_s": 56.14,
+      "overhead_share_pct": 0.07,
+      "by_tool_overhead_ms_p50": {
+        "search": 2.57,
+        "judge": 4.77,
+        "extract_evidence": 3.38,
+        "answer": 2.59
+      }
+    }
+  }
+}

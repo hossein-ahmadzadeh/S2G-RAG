@@ -10,7 +10,9 @@ Nothing in the authors' folders is edited. Everything of ours lives here.
 | `../s2g_mcp/` | The MCP server (Extension A, part A1), see [MCP server](#mcp-server-extension-a-part-a1). |
 | `mcp_check.py` | Checks the server with the real models: tools, one shared batch, chat, parity with Task 1. |
 | `mcp_throughput.py` | Experiment A-E3: questions per hour with 1, 4 and 8 clients, batcher on and off. |
-| `kaggle/a1_server.ipynb` | Runs these two scripts on Kaggle. Choose `JOB` in cell 1. |
+| `a2_client.py` | A2: the paper's loop as an MCP client. Parity with Task 1 (strict and normal batches) and ms per call for in-memory, stdio and HTTP: Table A1. |
+| `kaggle/a1_server.ipynb` | Runs these scripts on Kaggle. Choose `JOB` in cell 1. |
+| `b1_labels.py` | B1: labels for a mining run. Strict rule (a supporting sentence of every gold page in the evidence) and page rule, mixed decisions, 100 decisions for the hand check. |
 | `tests/test_mcp_*.py` | CPU tests for the server, with fake models. |
 
 ## Switches
@@ -27,6 +29,7 @@ Nothing in the authors' folders is edited. Everything of ours lives here.
 | `--no_gap_hints` | Ext A2 | extractor always sees "MISSING FACTS: None." |
 | `--max_gap_items K` | sensitivity | K gap items in the query (code default 3, TriviaQA 1) |
 | `--reasoner_quant 8bit\|4bit` | Ext B2 | bitsandbytes reasoner |
+| `--split train --judge_samples 4 --judge_temperature 0.8` | Ext B1 | reads `<dataset>_train.csv` without the judge's training questions (matched by question text); at each judge call also samples 4 answers, written only to the judge log with the evidence (`samples`, `votes_sufficient`). The loop still follows the greedy answer |
 | `--judge_log F` `--timing_log F` `--meta_out F` | all runs | JSONL logs; outputs unchanged (tested) |
 | `--fp16` `--t4x2` | Kaggle | float16 (T4 has no bf16); reasoner split over the two T4s |
 | *(always on)* | all runs | a model call that runs out of GPU memory is retried with memory-saving attention, then with a halved batch; calls that fit are unchanged. Counted as `oom_retries` in `run_meta.jsonl` and `timing.jsonl` |
@@ -75,12 +78,16 @@ On Kaggle, import `kaggle/a1_server.ipynb`, set `JOB` in cell 1 and use *Save & 
 |---|---|---|
 | `"check"` | tools, one batch of 8, chat, parity with Task 1 on 16 questions | about 11 minutes |
 | `"throughput"` | A-E3 with 100 questions per setting | 3.8 hours |
+| `"a2"` | A2, Table A1: the client on 100 questions, strict, normal, HTTP, then stdio (set `BRANCH = "anahita"`) | about 1.5 hours (guess) |
+| `"a2"`, `N_A2 = 1000`, `A2_PARTS = "strict,normal"` | A2: the long parity run, without HTTP and stdio, in its own folder `a2_n1000` | about 7 hours (guess) |
 
 The same without the notebook:
 
 ```bash
 python s2g_team/mcp_check.py --backend real --out OUT_DIR
 python s2g_team/mcp_throughput.py --backend real --questions 100 --out OUT_DIR
+python s2g_team/a2_client.py --backend real --out OUT_DIR --parts strict,normal,http
+python s2g_team/a2_client.py --backend real --out OUT_DIR --parts stdio      # its own process: the server loads the models
 ```
 
 Without `--backend real` both use the fake models, which only shows that the scripts run

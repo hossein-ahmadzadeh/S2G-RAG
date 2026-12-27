@@ -1,0 +1,1418 @@
+{
+  "questions": 1000,
+  "reference": "results/runs/hotpotqa_s2g_bm25_n1000_t4_k6_full",
+  "rows": {
+    "runner against runner": {
+      "questions": 1000,
+      "same": {
+        "first_judge": 972
+      },
+      "all_1000": {
+        "first_judge": 972,
+        "of": 1000
+      },
+      "note": "Task 6 changes the evidence, so only the first judge text can be compared"
+    },
+    "client strict": {
+      "questions": 1000,
+      "errors": 0,
+      "same": {
+        "answer": 1000,
+        "turns": 1000,
+        "task": 1000,
+        "judge_raw": 1000,
+        "first_judge": 1000
+      },
+      "identical_answers_pct": 100.0,
+      "different": [],
+      "EM": 44.0,
+      "runner_EM": 44.0,
+      "EM_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "F1": 56.6,
+      "runner_F1": 56.6,
+      "F1_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "seconds_per_question": 11.03,
+      "backend": "real",
+      "judge_date": "12 Dec 2026"
+    },
+    "client normal": {
+      "questions": 1000,
+      "errors": 0,
+      "same": {
+        "answer": 984,
+        "turns": 995,
+        "task": 957,
+        "judge_raw": 933,
+        "first_judge": 980
+      },
+      "identical_answers_pct": 98.4,
+      "different": [
+        {
+          "id": "5a8c7595554299585d9e36b6",
+          "answers": [
+            "none",
+            "minister for housing western australia"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a85ea095542994775f606a8",
+          "answers": [
+            "animorphs",
+            "animorphs"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8db19d5542994ba4e3dd00",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae0d4c9554299603e418468",
+          "answers": [
+            "19691974",
+            "19691974"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adf37a95542995ec70e8f97",
+          "answers": [
+            "1968",
+            "1968"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a7cc50e554299452d57ba3e",
+          "answers": [
+            "letters to cleo",
+            "letters to cleo"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac2acff55429921a00ab02b",
+          "answers": [
+            "harold nicholas",
+            "glen powell"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac1b8ee5542994d76dccedc",
+          "answers": [
+            "lev yilmaz",
+            "lev yilmaz"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adccd795542990d50227d2c",
+          "answers": [
+            "rabat",
+            "rabat"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8c4c625542995e66a475a1",
+          "answers": [
+            "b17 flying fortress",
+            "b17 flying fortress"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a887bc0554299206df2b2b6",
+          "answers": [
+            "231",
+            "231"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab2a186554299295394677b",
+          "answers": [
+            "2009",
+            "2009"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a74ce9655429974ef308c6c",
+          "answers": [
+            "lush",
+            "lush"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab7f0015542992aa3b8c88b",
+          "answers": [
+            "didi beck",
+            "didi beck"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae0a59a55429945ae9593e2",
+          "answers": [
+            "roman",
+            "roman empire"
+          ],
+          "turns": [
+            5,
+            3
+          ],
+          "same": {
+            "answer": false,
+            "turns": false,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8eea4a5542990e94052bb7",
+          "answers": [
+            "old english",
+            "old english"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab2c5e255429916697740ba",
+          "answers": [
+            "centre",
+            "centre"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab41d855542996a3a969f4b",
+          "answers": [
+            "righthand batsman",
+            "righthand batsman"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac2bbd0554299218029db09",
+          "answers": [
+            "british",
+            "british"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adf3e355542993a75d26440",
+          "answers": [
+            "8 km",
+            "8 km"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae82ae555429952e35eaa71",
+          "answers": [
+            "high chaparral",
+            "high chaparral"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae4c49a5542995dadf24400",
+          "answers": [
+            "bogs",
+            "bogs"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a83a532554299334474606f",
+          "answers": [
+            "none",
+            "none"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a88e605554299206df2b39c",
+          "answers": [
+            "217",
+            "8211"
+          ],
+          "turns": [
+            5,
+            4
+          ],
+          "same": {
+            "answer": false,
+            "turns": false,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8463545542990548d0b2a3",
+          "answers": [
+            "architect",
+            "court architect"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae7edee554299540e5a56ad",
+          "answers": [
+            "canary islands",
+            "canary islands"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a76e88555429972597f13f4",
+          "answers": [
+            "soloist",
+            "soloist"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae1801955429901ffe4aec4",
+          "answers": [
+            "battle creek michigan united states",
+            "battle creek michigan"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a72c6f65542994cef4bc402",
+          "answers": [
+            "none",
+            "none"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8da81e554299068b959d7e",
+          "answers": [
+            "impresario",
+            "impresario"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adbe1a7554299438c868cc3",
+          "answers": [
+            "lowes",
+            "lowes"
+          ],
+          "turns": [
+            4,
+            4
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a85dfcc5542994775f60673",
+          "answers": [
+            "uknow yunho",
+            "yunho"
+          ],
+          "turns": [
+            2,
+            3
+          ],
+          "same": {
+            "answer": false,
+            "turns": false,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a81ebee554299676cceb16d",
+          "answers": [
+            "horror",
+            "horror"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab531cc5542990594ba9d23",
+          "answers": [
+            "728000 ft² 67000 m²",
+            "728000 ft²"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab72a025542992aa3b8c7b8",
+          "answers": [
+            "documentaries",
+            "documentaries"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a71717d5542994082a3e834",
+          "answers": [
+            "van partible",
+            "jeff bennett"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5adc8977554299438c868de2",
+          "answers": [
+            "tales of wisdom healing and royalty",
+            "tales of protection and secrets"
+          ],
+          "turns": [
+            5,
+            2
+          ],
+          "same": {
+            "answer": false,
+            "turns": false,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae4890a5542995ad6573d60",
+          "answers": [
+            "executive search board consulting and leadership strategy services",
+            "executive search board consulting and leadership strategy services"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adf043b5542993a75d263d4",
+          "answers": [
+            "joe scarborough",
+            "joe scarborough"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae1316555429901ffe4adda",
+          "answers": [
+            "no",
+            "no"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab1eac95542993be8fa987f",
+          "answers": [
+            "33",
+            "33"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab7c87d55429928e1fe38de",
+          "answers": [
+            "3",
+            "none"
+          ],
+          "turns": [
+            3,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": false,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5abb1e1b5542992ccd8e7f19",
+          "answers": [
+            "nobel prize in literature",
+            "nobel prize in literature"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae3205c55429928c423961e",
+          "answers": [
+            "leslie knope",
+            "leslie knope"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8c5c6f554299653c1aa04d",
+          "answers": [
+            "coyote ugly",
+            "coyote ugly"
+          ],
+          "turns": [
+            4,
+            4
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae2120e5542997283cd23ad",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab266b5554299340b5254b4",
+          "answers": [
+            "citizens for sound economy",
+            "citizens for sound economy"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a81a7f75542995ce29dcc25",
+          "answers": [
+            "carrefour",
+            "carrefour"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5add10ca5542994ed6169c59",
+          "answers": [
+            "no",
+            "no"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adf85e05542993344016cba",
+          "answers": [
+            "football league first division",
+            "football league first division"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a75e33855429976ec32bc74",
+          "answers": [
+            "phoenix suns",
+            "charlotte bobcats"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae73d505542991e8301cc2c",
+          "answers": [
+            "mathieu kassovitz",
+            "mathieu kassovitz"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5ac3ad7f5542995ef918c1de",
+          "answers": [
+            "bergen county",
+            "bergen county"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a80c74f554299260e20a158",
+          "answers": [
+            "ken baird",
+            "carl mcadams"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a73522d5542994cef4bc541",
+          "answers": [
+            "526",
+            "5824"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a763986554299109176e6bd",
+          "answers": [
+            "christian poulsen 1912",
+            "christian poulsen 1912"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adbd70c55429947ff173843",
+          "answers": [
+            "personal history",
+            "personal history"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5ac31456554299741d48a1b4",
+          "answers": [
+            "american music club",
+            "american music club"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a8d8eb5554299068b959d3a",
+          "answers": [
+            "manon",
+            "manon"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7c2f145542996dd594b8b4",
+          "answers": [
+            "paco cabezas",
+            "paco cabezas"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae834e95542997ec272776a",
+          "answers": [
+            "highwayman",
+            "highwayman"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a733c925542991f9a20c6b7",
+          "answers": [
+            "book titles",
+            "book titles"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adbf2805542994650320c15",
+          "answers": [
+            "1693",
+            "1693"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac29cf8554299218029dac2",
+          "answers": [
+            "rowan blanchard",
+            "rowan blanchard"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a876f785542993e715abf42",
+          "answers": [
+            "john carpenter",
+            "john carpenter"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ab8ed305542991b5579f046",
+          "answers": [
+            "united states",
+            "united states"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5adf72d35542992d7e9f9369",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae2c696554299495565db32",
+          "answers": [
+            "earl of lauderdale",
+            "earl of lauderdale"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a84cf175542992a431d1aa2",
+          "answers": [
+            "ratatat",
+            "ratatat"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae675245542991bbc9760dc",
+          "answers": [
+            "pharamazes",
+            "pharamond"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac26b7f55429951e9e685ae",
+          "answers": [
+            "johann sebastian bach karlheinz stockhausen terry riley philip glass and moondog",
+            "johann sebastian bach karlheinz stockhausen terry riley philip glass and moondog"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8759395542994775f607e0",
+          "answers": [
+            "todd manning",
+            "jeff nelson"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8c616f5542995e66a475de",
+          "answers": [
+            "kennedy road",
+            "kennedy road"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5abe7f695542993f32c2a12d",
+          "answers": [
+            "young justice",
+            "young justice"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7577785542992d0ec05fa0",
+          "answers": [
+            "tatton park",
+            "tatton park"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7d147955429909bec76942",
+          "answers": [
+            "felicity jones",
+            "felicity jones"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8f47a55542997ba9cb3219",
+          "answers": [
+            "spam",
+            "spam"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5aba77be55429955dce3ee44",
+          "answers": [
+            "7°56",
+            "7°56"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        }
+      ],
+      "EM": 44.1,
+      "runner_EM": 44.0,
+      "EM_diff_ci": [
+        -0.3,
+        0.5
+      ],
+      "F1": 56.7,
+      "runner_F1": 56.6,
+      "F1_diff_ci": [
+        -0.2,
+        0.5
+      ],
+      "seconds_per_question": 12.32,
+      "backend": "real",
+      "judge_date": "12 Dec 2026"
+    }
+  },
+  "transports": {
+    "in-memory": {
+      "calls": 8972,
+      "client_ms_p50": 12256.05,
+      "overhead_ms_mean": 3.45,
+      "overhead_ms_p50": 3.17,
+      "overhead_ms_p95": 6.01,
+      "overhead_s_per_question": 0.031,
+      "question_latency_s": 98.16,
+      "overhead_share_pct": 0.03,
+      "by_tool_overhead_ms_p50": {
+        "search": 2.05,
+        "judge": 4.06,
+        "extract_evidence": 3.45,
+        "answer": 3.06
+      }
+    }
+  }
+}
