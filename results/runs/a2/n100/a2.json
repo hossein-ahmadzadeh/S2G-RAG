@@ -1,0 +1,1437 @@
+{
+  "questions": 100,
+  "reference": "results/runs/hotpotqa_s2g_bm25_n1000_t4_k6_full",
+  "rows": {
+    "runner against runner": {
+      "questions": 100,
+      "same": {
+        "first_judge": 99
+      },
+      "all_1000": {
+        "first_judge": 972,
+        "of": 1000
+      },
+      "note": "Task 6 changes the evidence, so only the first judge text can be compared"
+    },
+    "client strict": {
+      "questions": 100,
+      "errors": 0,
+      "same": {
+        "answer": 100,
+        "turns": 100,
+        "task": 96,
+        "judge_raw": 83,
+        "first_judge": 94
+      },
+      "identical_answers_pct": 100.0,
+      "different": [
+        {
+          "id": "5a85ea095542994775f606a8",
+          "answers": [
+            "animorphs",
+            "animorphs"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8db19d5542994ba4e3dd00",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae22b8d554299234fd0440f",
+          "answers": [
+            "peter schmeichel",
+            "peter schmeichel"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5abd259d55429924427fcf1a",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae4a3265542995ad6573de5",
+          "answers": [
+            "japan",
+            "japan"
+          ],
+          "turns": [
+            4,
+            4
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7cc50e554299452d57ba3e",
+          "answers": [
+            "letters to cleo",
+            "letters to cleo"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7d54165542995f4f402256",
+          "answers": [
+            "firth of forth",
+            "firth of forth"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8e1027554299653c1aa15f",
+          "answers": [
+            "2009",
+            "2009"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a77724455429972597f153e",
+          "answers": [
+            "none",
+            "none"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8b20335542996c9b8d5fb3",
+          "answers": [
+            "muggsy bogues",
+            "muggsy bogues"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8f4c8d554299458435d5a3",
+          "answers": [
+            "50",
+            "50"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5aba7cfe554299232ef4a2fd",
+          "answers": [
+            "efl cup",
+            "efl cup"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae005b555429942ec259bec",
+          "answers": [
+            "1964",
+            "1964"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a835478554299123d8c20ed",
+          "answers": [
+            "not mentioned",
+            "not mentioned"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae224da554299234fd043ee",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac1b8ee5542994d76dccedc",
+          "answers": [
+            "lev yilmaz",
+            "lev yilmaz"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adccd795542990d50227d2c",
+          "answers": [
+            "rabat",
+            "rabat"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        }
+      ],
+      "EM": 40.0,
+      "runner_EM": 40.0,
+      "EM_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "F1": 53.2,
+      "runner_F1": 53.2,
+      "F1_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "seconds_per_question": 11.89,
+      "backend": "real"
+    },
+    "client normal": {
+      "questions": 100,
+      "errors": 0,
+      "same": {
+        "answer": 99,
+        "turns": 100,
+        "task": 95,
+        "judge_raw": 82,
+        "first_judge": 94
+      },
+      "identical_answers_pct": 99.0,
+      "different": [
+        {
+          "id": "5a8c7595554299585d9e36b6",
+          "answers": [
+            "none",
+            "minister for housing western australia"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a85ea095542994775f606a8",
+          "answers": [
+            "animorphs",
+            "animorphs"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8db19d5542994ba4e3dd00",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a75e05c55429976ec32bc5f",
+          "answers": [
+            "331449281",
+            "331449281"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5ae22b8d554299234fd0440f",
+          "answers": [
+            "peter schmeichel",
+            "peter schmeichel"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5abd259d55429924427fcf1a",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae4a3265542995ad6573de5",
+          "answers": [
+            "japan",
+            "japan"
+          ],
+          "turns": [
+            4,
+            4
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7d54165542995f4f402256",
+          "answers": [
+            "firth of forth",
+            "firth of forth"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8e068b5542995085b37384",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8e1027554299653c1aa15f",
+          "answers": [
+            "2009",
+            "2009"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a77724455429972597f153e",
+          "answers": [
+            "none",
+            "none"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8b20335542996c9b8d5fb3",
+          "answers": [
+            "muggsy bogues",
+            "muggsy bogues"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8f4c8d554299458435d5a3",
+          "answers": [
+            "50",
+            "50"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5aba7cfe554299232ef4a2fd",
+          "answers": [
+            "efl cup",
+            "efl cup"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7625e8554299109176e66a",
+          "answers": [
+            "1865",
+            "1865"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae005b555429942ec259bec",
+          "answers": [
+            "1964",
+            "1964"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a835478554299123d8c20ed",
+          "answers": [
+            "not mentioned",
+            "not mentioned"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae224da554299234fd043ee",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac1b8ee5542994d76dccedc",
+          "answers": [
+            "lev yilmaz",
+            "lev yilmaz"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adccd795542990d50227d2c",
+          "answers": [
+            "rabat",
+            "rabat"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        }
+      ],
+      "EM": 40.0,
+      "runner_EM": 40.0,
+      "EM_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "F1": 53.2,
+      "runner_F1": 53.2,
+      "F1_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "seconds_per_question": 12.82,
+      "backend": "real"
+    },
+    "client normal, http": {
+      "questions": 100,
+      "errors": 0,
+      "same": {
+        "answer": 99,
+        "turns": 100,
+        "task": 93,
+        "judge_raw": 83,
+        "first_judge": 95
+      },
+      "identical_answers_pct": 99.0,
+      "different": [
+        {
+          "id": "5a8c7595554299585d9e36b6",
+          "answers": [
+            "none",
+            "minister for housing western australia"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a85ea095542994775f606a8",
+          "answers": [
+            "animorphs",
+            "animorphs"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8db19d5542994ba4e3dd00",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5abd259d55429924427fcf1a",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae4a3265542995ad6573de5",
+          "answers": [
+            "japan",
+            "japan"
+          ],
+          "turns": [
+            4,
+            4
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7cc50e554299452d57ba3e",
+          "answers": [
+            "letters to cleo",
+            "letters to cleo"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7d54165542995f4f402256",
+          "answers": [
+            "firth of forth",
+            "firth of forth"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8e068b5542995085b37384",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8e1027554299653c1aa15f",
+          "answers": [
+            "2009",
+            "2009"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a77724455429972597f153e",
+          "answers": [
+            "none",
+            "none"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a87c13f5542996e4f30890c",
+          "answers": [
+            "milan",
+            "milan"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a8b20335542996c9b8d5fb3",
+          "answers": [
+            "muggsy bogues",
+            "muggsy bogues"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8f4c8d554299458435d5a3",
+          "answers": [
+            "50",
+            "50"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5aba7cfe554299232ef4a2fd",
+          "answers": [
+            "efl cup",
+            "efl cup"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae005b555429942ec259bec",
+          "answers": [
+            "1964",
+            "1964"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a835478554299123d8c20ed",
+          "answers": [
+            "not mentioned",
+            "not mentioned"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae224da554299234fd043ee",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac1b8ee5542994d76dccedc",
+          "answers": [
+            "lev yilmaz",
+            "lev yilmaz"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adccd795542990d50227d2c",
+          "answers": [
+            "rabat",
+            "rabat"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        }
+      ],
+      "EM": 40.0,
+      "runner_EM": 40.0,
+      "EM_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "F1": 53.2,
+      "runner_F1": 53.2,
+      "F1_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "seconds_per_question": 13.06,
+      "backend": "real"
+    },
+    "client normal, stdio": {
+      "questions": 100,
+      "errors": 0,
+      "same": {
+        "answer": 99,
+        "turns": 100,
+        "task": 93,
+        "judge_raw": 84,
+        "first_judge": 95
+      },
+      "identical_answers_pct": 99.0,
+      "different": [
+        {
+          "id": "5a8c7595554299585d9e36b6",
+          "answers": [
+            "none",
+            "minister for housing western australia"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": false,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a8db19d5542994ba4e3dd00",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5abd259d55429924427fcf1a",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae4a3265542995ad6573de5",
+          "answers": [
+            "japan",
+            "japan"
+          ],
+          "turns": [
+            4,
+            4
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7cc50e554299452d57ba3e",
+          "answers": [
+            "letters to cleo",
+            "letters to cleo"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a7d54165542995f4f402256",
+          "answers": [
+            "firth of forth",
+            "firth of forth"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8e068b5542995085b37384",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            3,
+            3
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8e1027554299653c1aa15f",
+          "answers": [
+            "2009",
+            "2009"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a77724455429972597f153e",
+          "answers": [
+            "none",
+            "none"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a87c13f5542996e4f30890c",
+          "answers": [
+            "milan",
+            "milan"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": true
+          }
+        },
+        {
+          "id": "5a8b20335542996c9b8d5fb3",
+          "answers": [
+            "muggsy bogues",
+            "muggsy bogues"
+          ],
+          "turns": [
+            2,
+            2
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a8f4c8d554299458435d5a3",
+          "answers": [
+            "50",
+            "50"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5aba7cfe554299232ef4a2fd",
+          "answers": [
+            "efl cup",
+            "efl cup"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae005b555429942ec259bec",
+          "answers": [
+            "1964",
+            "1964"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5a835478554299123d8c20ed",
+          "answers": [
+            "not mentioned",
+            "not mentioned"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ae224da554299234fd043ee",
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5ac1b8ee5542994d76dccedc",
+          "answers": [
+            "lev yilmaz",
+            "lev yilmaz"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": true,
+            "judge_raw": false
+          }
+        },
+        {
+          "id": "5adccd795542990d50227d2c",
+          "answers": [
+            "rabat",
+            "rabat"
+          ],
+          "turns": [
+            5,
+            5
+          ],
+          "same": {
+            "answer": true,
+            "turns": true,
+            "task": false,
+            "judge_raw": false
+          }
+        }
+      ],
+      "EM": 40.0,
+      "runner_EM": 40.0,
+      "EM_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "F1": 53.2,
+      "runner_F1": 53.2,
+      "F1_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "seconds_per_question": 13.16,
+      "backend": "real"
+    }
+  },
+  "transports": {
+    "in-memory": {
+      "calls": 944,
+      "client_ms_p50": 11822.33,
+      "overhead_ms_mean": 3.58,
+      "overhead_ms_p50": 3.23,
+      "overhead_ms_p95": 6.27,
+      "overhead_s_per_question": 0.034,
+      "question_latency_s": 99.74,
+      "overhead_share_pct": 0.03,
+      "by_tool_overhead_ms_p50": {
+        "search": 2.17,
+        "judge": 4.13,
+        "extract_evidence": 3.52,
+        "answer": 3.07
+      }
+    },
+    "HTTP": {
+      "calls": 944,
+      "client_ms_p50": 12149.03,
+      "overhead_ms_mean": 15.8,
+      "overhead_ms_p50": 13.67,
+      "overhead_ms_p95": 30.68,
+      "overhead_s_per_question": 0.149,
+      "question_latency_s": 101.39,
+      "overhead_share_pct": 0.15,
+      "by_tool_overhead_ms_p50": {
+        "search": 12.23,
+        "judge": 19.82,
+        "extract_evidence": 10.31,
+        "answer": 15.6
+      }
+    },
+    "stdio": {
+      "calls": 944,
+      "client_ms_p50": 12152.51,
+      "overhead_ms_mean": 16.55,
+      "overhead_ms_p50": 8.38,
+      "overhead_ms_p95": 65.16,
+      "overhead_s_per_question": 0.156,
+      "question_latency_s": 102.19,
+      "overhead_share_pct": 0.15,
+      "by_tool_overhead_ms_p50": {
+        "search": 5.69,
+        "judge": 14.59,
+        "extract_evidence": 6.66,
+        "answer": 35.1
+      }
+    }
+  }
+}
