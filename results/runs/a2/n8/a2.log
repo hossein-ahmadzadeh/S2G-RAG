@@ -1,0 +1,31 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Dec 26, 2026 3:21:31 PM org.apache.lucene.store.MemorySegmentIndexInputProvider <init>
+INFO: Using MemorySegmentIndexInput with Java 21; to disable start with -Dorg.apache.lucene.store.MMapDirectory.enableMemorySegments=false
+[INFO] Loading sufficiency LoRA from /tmp/s2g/repo/LoraCheckpoint
+[variant_runner] loaded: {"reasoner": {"class": "LlamaForCausalLM", "dtype": "torch.float16", "modules_per_device": {"0": 10, "1": 26}, "has_lora": false}, "judge": {"class": "PeftModelForCausalLM", "dtype": "torch.float16", "device": "cuda:0", "has_lora": true}}
+[s2g_mcp] loaded: dataset=hotpotqa pages=5233329 judge_dir=/tmp/s2g/repo/LoraCheckpoint switches=['--fp16', '--t4x2']
+[a2] judge prompts carry the date 12 Dec 2026, as in Task 1
+[a2] read the index: 2.26 GiB in 4.2 s
+[a2] strict ...
+[a2] strict batch 1: 8 of 8 questions
+[a2] strict: 8 questions in 80.4 s, 0 errors
+[a2] normal ...
+[a2] normal: 8 questions in 84.8 s, 0 errors
+Table A1, first 8 questions of Task 1 (HotpotQA). Differences: client minus Task 1, paired 95% bootstrap interval (10,000 resamples, seed 0).
+
+| Row | Identical answers | Identical first judge text | Identical judge texts | EM | F1 | EM diff CI | F1 diff CI | s per question (wall time / questions) |
+|---|---|---|---|---|---|---|---|---|
+| runner against runner | n/a | 8/8 | n/a | n/a | n/a | n/a | n/a | n/a |
+| client strict | 8/8 | 8/8 | 8/8 | 50.0 (Task 1 50.0) | 67.7 (Task 1 67.7) | [0.0, 0.0] | [0.0, 0.0] | 10.05 |
+| client normal | 8/8 | 8/8 | 7/8 | 50.0 (Task 1 50.0) | 67.7 (Task 1 67.7) | [0.0, 0.0] | [0.0, 0.0] | 10.6 |
+
+Date in the judge prompt: client strict: 12 Dec 2026; client normal: 12 Dec 2026. Task 1 ran on 12 Dec 2026.
+
+Runner against runner on all 1000 questions: 972/1000 identical first judge texts (Task 1 against Task 6, which has the same first judge input).
+
+| Transport | Calls | Client ms (median) | Overhead ms per call (mean / median / p95) | Overhead s per question | Share of one question's time |
+|---|---|---|---|---|---|
+| in-memory | 64 | 6552.89 | 4.63 / 3.38 / 13.2 | 0.037 | 0.07% |
+
+Overhead per call = client time - wait_ms - compute_ms (from the server's result meta).
+

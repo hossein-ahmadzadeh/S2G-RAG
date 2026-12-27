@@ -1,0 +1,167 @@
+8.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.6s 3 0.00s - to python to disable frozen modules.
+8.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.2s 7 0.00s - to python to disable frozen modules.
+9.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.5s 9 MODE run | DATASET hotpotqa | OUT /kaggle/working | WORK /tmp/s2g
+11.6s 10 Tesla T4, 15360 MiB, 7.5, 580.178.04
+11.6s 11 Tesla T4, 15360 MiB, 7.5, 580.178.04
+11.6s 12 total        used        free      shared  buff/cache   available
+11.6s 13 Mem:              31           1          25           0           5          30
+11.6s 14 Filesystem      Size  Used Avail Use% Mounted on
+11.6s 15 overlay         8.0T  5.6T  2.5T  70% /
+11.6s 16 cpus: 4
+11.6s 17 
+12.8s 18 access OK: meta-llama/Meta-Llama-3-8B-Instruct
+12.8s 19 access OK: meta-llama/Llama-3.2-3B-Instruct
+13.2s 20 java 21 /usr/lib/jvm/java-21-openjdk-amd64
+13.3s 21 $ /usr/bin/python3 -m pip install -q uv
+18.1s 22 $ /usr/bin/python3 -m uv venv /tmp/s2g/venv --python 3.12 -q
+18.6s 23 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv/bin/python torch==2.9.1 --index-url https://download.pytorch.org/whl/cu126
+61.3s 24 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv/bin/python --exclude-newer 2026-01-17T00:00:00Z transformers==4.57.6 peft==0.18.0 accelerate==1.12.0 datasets==4.4.2 pyserini==1.3.0 faiss-cpu pysbd==0.3.4 sentencepiece protobuf openai pandas scikit-learn
+80.3s 25 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv/bin/python --no-deps beir==2.2.0
+87.4s 26 torch 2.9.1+cu126 cuda True 2
+87.4s 27 {'transformers': '4.57.6', 'peft': '0.18.0', 'accelerate': '1.12.0', 'pyserini': '1.3.0', 'datasets': '4.4.2'}
+87.4s 28 
+87.4s 29 model download started (log: /tmp/s2g/download.log)
+87.4s 30 $ git clone -q --depth 1 --branch anahita https://github.com/hossein-ahmadzadeh/S2G-RAG.git /tmp/s2g/repo
+192.7s 31 branch anahita | commit f3e1b124c1
+192.8s 32 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv/bin/python -r /tmp/s2g/repo/s2g_mcp/requirements.txt
+193.4s 33 mcp 2.3.0 | new packages: 4 | changed versions: {'idna': ('3.11', '3.22'), 'mcp': ('1.25.0', '2.3.0'), 'pydantic': ('2.12.5', '2.14.4'), 'pydantic-core': ('2.41.5', '2.50.5'), 'typing-inspection': ('0.4.2', '0.4.5')}
+193.9s 34 corpus: /kaggle/input/datasets/hosseinahmadzadeh/s2g-hotpotqa-bm25/s2g_bm25_hotpotqa/corpus/corpus.pkl
+193.9s 35 index: /kaggle/input/datasets/hosseinahmadzadeh/s2g-hotpotqa-bm25/s2g_bm25_hotpotqa/pyserini_index/hotpotqa_ircot_fullwiki
+193.9s 36 settings: {'index_dir': '/kaggle/input/datasets/hosseinahmadzadeh/s2g-hotpotqa-bm25/s2g_bm25_hotpotqa/pyserini_index/hotpotqa_ircot_fullwiki', 'k1': 0.9, 'b': 0.4, 'source': 'official_fullwiki'}
+193.9s 37 $ /tmp/s2g/venv/bin/python -c 'import pickle, sys
+193.9s 38 from pyserini.search.lucene import LuceneSearcher
+193.9s 39 st = pickle.load(open(sys.argv[1], '"'"'rb'"'"'))
+193.9s 40 s = LuceneSearcher(st['"'"'index_dir'"'"']); s.set_bm25(st.get('"'"'k1'"'"', 0.9), st.get('"'"'b'"'"', 0.4))
+193.9s 41 print('"'"'documents in index:'"'"', s.num_docs)
+193.9s 42 for h in s.search(sys.argv[2], k=3): print('"'"' '"'"', h.docid, round(h.score, 2))
+193.9s 43 ' /tmp/s2g/repo/bm25_search/corpus/retriever_settings.pkl 'Home Alone director'
+220.9s 44 documents in index: 5233329
+225.0s 45 695249 10.4
+225.0s 46 4460957 9.34
+225.0s 47 42199645 8.93
+227.3s 48 LLAMA_PATH /tmp/s2g/hf/hub/models--meta-llama--Meta-Llama-3-8B-Instruct/snapshots/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2
+227.3s 49 SUFF_BASE_PATH /tmp/s2g/hf/hub/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95
+227.3s 50 SUFF_LORA_PATH /tmp/s2g/repo/LoraCheckpoint
+227.3s 51 $ /tmp/s2g/venv/bin/python s2g_team/a2_client.py --questions 100 --parts strict,normal,http --backend real --out /kaggle/working/a2_n100
+340.6s 52 [INFO] Loading sufficiency LoRA from /tmp/s2g/repo/LoraCheckpoint
+343.4s 53 [variant_runner] loaded: {"reasoner": {"class": "LlamaForCausalLM", "dtype": "torch.float16", "modules_per_device": {"0": 10, "1": 26}, "has_lora": false}, "judge": {"class": "PeftModelForCausalLM", "dtype": "torch.float16", "device": "cuda:0", "has_lora": true}}
+343.4s 54 [s2g_mcp] loaded: dataset=hotpotqa pages=5233329 judge_dir=/tmp/s2g/repo/LoraCheckpoint switches=['--fp16', '--t4x2']
+347.9s 55 [a2] read the index: 2.26 GiB in 4.5 s
+347.9s 56 [a2] strict ...
+429.4s 57 [a2] strict batch 1: 8 of 100 questions
+529.3s 58 [a2] strict batch 2: 16 of 100 questions
+614.4s 59 [a2] strict batch 3: 24 of 100 questions
+713.0s 60 [a2] strict batch 4: 32 of 100 questions
+808.3s 61 [a2] strict batch 5: 40 of 100 questions
+902.7s 62 [a2] strict batch 6: 48 of 100 questions
+1025.6s 63 [a2] strict batch 7: 56 of 100 questions
+1129.8s 64 [a2] strict batch 8: 64 of 100 questions
+1222.9s 65 [a2] strict batch 9: 72 of 100 questions
+1308.2s 66 [a2] strict batch 10: 80 of 100 questions
+1393.6s 67 [a2] strict batch 11: 88 of 100 questions
+1480.5s 68 [a2] strict batch 12: 96 of 100 questions
+1537.3s 69 [a2] strict batch 13: 100 of 100 questions
+1537.3s 70 [a2] strict: 100 questions in 1189.3 s, 0 errors
+1537.3s 71 [a2] normal ...
+1797.6s 72 [a2] 20 of 100 questions
+2002.1s 73 [a2] 40 of 100 questions
+2333.3s 74 [a2] 60 of 100 questions
+2593.5s 75 [a2] 80 of 100 questions
+2819.1s 76 [a2] 100 of 100 questions
+2819.1s 77 [a2] normal: 100 questions in 1281.7 s, 0 errors
+2819.1s 78 [a2] http ...
+3082.6s 79 [a2] 20 of 100 questions
+3300.4s 80 [a2] 40 of 100 questions
+3627.2s 81 [a2] 60 of 100 questions
+3891.8s 82 [a2] 80 of 100 questions
+4125.2s 83 [a2] 100 of 100 questions
+4125.3s 84 [a2] http: 100 questions in 1305.8 s, 0 errors
+4129.6s 85 Table A1, first 100 questions of Task 1 (HotpotQA). Differences: client minus Task 1, paired 95% bootstrap interval (10,000 resamples, seed 0).
+4129.6s 86 
+4129.6s 87 | Row | Identical answers | Identical first judge text | Identical judge texts | EM | F1 | EM diff CI | F1 diff CI | s per question (wall time / questions) |
+4129.6s 88 |---|---|---|---|---|---|---|---|---|
+4129.6s 89 | runner against runner | n/a | 99/100 | n/a | n/a | n/a | n/a | n/a | n/a |
+4129.6s 90 | client strict | 100/100 | 94/100 | 83/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 11.89 |
+4129.6s 91 | client normal | 99/100 | 94/100 | 82/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 12.82 |
+4129.6s 92 | client normal, http | 99/100 | 95/100 | 83/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 13.06 |
+4129.6s 93 
+4129.6s 94 Runner against runner on all 1000 questions: 972/1000 identical first judge texts (Task 1 against Task 6, which has the same first judge input).
+4129.6s 95 
+4129.6s 96 | Transport | Calls | Client ms (median) | Overhead ms per call (mean / median / p95) | Overhead s per question | Share of one question's time |
+4129.6s 97 |---|---|---|---|---|---|
+4129.6s 98 | in-memory | 944 | 11822.33 | 3.58 / 3.23 / 6.27 | 0.034 | 0.03% |
+4129.6s 99 | HTTP | 944 | 12149.03 | 15.8 / 13.67 / 30.68 | 0.149 | 0.15% |
+4129.6s 100 
+4129.6s 101 Overhead per call = client time - wait_ms - compute_ms (from the server's result meta).
+4129.6s 102 
+4131.9s 103 $ /tmp/s2g/venv/bin/python s2g_team/a2_client.py --questions 100 --parts stdio --backend real --out /kaggle/working/a2_n100
+4142.0s 104 [a2] stdio ...
+4149.7s 105 [12/24/2026 10:19:04 PM] INFO     Loading faiss with AVX512        loader.py:120
+4149.7s 106 support.
+4149.8s 107 INFO     Successfully loaded faiss with   loader.py:122
+4149.8s 108 AVX512 support.
+4241.6s 109 [INFO] Loading sufficiency LoRA from /tmp/s2g/repo/LoraCheckpoint
+4244.5s 110 [variant_runner] loaded: {"reasoner": {"class": "LlamaForCausalLM", "dtype": "torch.float16", "modules_per_device": {"0": 10, "1": 26}, "has_lora": false}, "judge": {"class": "PeftModelForCausalLM", "dtype": "torch.float16", "device": "cuda:0", "has_lora": true}}
+4244.5s 111 [s2g_mcp] loaded: dataset=hotpotqa pages=5233329 judge_dir=/tmp/s2g/repo/LoraCheckpoint switches=['--fp16', '--t4x2']
+4515.4s 112 [a2] 20 of 100 questions
+4733.9s 113 [a2] 40 of 100 questions
+5061.5s 114 [a2] 60 of 100 questions
+5326.6s 115 [a2] 80 of 100 questions
+5560.4s 116 [a2] 100 of 100 questions
+5562.6s 117 [a2] stdio: 100 questions in 1315.9 s, 0 errors
+5567.7s 118 Table A1, first 100 questions of Task 1 (HotpotQA). Differences: client minus Task 1, paired 95% bootstrap interval (10,000 resamples, seed 0).
+5567.7s 119 
+5567.7s 120 | Row | Identical answers | Identical first judge text | Identical judge texts | EM | F1 | EM diff CI | F1 diff CI | s per question (wall time / questions) |
+5567.7s 121 |---|---|---|---|---|---|---|---|---|
+5567.7s 122 | runner against runner | n/a | 99/100 | n/a | n/a | n/a | n/a | n/a | n/a |
+5567.7s 123 | client strict | 100/100 | 94/100 | 83/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 11.89 |
+5567.8s 124 | client normal | 99/100 | 94/100 | 82/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 12.82 |
+5567.8s 125 | client normal, http | 99/100 | 95/100 | 83/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 13.06 |
+5567.8s 126 | client normal, stdio | 99/100 | 95/100 | 84/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 13.16 |
+5567.8s 127 
+5567.8s 128 Runner against runner on all 1000 questions: 972/1000 identical first judge texts (Task 1 against Task 6, which has the same first judge input).
+5567.8s 129 
+5567.8s 130 | Transport | Calls | Client ms (median) | Overhead ms per call (mean / median / p95) | Overhead s per question | Share of one question's time |
+5567.8s 131 |---|---|---|---|---|---|
+5567.8s 132 | in-memory | 944 | 11822.33 | 3.58 / 3.23 / 6.27 | 0.034 | 0.03% |
+5567.8s 133 | HTTP | 944 | 12149.03 | 15.8 / 13.67 / 30.68 | 0.149 | 0.15% |
+5567.8s 134 | stdio | 944 | 12152.51 | 16.55 / 8.38 / 65.16 | 0.156 | 0.15% |
+5567.8s 135 
+5567.8s 136 Overhead per call = client time - wait_ms - compute_ms (from the server's result meta).
+5567.8s 137 
+5568.9s 138 exit code 0, session time 1.54 h
+5569.0s 139 Table A1, first 100 questions of Task 1 (HotpotQA). Differences: client minus Task 1, paired 95% bootstrap interval (10,000 resamples, seed 0).
+5569.0s 140 
+5569.0s 141 | Row | Identical answers | Identical first judge text | Identical judge texts | EM | F1 | EM diff CI | F1 diff CI | s per question (wall time / questions) |
+5569.0s 142 |---|---|---|---|---|---|---|---|---|
+5569.0s 143 | runner against runner | n/a | 99/100 | n/a | n/a | n/a | n/a | n/a | n/a |
+5569.0s 144 | client strict | 100/100 | 94/100 | 83/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 11.89 |
+5569.0s 145 | client normal | 99/100 | 94/100 | 82/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 12.82 |
+5569.0s 146 | client normal, http | 99/100 | 95/100 | 83/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 13.06 |
+5569.0s 147 | client normal, stdio | 99/100 | 95/100 | 84/100 | 40.0 (Task 1 40.0) | 53.2 (Task 1 53.2) | [0.0, 0.0] | [0.0, 0.0] | 13.16 |
+5569.0s 148 
+5569.0s 149 Runner against runner on all 1000 questions: 972/1000 identical first judge texts (Task 1 against Task 6, which has the same first judge input).
+5569.0s 150 
+5569.0s 151 | Transport | Calls | Client ms (median) | Overhead ms per call (mean / median / p95) | Overhead s per question | Share of one question's time |
+5569.0s 152 |---|---|---|---|---|---|
+5569.0s 153 | in-memory | 944 | 11822.33 | 3.58 / 3.23 / 6.27 | 0.034 | 0.03% |
+5569.0s 154 | HTTP | 944 | 12149.03 | 15.8 / 13.67 / 30.68 | 0.149 | 0.15% |
+5569.0s 155 | stdio | 944 | 12152.51 | 16.55 / 8.38 / 65.16 | 0.156 | 0.15% |
+5569.0s 156 
+5569.0s 157 Overhead per call = client time - wait_ms - compute_ms (from the server's result meta).
+5569.0s 158 
+5569.0s 159 Download the folder a2_n100 from the Output tab.
+5572.9s 160 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+5572.9s 161 cells[i][c] = re.sub('\\\\\|', '|', cell)
+5573.2s 162 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+5573.2s 163 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+5574.3s 164 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+5574.4s 165 [NbConvertApp] Writing 68545 bytes to __notebook__.ipynb
+5576.8s 166 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+5577.7s 167 [NbConvertApp] Writing 405421 bytes to __results__.html
