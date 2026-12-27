@@ -1,0 +1,7 @@
+run,EM,F1,paper EM / F1,all gold pages found,s per question
+T9_bm25,36.9,48.352,25.1 / 35.3,0.355,2.749
+T9_e5,34.7,44.234,25.1 / 35.3,0.438,2.239
+"T8, one search, extractor on",38.6,50.422,,0.355,3.667
+"T8, no judge, 4 searches",39.4,51.335,,0.511,10.909
+"T6, no extractor",43.2,55.872,,0.66,15.46
+"T1, full S2G-RAG",44.0,56.624,,0.612,10.993
