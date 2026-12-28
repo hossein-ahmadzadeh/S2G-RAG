@@ -1,0 +1,19 @@
+{
+  "runs": [
+    "hotpotqa_s2g_bm25_n1000_t4_k6_train+s4t0.8"
+  ],
+  "decisions": 3087,
+  "questions": 1000,
+  "decisions_without_gold": 0,
+  "strict_enough": 495,
+  "page_enough": 605,
+  "labels_agree": 2977,
+  "page_enough_strict_not": 110,
+  "all_sentences_enough": 360,
+  "mixed": 534,
+  "greedy_right_strict": 2537,
+  "greedy_right_page": 2521,
+  "seen_questions_mined": 0,
+  "dev_1_1000_mined": 0,
+  "dev_1001_1200_mined": 0
+}
