@@ -78,7 +78,7 @@ def same_sentence(supporting, picked):
 
 def load_gold(train_csv):
     """{normalised question: gold row}. Rows: id, answer, gold titles, supporting sentences per title."""
-    csv.field_size_limit(sys.maxsize)
+    csv.field_size_limit(2**31 - 1)
     gold = {}
     with open(train_csv, encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):
