@@ -1,0 +1,9 @@
+
+===== Final Evaluation =====
+Num rows (all turns): 3237
+Num questions (final rows): 1000
+Batch Size: 8
+Correct Answer (mean): 0.5820
+Correct Retrieval (mean): 0.6200
+Average Turn: 3.24
+============================================
