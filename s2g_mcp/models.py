@@ -204,7 +204,11 @@ def load_real(dataset="hotpotqa", judge_dir="", platform="auto"):
         raise RuntimeError(f"the judge has no LoRA, expected {judge_dir}")
     print(f"[s2g_mcp] loaded: dataset={dataset} pages={len(s2g.corpus)} judge_dir={judge_dir} switches={argv}",
           flush=True)
-    return Models(s2g, dataset)
+    m = Models(s2g, dataset)
+    if os.getenv("E5_INDEX_DIR"):  # A3: also the modes e5 and hybrid; without it the server is as before
+        from s2g_mcp.e5_search import add_modes
+        add_modes(m, os.environ["E5_INDEX_DIR"])
+    return m
 
 
 def read_index_once(dataset="hotpotqa"):
