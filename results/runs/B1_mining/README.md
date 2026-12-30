@@ -12,7 +12,7 @@ HotpotQA train questions, released judge, `--split train --judge_samples 4 --jud
 - Strict: "enough" only if a supporting sentence from every gold page is in the evidence. This is the label B1 uses.
 - Page: "enough" if every gold page has sentences in the evidence. Kept to compare.
 - No mined question is in the judge's train or validation data, or in dev 1-1200.
-- The labels are preliminary: the hand check (below) is under the 90% target.
+- We keep the strict rule, even though the hand check (below) is under the 90% target. B2 drops the doubtful labels and also uses the 136 hand labels; its numbers are with B2.
 
 ## Hand check
 
