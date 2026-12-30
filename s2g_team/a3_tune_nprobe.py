@@ -51,7 +51,7 @@ print("full answer: 6 pages for each of", len(true_rows), "questions", flush=Tru
 # 3. For each nprobe: how many of the 6 true pages the index finds, and how long one search takes
 index = faiss.read_index(index_dir + "/index.faiss")  # the index of part 6
 table = []
-for nprobe in [8, 16, 32, 64, 128]:
+for nprobe in [8, 16, 32, 64, 128, 256, 512, 1024]:
     faiss.extract_index_ivf(index).nprobe = nprobe  # how many groups a search looks at
     found = 0
     start_time = time.time()
