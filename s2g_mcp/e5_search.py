@@ -4,7 +4,7 @@ e5: E5 turns a text into a vector of 768 numbers with length 1. Texts with close
     The page vectors were made once in Task 9. At search time only the query is turned into a vector.
     score = query vector · page vector (dot product). The pages with the highest scores are the best.
 The index (IVF, part 6): K-means put the 5.23M pages into 16,384 groups of close pages (~320 each).
-    A query looks only at the 32 closest groups (nprobe = 32), about 10k pages: much faster,
+    A query looks only at the 1,024 closest groups (nprobe, picked in part 7), about 330k pages: much faster,
     but a good page in another group can be missed.
 hybrid: the best pages of BM25 (same words) and of E5 (same meaning), joined by rrf().
 """
@@ -100,7 +100,9 @@ def add_modes(models, index_dir):
 # 2. Part 6 (a3_build_index.py): K-means on 300k random pages found 16,384 group centres.
 # 3. Each page went into the group of its closest centre (~320 pages per group).
 #    Saved as index.faiss (4 GB: each number in 1 byte).
-# 4. The server starts: add_modes() loads the index and E5.
-# 5. A search: encode_query() turns the query into a vector. best_100() looks only in the 32 closest
-#    groups (~10k pages, not 5.2M) and keeps the 100 pages with the highest dot product.
-# 6. Mode e5: the first k of them not seen yet. Mode hybrid: the 50 best of BM25 and of E5, joined by rrf().
+# 4. Part 7 (a3_tune_nprobe.py): a search will look in 1,024 groups. It then finds 96.4% of the pages that
+#    a search of all 5.2M pages finds. Saved in settings.json.
+# 5. The server starts: add_modes() loads the index and E5.
+# 6. A search: encode_query() turns the query into a vector. best_100() looks only in the 1,024 closest
+#    groups (~330k pages, not 5.2M) and keeps the 100 pages with the highest dot product.
+# 7. Mode e5: the first k of them not seen yet. Mode hybrid: the 50 best of BM25 and of E5, joined by rrf().
