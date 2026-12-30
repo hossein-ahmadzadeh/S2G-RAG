@@ -259,7 +259,7 @@ def select(pool, max_per_question=3, max_corrections=0.3):
 
 
 def apply_hand_check(decisions, files):
-    """Reads hand_check.csv: hand_label is "enough" or "not enough"; empty rows are skipped."""
+    """Reads hand_check.csv: hand_label is "enough" or "not enough"; empty rows and "?" (not sure) are skipped."""
     by_key = {(d["id"], d["turn"]): d for d in decisions}
     for d in decisions:
         d["label"], d["label_by_hand"] = bool(d["label_strict"]), False
@@ -268,7 +268,7 @@ def apply_hand_check(decisions, files):
         with open_text(path) as f:
             for row in csv.DictReader(f):
                 hand = norm(row["hand_label"])
-                if not hand:
+                if hand in ("", "?"):
                     continue
                 if hand not in ("enough", "not enough"):
                     raise SystemExit(f"{path}: hand_label must be 'enough' or 'not enough', not {row['hand_label']!r}")

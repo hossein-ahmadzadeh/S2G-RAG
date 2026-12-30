@@ -149,7 +149,8 @@ def test_hand_labels_replace_the_automatic_label(tmp_path):
 
     assert b2.apply_hand_check([d], write("Enough ")) == {"hand_labels": 1, "hand_labels_that_change_the_label": 1}
     assert d["label"] is True and b2.candidates(d, {}, 2)[0][0] == "late_stop"
-    assert b2.apply_hand_check([d], write(""))["hand_labels"] == 0 and d["label"] is False
+    for skipped in ("", "?"):
+        assert b2.apply_hand_check([d], write(skipped))["hand_labels"] == 0 and d["label"] is False
     with pytest.raises(SystemExit):
         b2.apply_hand_check([d], write("maybe"))
     with pytest.raises(SystemExit):
