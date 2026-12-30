@@ -1,0 +1,156 @@
+{
+  "target": 90.0,
+  "not_sure_rule": "\"?\" answers are left out of the agreement",
+  "strict_rule": {
+    "all": {
+      "items": 150,
+      "not_sure": 14,
+      "decided": 136,
+      "agree": 100,
+      "agreement": 73.5
+    },
+    "original_100": {
+      "items": 100,
+      "not_sure": 8,
+      "decided": 92,
+      "agree": 73,
+      "agreement": 79.3
+    },
+    "extra_mixed_50": {
+      "items": 50,
+      "not_sure": 6,
+      "decided": 44,
+      "agree": 27,
+      "agreement": 61.4
+    },
+    "anahita_1_75": {
+      "items": 75,
+      "not_sure": 5,
+      "decided": 70,
+      "agree": 51,
+      "agreement": 72.9
+    },
+    "hossein_76_150": {
+      "items": 75,
+      "not_sure": 9,
+      "decided": 66,
+      "agree": 49,
+      "agreement": 74.2
+    },
+    "strict_enough": {
+      "items": 50,
+      "not_sure": 5,
+      "decided": 45,
+      "agree": 38,
+      "agreement": 84.4
+    },
+    "strict_not_enough": {
+      "items": 100,
+      "not_sure": 9,
+      "decided": 91,
+      "agree": 62,
+      "agreement": 68.1
+    },
+    "mixed": {
+      "items": 78,
+      "not_sure": 8,
+      "decided": 70,
+      "agree": 45,
+      "agreement": 64.3
+    },
+    "not_mixed": {
+      "items": 72,
+      "not_sure": 6,
+      "decided": 66,
+      "agree": 55,
+      "agreement": 83.3
+    }
+  },
+  "other_rules_all": {
+    "label_page": {
+      "items": 150,
+      "not_sure": 14,
+      "decided": 136,
+      "agree": 100,
+      "agreement": 73.5
+    },
+    "label_all_sentences": {
+      "items": 150,
+      "not_sure": 14,
+      "decided": 136,
+      "agree": 96,
+      "agreement": 70.6
+    },
+    "judge_greedy": {
+      "items": 150,
+      "not_sure": 14,
+      "decided": 136,
+      "agree": 96,
+      "agreement": 70.6
+    }
+  },
+  "confusion_strict_vs_hand": {
+    "enough / ?": 5,
+    "enough / enough": 38,
+    "enough / not enough": 7,
+    "not enough / ?": 9,
+    "not enough / enough": 29,
+    "not enough / not enough": 62
+  },
+  "strict_not_hand_enough": [
+    12,
+    15,
+    20,
+    23,
+    25,
+    32,
+    37,
+    44,
+    48,
+    59,
+    60,
+    71,
+    72,
+    74,
+    80,
+    96,
+    98,
+    105,
+    112,
+    114,
+    117,
+    118,
+    121,
+    122,
+    127,
+    137,
+    139,
+    145,
+    146
+  ],
+  "strict_enough_hand_not": [
+    1,
+    8,
+    38,
+    39,
+    42,
+    92,
+    142
+  ],
+  "not_sure": [
+    11,
+    16,
+    30,
+    54,
+    57,
+    94,
+    106,
+    109,
+    115,
+    130,
+    135,
+    140,
+    143,
+    149
+  ]
+}
