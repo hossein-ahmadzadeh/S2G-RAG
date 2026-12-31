@@ -1,0 +1,46 @@
+{
+  "questions": 16,
+  "reference": "results/runs/hotpotqa_s2g_bm25_n1000_t4_k6_full",
+  "rows": {
+    "runner against runner": {
+      "questions": 16,
+      "same": {
+        "first_judge": 15
+      },
+      "all_1000": {
+        "first_judge": 972,
+        "of": 1000
+      },
+      "note": "Task 6 changes the evidence, so only the first judge text can be compared"
+    },
+    "client strict": {
+      "questions": 16,
+      "errors": 0,
+      "same": {
+        "answer": 16,
+        "turns": 16,
+        "task": 16,
+        "judge_raw": 16,
+        "first_judge": 16
+      },
+      "identical_answers_pct": 100.0,
+      "different": [],
+      "EM": 56.2,
+      "runner_EM": 56.2,
+      "EM_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "F1": 68.7,
+      "runner_F1": 68.7,
+      "F1_diff_ci": [
+        0.0,
+        0.0
+      ],
+      "seconds_per_question": 11.68,
+      "backend": "real",
+      "judge_date": "12 Dec 2026"
+    }
+  },
+  "transports": {}
+}

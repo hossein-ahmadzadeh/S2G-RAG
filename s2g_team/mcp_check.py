@@ -33,11 +33,12 @@ TASK1 = os.path.join(REPO_ROOT, "results", "runs", "hotpotqa_s2g_bm25_n1000_t4_k
 
 
 # --------------------------------------------------------------------------- strict client loop
-async def strict_loop(c, s2g, questions, batch, dataset="hotpotqa", max_turns=4, k=6):
+async def strict_loop(c, s2g, questions, batch, dataset="hotpotqa", max_turns=4, k=6, mode="bm25"):
     """One runner batch in step, on a server in strict mode. s2g is the inference_bm25 module (loop helpers).
 
-    Returns one dict per question with answer, turns, task and judge_raw. The calls of a batch are sent in a
-    random order on purpose: the server must put them back in the order of the runner.
+    Returns one dict per question with answer, turns, task, judge_raw and seen (the page ids found). The calls of a
+    batch are sent in a random order on purpose: the server must put them back in the order of the runner.
+    mode: the search mode, bm25 (as the paper) or, with A3, e5 or hybrid.
     """
     async def together(tool, turn, args):
         async def one(pos, a):
@@ -65,7 +66,7 @@ async def strict_loop(c, s2g, questions, batch, dataset="hotpotqa", max_turns=4,
             (done if enough or turn == max_turns else more).append(s)
         for s in more:
             s["query"] = s2g.build_query_from_missing(s["q"], s["gaps"], dataset_name=dataset)
-            r = await c.call_tool("search", {"query": s["query"], "k": k, "exclude": s["seen"]})
+            r = await c.call_tool("search", {"query": s["query"], "k": k, "mode": mode, "exclude": s["seen"]})
             if r.is_error:
                 raise RuntimeError(r.content[0].text)
             s["ids"] = [p["id"] for p in r.structured_content["pages"]]
