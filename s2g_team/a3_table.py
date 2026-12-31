@@ -6,6 +6,7 @@ For each mode (bm25, e5, hybrid) it counts:
     - correct retrieval: the share of questions where every gold page was seen at least once (the authors' rule)
     - EM when every gold page was seen, and EM when not: does the loop use the right pages it finds?
     - against bm25, question by question: where only this mode is right, and where only bm25 is right
+    - EM against bm25 in 4 groups of questions: all gold pages seen only here, in both, only with bm25, in neither
     - the cost: ms per search, seconds per question, and RAM
 bm25 = Task 1 itself: the client with bm25 gives the same answers as Task 1 (A2, and part 8's 16-question check).
 The RAM run = the same notebook with 16 questions per mode, which also keeps the RAM while answering.
@@ -134,8 +135,25 @@ for mode in MODES:
     where.append(detail + f" {em_only} / {em_base_only} ({mcnemar_p(em_only, em_base_only):.3f}) | "
                  f"{found_only} / {found_base_only} ({mcnemar_p(found_only, found_base_only):.3f}) |")
 
+# 6. EM in 4 groups of questions: where was every gold page seen, here and with bm25?
+# Does a mode answer better on the questions where it finds the gold pages that bm25 misses?
+GROUPS = [("only here", True, False), ("both", True, True), ("only with bm25", False, True), ("neither", False, False)]
+groups = ["| Mode | All gold pages seen | Questions | EM here | EM with bm25 | EM diff vs bm25 |",
+          "|---|---|---|---|---|---|"]
+for mode in ["e5", "hybrid"]:
+    for name, seen_here, seen_bm25 in GROUPS:
+        group = [q for q in questions if q[mode + "_found"] == seen_here and q["bm25_found"] == seen_bm25]
+        if not group:  # no question in this group
+            groups.append(f"| {mode} | {name} | 0 | | | |")
+            continue
+        em = [q[mode + "_em"] for q in group]
+        base_em = [q["bm25_em"] for q in group]
+        diffs = [a - b for a, b in zip(em, base_em)]
+        groups.append(f"| {mode} | {name} | {len(group)} | {100 * sum(em) / len(group):.1f} | "
+                      f"{100 * sum(base_em) / len(group):.1f} | {100 * sum(diffs) / len(group):.1f} {paired_ci(diffs)} |")
 
-# 6. The cost of each mode: the time of one search, the time of one question, and RAM
+
+# 7. The cost of each mode: the time of one search, the time of one question, and RAM
 def search_ms(calls_path):  # the number of searches and their mean time on the server, in ms
     calls = pd.read_json(calls_path, lines=True)  # one line per tool call (a .gz file is read too)
     ms = calls[calls["tool"] == "search"]["compute_ms"]
@@ -162,6 +180,8 @@ for mode in MODES:
 text = (f"Table A2, the {len(questions)} test questions of Task 1 (HotpotQA). bm25 = Task 1. "
         "Differences: mode minus bm25, paired 95% bootstrap interval (10,000 resamples, seed 0).\n\n"
         + "\n".join(quality) + "\n\nWhere the differences come from, question by question:\n\n" + "\n".join(where)
+        + "\n\nEM in 4 groups of questions, by where every gold page was seen (here, with bm25). "
+          "EM diff: mean and paired 95% bootstrap interval, in points.\n\n" + "\n".join(groups)
         + "\n\nThe cost of each mode. ms per search: the mean time of one search on the server (bm25: A2's run of the "
           "1,000 questions, the same machine in another session). s per question: the whole loop. RAM: the run of 16 "
           "questions per mode; while answering = once the models and the index are loaded; the most = while the "
