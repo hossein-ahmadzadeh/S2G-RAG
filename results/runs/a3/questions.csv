@@ -1,0 +1,1001 @@
+id,gold,gold_pages,bm25_em,bm25_f1,bm25_found,e5_em,e5_f1,e5_found,hybrid_em,hybrid_f1,hybrid_found
+5a81dacc55429926c1cdada0,['William Shakespeare'],"['Suite from Henry V', 'Henry V (1944 film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab322b1554299194fa93570,['fictional character'],"['Mary Poppins Opens the Door', 'Mary Poppins (character)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5adfad2b554299603e41835c,['Kenny Young'],"['Arizona (song)', 'Mark Lindsay']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a861fa75542994775f60706,['North American Aviation T-6 Texan'],"['North American Aviation', 'North American T-6 Texan']",0.0,0.5,False,0.0,0.4444444444444445,False,0.0,0.0,False
+5a888fe6554299206df2b2f7,['T. R. M. Howard'],"['David T. Beito', 'T. R. M. Howard']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae6b6065542991bbc976168,['Scott Adkins'],"['Universal Soldier (franchise)', 'Scott Adkins']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab38cdd5542992ade7c6de2,['John Lennon'],"['Nowhere Boy', 'Mimi Smith']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae73d235542991e8301cc29,['Free Range Films'],"['Kevin Loader', 'My Cousin Rachel (2017 film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7a33205542996a35c1712f,['Province of New York'],"['New York – New Jersey Line War', 'Province of New York']",1.0,1.0,True,0.0,0.6666666666666666,True,1.0,1.0,True
+5a799dfb5542994bb9457029,['Caesars Palace Grand Prix'],"['Jeff Wood (racing driver)', 'Caesars Palace Grand Prix']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a71095e5542994082a3e4f3,['David Dunn'],"['Unbreakable (film)', 'David Dunn (character)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8af94455429971feec45b6,['since 2007'],"['Jon S. Cardin', 'Ben Cardin']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5adbf0a255429947ff17385a,['no'],"['Laleli Mosque', 'Esma Sultan Mansion']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a85b2d95542997b5ce40028,['Eenasul Fateh'],"['Eenasul Fateh', 'Management consulting']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,False
+5a7a68d25542996c55b2dd98,['second cousin once removed'],"['Mountbatten Institute', 'Louis Mountbatten, 1st Earl Mountbatten of Burma']",0.0,0.75,True,0.0,0.75,True,0.0,0.75,True
+5a8f47a55542997ba9cb3219,['Spam'],"['Spam musubi', 'Spam (food)']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,True
+5a804510554299485f5985af,['Nicolas Vanier'],"['Belle &amp; Sebastian: The Adventure Continues', 'Belle and Sebastian (film)']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5a8133725542995ce29dcbdb,['Robert Erskine Childers DSC'],"['Henry Roth', 'Robert Erskine Childers']",0.0,0.8571428571428571,True,0.0,0.8571428571428571,True,0.0,0.8571428571428571,True
+5ae7a8175542993210983ed8,['Pedro Rodríguez'],"['Formula One drivers from Mexico', 'Sergio Pérez']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5adddccd5542997dc7907069,['keyboard function keys'],"['Apple Remote', 'Front Row (software)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a79c6a55542994bb9457091,['George Cayley'],"['Hot air engine', 'George Cayley']",0.0,0.8,True,0.0,0.0,False,0.0,0.0,False
+5a7be5bd5542997c3ec972ba,['The Leonberger is a giant dog breed.'],"['Leonberger', 'Basset Hound']",0.0,0.33333333333333337,True,0.0,0.33333333333333337,True,0.0,0.33333333333333337,True
+5ae22b8d554299234fd0440f,"[""World's Best Goalkeeper""]","['Kasper Schmeichel', 'Peter Schmeichel']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5abee41a5542993fe9a41d79,['Dirt track racing'],"['Australian Street Stock Championship', 'Dirt track racing']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae1389655429901ffe4ae05,['Southern State Parkway'],"['Bethpage State Parkway', 'Southern State Parkway']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac23ff0554299636651994d,['2000'],"['Shut Up, Make Love', 'Poison (American band)']",0.0,0.5,False,0.0,0.0,True,0.0,0.5,False
+5a74684655429929fddd8410,['Janet Damita Jo Jackson'],"['Back Up, Dancer', 'Janet Jackson']",0.0,0.6666666666666666,False,0.0,0.0,False,0.0,0.6666666666666666,False
+5ab28b12554299449642c8ee,['Northumbrian'],"['Northumbrian dialect', 'Kingdom of Northumbria']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adfda5255429942ec259b5e,['Douglas'],"['Kensington, Minnesota', 'Kensington Runestone']",0.0,0.0,False,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a7133565542994082a3e65c,['Oldham County'],"['Lake Louisvilla, Louisville', 'Oldham County, Kentucky']",0.0,0.8,True,1.0,1.0,True,1.0,1.0,True
+5a90692f5542990a98493625,['Suicide Kings'],"['Suicide Kings', 'Johnny Galecki']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a828c8355429966c78a6a50,['Henry J. Kaiser'],"['Kaiser Ventures', 'Henry J. Kaiser']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7521c55542993748c897c6,['Burwash Mine'],"['Temagami-Lorrain Mine', 'Burwash Mine']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a886886554299206df2b258,['international football competition'],"['Liu Ailing', ""FIFA Women's World Cup""]",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a72a0be5542992359bc3143,['Oedipus Rex'],"['Dostoevsky and Parricide', 'Oedipus Rex']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ade15f35542997545bbbe47,['Steve Jobs'],"['Katherine Waterston', 'Chrisann Brennan']",0.0,0.0,False,0.0,0.4444444444444445,True,0.0,0.4444444444444445,True
+5ac079e9554299294b218fff,['Navy'],"['Rosyth Dockyard', 'Queen Elizabeth-class aircraft carrier']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ae26cb15542994d89d5b421,"['September 30, 2009']","['Charlie McDermott', 'The Middle (TV series)']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a79f6ca554299029c4b5f90,['Aqua'],"['Mattel, Inc. v. MCA Records, Inc.', 'Aqua (band)']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae0361155429925eb1afc2c,['Charles Eugène'],"[""L'Oiseau Blanc"", 'Charles Nungesser']",0.0,0.0,False,0.0,0.28571428571428575,False,0.0,0.0,False
+5abf63f15542997ec76fd3ea,['October 1922'],"['Socialist Revolutionary Party', 'Russian Civil War']",0.0,0.6666666666666666,False,0.0,0.0,False,1.0,1.0,True
+5ab8634e5542990e739ec8de,['The Vanguard Group'],"['Value premium', 'John C. Bogle']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a79c9c05542994bb94570a5,"['Robert ""Bobby"" Bunda']","['Robert Bunda', 'Hawaii House of Representatives']",0.0,0.0,False,0.0,0.8,False,0.0,0.0,False
+5ae1fbf05542997f29b3c1e7,['1944'],"['2014 Trans-Am Series', 'Sports Car Club of America']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5a89f68f5542992e4fca84b6,['officer'],"['Governor of Sheerness', 'Stapleton Cotton, 1st Viscount Combermere']",0.0,0.6666666666666666,True,0.0,0.0,False,0.0,0.6666666666666666,True
+5a7571135542992d0ec05f98,['New York City'],"['Ralph Hefferline', 'Columbia University']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,False
+5a7f5c9f55429969796c1a0f,['Spring city'],"['Yunnan Provincial Museum', 'Kunming']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ab5f854554299637185c64e,['Pakistani'],"['Adnan Akmal', 'Kamran Akmal']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ac1bce45542994ab5c67def,['yes'],"['Pothos (genus)', 'Tibouchina']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8bc03d5542996e8ac88a0b,['Operation Neptune'],"['Landing Barge, Kitchen', 'Normandy landings']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab8869155429916710eb081,['Boeing EA-18G Growler'],"['VAQ-138', 'Boeing EA-18G Growler']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a7a0e1e5542990783324e1a,['Scotch Collie'],"['Manchester Terrier', 'Scotch Collie']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a721dfd55429971e9dc928b,['Thorgan Ganael Francis Hazard'],"['Kylian Hazard', 'Thorgan Hazard']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a8b50475542997f31a41cd4,['world wushu tournament'],"['Wing Chun (film)', 'Donnie Yen']",0.0,0.8571428571428571,True,0.0,0.0,True,0.0,0.0,True
+5a860aa6554299211dda2a45,['The New York Enterprise Report'],"['Utne Reader', 'The New York Enterprise Report']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adfcb5455429906c02daa48,['Father Dougal McGuire'],"['Death in Paradise (TV series)', ""Ardal O'Hanlon""]",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5ac01bca5542992a796dec8d,['Happy Death Day'],"['Jessica Rothe', 'Happy Death Day']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adf34d35542993a75d26425,"['Gerard ""Gerry"" Adams']","['Hume–Adams dialogue', 'Gerry Adams']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5ab9debb55429955dce3ed97,['DI Humphrey Goodman'],"['Kris Marshall', 'Death in Paradise (TV series)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8085705542992bc0c4a74b,['Australian Defence Force'],"['Garden Island Naval Chapel', 'Royal Australian Navy']",0.0,0.28571428571428575,False,0.0,0.3333333333333333,False,0.0,0.3333333333333333,False
+5a7f6eab5542992097ad2f66,['West Point Iron and Cannon Foundry'],"['Robert Parker Parrott', 'Cold Spring, New York']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5a80ad7c5542992097ad3018,['2009'],"['The Informant!', 'Mark Whitacre']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,True
+5a77a65b5542992a6e59df57,"['September 8, 2017']","['Current Mood', 'Small Town Boy (song)']",0.0,0.0,False,0.0,0.5,True,0.0,0.5,True
+5a875154554299211dda2be7,['Mickey Gilley'],"['Urban Cowboy', ""Gilley's Club""]",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7dd9445542997cc2c474ac,['Farrell'],"['J. G. Farrell', 'Louis Aragon']",0.0,0.5,False,0.0,0.5,True,0.0,0.5,False
+5ab446d455429942dd415f07,['modern-day New York City'],"['Gargoyles the Movie: The Heroes Awaken', 'Gargoyles (TV series)']",0.0,0.8571428571428571,True,0.0,0.8571428571428571,True,0.0,0.8571428571428571,True
+5ae048a255429924de1b708e,['Catwoman'],"['Catwoman (video game)', 'Catwoman (film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adf9dc3554299025d62a2e6,['Laura Ann Osnes'],"['Grease: The New Broadway Cast Recording', 'Laura Osnes']",0.0,0.8,True,0.0,0.0,True,0.0,0.8,True
+5ae406245542995dadf242e2,['20'],"['Marion Greene', 'St. Jude Medical']",0.0,0.5,True,0.0,0.5,False,0.0,0.5,True
+5adccdd55542992c1e3a2408,['Waimea Bay'],"['Butch Van Artsdalen', 'Waimea Bay, Hawaii']",0.0,0.8,True,0.0,0.0,False,1.0,1.0,True
+5abd1529554299114383a1e3,['evangelical Christian periodical'],"['Eugene Habecker', 'Christianity Today']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab84bf555429916710eb01f,"['1,462']","['Euromarché', 'Carrefour']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac02edb554299294b218f41,['Phil Collins'],"[""You'll Be in My Heart"", 'Tarzan (1999 film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab67772554299110f219a12,['video game'],"['J. T. Petty', 'Outlast']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5a760faa5542994ccc9186a8,['Love Streams'],"['Ravedeath, 1972', 'Tim Hecker']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5a77ddb855429967ab1052d8,"['Cynthia Ann Stephanie ""Cyndi"" Lauper']","['True Colors World Tour', 'Cyndi Lauper']",0.0,0.5714285714285715,True,0.0,0.5714285714285715,True,0.0,0.5714285714285715,True
+5adcc3ed5542994d58a2f6c4,"['the ""First Family of Competitive Eating""']","['Carlene LeFevre', ""Nathan's Hot Dog Eating Contest""]",0.0,0.5263157894736842,False,0.0,0.5263157894736842,False,0.0,0.5263157894736842,False
+5a75383a5542996c70cfaeb3,['Ulf Dietrich Merbold'],"['Ulf Merbold', 'Mirosław Hermaszewski']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a8f812755429918e830d245,['a governor'],"['Robert M. Fomon', 'New York Stock Exchange']",0.0,0.18181818181818182,True,0.0,0.18181818181818182,True,0.0,0.18181818181818182,True
+5ae520315542993aec5ec152,['Taylor Swift'],"['Liz Rose', 'You Belong with Me']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab8ed305542991b5579f046,['The United States of America'],"['Keene, Kansas', 'United States']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5adea9ea55429939a52fe934,['SKUM'],"['The Flowers of Romance (band)', 'Sid Vicious']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5ac01bb8554299012d1db5a6,['Don S. Davis'],"['Episode 8 (Twin Peaks)', 'Don S. Davis']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5a89fb525542993b751ca9d6,['Anna Clyne'],"['Night Ferry (composition)', 'Symphony Center']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ab3d69255429969a97a81c9,['USS Essex'],"['VMF-213', 'USS Essex (CV-9)']",0.0,0.8,False,0.0,0.8,False,0.0,0.8,False
+5a7b7bed5542997c3ec971bc,['reigning monarch of the United Kingdom'],"['Waterloo Vase', 'Buckingham Palace']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5ae74890554299572ea547af,['1987'],"['Dance Dance Dance (novel)', 'Norwegian Wood (novel)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ac3d9c9554299204fd21ea3,['James Packer'],"['Erica Packer', 'James Packer']",1.0,1.0,True,1.0,1.0,True,0.0,0.5,True
+5a7b4bc35542992d025e67e0,['England'],"['Eric A. Sykes', 'Eccles, Greater Manchester']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a7b76735542997c3ec9719f,['Hot toddy'],"['Hot toddy', 'Kir (cocktail)']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ae13bca55429901ffe4ae17,['Debbie Harry'],"['J. P. Doherty', 'Debbie Harry']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae6911955429908198fa626,['Mrs. Eastwood & Company'],"['M.F.A. (film)', 'Francesca Eastwood']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a813b6f55429903bc27b951,['Oryzomyini'],"['Nesoryzomys', 'Megaoryzomys']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8799c55542996e4f308877,['Scandinavian design'],"['Jens Risom', 'Scandinavian design']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,True
+5ab7bae95542993667793ff4,['Knowsley United Women'],"[""1994 FA Women's Cup Final"", 'Glanford Park']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a8f69b55542997ba9cb324f,['Valhalla Highlands Historic District'],"['Valhalla Highlands Historic District', 'Cold Spring, New York']",0.0,0.5,False,0.0,0.5,False,0.0,0.5,False
+5ab94cf0554299743d22eade,['Warrington'],"['Naval Air Station Ellyson Field', 'Naval Air Station Pensacola']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a82fcbd55429954d2e2ebe8,['Maria Szraiber'],"['Maria Szraiber', 'Tatiana Nikolayeva']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae73acb5542991e8301cc07,['Drifting'],"['D1NZ', 'Drifting (motorsport)']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a8b20335542996c9b8d5fb3,['shortest player ever to play in the National Basketball Association'],"['1992–93 Charlotte Hornets season', 'Muggsy Bogues']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5adbda2755429944faac2385,['Philip K. Dick'],"['The Ganymede Takeover', 'The Man in the High Castle']",0.0,0.6666666666666666,False,1.0,1.0,True,1.0,1.0,True
+5ab67bd355429954757d32f2,['New York Giants'],"['Curt Menefee', 'Michael Strahan']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a88a4245542997e5c09a668,['Hudson Bay Mining and Smelting Company'],"['Roscoe Channing', 'Cornelius Vanderbilt Whitney']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,True
+5a7d7deb5542995f4f402282,['Shifty Shellshock'],"['Starry Eyed Surprise', 'Crazy Town']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,False
+5a7a46605542994f819ef1ad,['1945'],"['Along the Navajo Trail (film)', 'Dale Evans']",0.0,0.0,False,1.0,1.0,False,0.0,0.0,False
+5ac1795f5542994ab5c67d5f,['James Burke'],"['James Burke (science historian)', 'Connections (TV series)']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5ab7da6f55429928e1fe3928,['the east of Ireland'],"['Patrick Kennedy (folklorist)', 'Leinster']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae6f2a7554299572ea5464a,['Tybalt'],"['Benvolio', 'Romeo']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a8c622a554299240d9c2142,['Ursula Kroeber Le Guin'],"['The Birthday of the World: and Other Stories', 'Ursula K. Le Guin']",0.0,0.75,False,0.0,0.75,False,0.0,0.75,False
+5a7c290c5542990527d55468,['Oklahoma'],"['Lawton–Fort Sill Regional Airport', 'Allegiant Air']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae1e6d95542997283cd22c3,['Jordan Peele'],"['Keanu (film)', 'Jordan Peele']",0.0,0.5714285714285715,False,0.0,0.5714285714285715,False,0.0,0.5714285714285715,False
+5ae5aba0554299546bf82f17,['Teen Titans Go!'],"['Tara Strong', 'Teen Titans Go! (TV series)']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5a80840f554299485f59863b,['Charmed'],"['Jawbreaker (film)', 'Rose McGowan']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ab840e255429934fafe6d3b,['New Jewel Movement'],"['Hudson Austin', 'Maurice Bishop']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a73b2cb55429908901be31a,['Maria von Trapp'],"['The von Trapps', 'Maria von Trapp']",0.0,0.8571428571428571,True,0.0,0.8571428571428571,True,0.0,0.8571428571428571,True
+5a820c0c554299676cceb1fc,['All Nippon'],"['Value Alliance', 'Vanilla Air']",0.0,0.8,True,0.0,0.0,True,0.0,0.8,True
+5add26075542994ed6169c9c,['WAMC'],"['Eric Plakun', 'WAMC']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,False
+5a7a014a5542996c55b2dccf,['Bismarck'],"['Ernst Heinrich Lindemann', 'German battleship Bismarck']",1.0,1.0,False,0.0,0.0,False,0.0,0.0,False
+5a895d305542993b751ca931,['Premier League club Manchester United and the England national team'],"['Lewis Young', 'Ashley Young']",0.0,0.3636363636363636,True,0.0,0.3636363636363636,True,0.0,0.3636363636363636,True
+5a85c3a15542992a431d1b97,['Massive Entertainment'],"['Snowdrop (game engine)', ""Tom Clancy's The Division""]",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8d50fb55429941ae14dfa2,['75 mi'],"['Bodie and Benton Railway and Commercial Company', 'Bodie, California']",0.0,0.6666666666666666,True,0.0,0.5,True,0.0,0.5,True
+5ab2b8fe5542991669774070,['Budget Rent a Car'],"['ACRISS Car Classification Code', 'Budget Rent a Car']",0.0,0.3333333333333333,False,0.0,0.18181818181818182,False,0.0,0.3333333333333333,False
+5a7125b95542994082a3e5d5,['Gardnerville'],"['Minden, Nevada', 'Gardnerville, Nevada']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ae834e95542997ec272776a,['Highwayman'],"['The Highwaymen (country supergroup)', 'Highwayman (song)']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae7e1fc55429952e35ea9cc,['orange'],"['Oranjegekte', 'Koningsdag']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae37c765542992f92d822d4,['Tromeo and Juliet'],"['James Gunn', 'Tromeo and Juliet']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ab7f97a5542991d322237ef,['super-regional shopping mall'],"['Music City Queen', 'Opry Mills']",0.0,0.5,True,0.0,0.2857142857142857,True,0.0,0.5,True
+5ae4563e5542996836b02c7f,['over 600 stores'],"['Spirit Halloween', 'Spencer Gifts']",0.0,0.5,True,0.0,0.5,True,0.0,0.5,True
+5a7363ec5542991f29ee2dd7,['Key West'],"['USS Tortuga (LSD-46)', 'Key West, Florida']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a8cee9b554299441c6b9f87,['GE Appliances'],"['Hotpoint', 'GE Appliances']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5a77d65055429949eeb29f7b,['250'],"['Hibiscus waimeae', 'Hawaiian hibiscus']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ade811e5542992fa25da7a0,['1851'],"['Marvel Classics Comics', 'Moby-Dick']",0.0,0.0,False,1.0,1.0,True,0.0,0.0,False
+5a713ea95542994082a3e6e4,['Apalachees'],"['Alvaro Mexia', 'Indigenous peoples of Florida']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a78bd9b554299078472774a,['British'],"['Alfred Gell', 'Edmund Leach']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae4d3c95542990ba0bbb165,"['Istanbul, Turkey']","['Nusretiye Clock Tower', 'Eski Imaret Mosque']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a8038b55542996402f6a485,['Lithuanian-born French'],"['Fugitive in Trieste', 'Jacques Sernas']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5ab83d595542990e739ec886,['a family member'],"['VMAQT-1', 'Banshee']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae0d52e554299603e418469,['Douglas Jackson'],"['Dead at 17', 'Barbara Niven']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5a8887a055429938390d3f72,"[""Rocky Boy's Indian Reservation""]","['Rocky Boy (Chippewa leader)', ""Rocky Boy's Indian Reservation""]",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5a84c0765542991dd0999dd9,['Gary Lightbody'],"['Set the Fire to the Third Bar', 'Snow Patrol']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5adf17f95542995ec70e8f6c,['Australian'],"['Thor: The Dark World', 'Chris Hemsworth']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a7f5ab65542995d8a8dde43,['Cosmopolitan of Las Vegas'],"['Cheek to Cheek Tour', 'Cosmopolitan of Las Vegas']",0.0,0.4,False,0.0,0.4,False,0.0,0.4,False
+5ab576dc5542997d4ad1f13d,['Carnatic music'],"['Radha Jayalakshmi', 'Priya Sisters']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ac5101455429924173fb592,['Every Rose Has Its Thorn'],"['The Apprentice (U.S. season 9)', 'Bret Michaels']",0.0,0.25,False,0.0,0.0,False,0.0,0.0,False
+5ab91f98554299753720f70d,"[""Gangsta's Paradise""]","['Fantastic Voyage: The Greatest Hits', ""Gangsta's Paradise""]",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae6371155429929b0807af1,['Polka'],"['Operation Amsterdam', 'Polka']",0.0,0.6666666666666666,True,0.0,0.0,False,0.0,0.0,True
+5ae75a4c5542997b22f6a6f1,['The Itchy & Scratchy Show'],"['Bart the Fink', 'Krusty the Clown']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a802e135542992bc0c4a6c7,['play-by-post role-playing game'],"['Blue Dwarf roleplaying game', 'Play-by-post role-playing game']",0.0,0.5714285714285715,True,0.0,0.8571428571428571,False,1.0,1.0,True
+5a872e8e5542991e7718170c,['portrait'],"['Daniel Greene (artist)', 'Bryant Gumbel']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5abe2b0155429976d4830a83,['26–30 August 1914'],"['Max Hoffmann', 'Battle of Tannenberg']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a87e3d65542993e715abff8,['Game of Thrones'],"['Alfie Allen', 'Theon Greyjoy']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae4c2b95542995dadf243ef,['defensive coordinator'],"['SMU Mustangs football under Mike Cavan', 'Phil Bennett (American football)']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a88658955429938390d3f47,['Conscription'],"['Rostker v. Goldberg', 'Conscription in the United States']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a86ebac55429960ec39b6d6,"['Mondelez International, Inc.']","['Handi-Snacks', 'Mondelez International']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5a729e7b5542992359bc313d,['Holston River'],"['Longhunter', 'Holston River']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a811152554299260e20a22e,['British Conservative Party'],"['Congleton (UK Parliament constituency)', 'Fiona Bruce (politician)']",0.0,0.8,False,0.0,0.8,True,0.0,0.8,True
+5ade9545554299728e26c740,['Geelong Football Club'],"['2007 Brownlow Medal', 'Jimmy Bartel']",1.0,1.0,False,0.0,0.6666666666666666,False,1.0,1.0,False
+5ab25004554299722f9b4cd7,['no'],"['Battle of Stones River', ""Battle of the Ch'ongch'on River""]",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abfb3425542990832d3a1c0,['The Conversation'],"['Andrew Jaspan', 'The Conversation (website)']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ac3165c5542995ef918c10a,['John Waters'],"['18th Independent Spirit Awards', 'John Waters']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae53b545542990ba0bbb23c,['Las Vegas Strip in Paradise'],"['Why Is There Air?', 'Flamingo Las Vegas']",0.0,0.5,False,0.0,0.4000000000000001,False,0.0,0.5,False
+5a73a7c755429978a71e9068,['Donna Paige Helmintoller'],"['Something There', ""Paige O'Hara""]",0.0,0.4,True,0.0,0.4,True,0.0,0.4,True
+5ae6828f5542996d980e7bb9,['Thomas Mawson'],"['Salisbury Woodland Gardens, Blackpool', 'Stanley Park, Blackpool']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5aba9e2455429939ce03dd3a,['1909'],"['Rejuvelac', 'Ann Wigmore']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5ae2b770554299495565db0f,['March and April'],"['London International Documentary Festival', 'London Review of Books']",0.0,0.0,False,0.0,0.6666666666666666,True,0.0,0.0,True
+5a88a42f554299206df2b317,['the growing literary style called New Journalism'],"['Further (bus)', 'The Electric Kool-Aid Acid Test']",0.0,0.5,True,0.0,0.5,False,0.0,0.5,True
+5a8c90db554299653c1aa0bf,['yes'],"['888 7th Avenue', '200 West Street']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7cc0d4554299452d57ba07,['215th'],"['Reliance Cricket Stadium', 'Reliance Industries']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5abd6cb955429933744ab7cd,['Norse'],"['HNoMS Draug', 'Draugr']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5abb30755542996cc5e49fd8,['President of the United States'],"['Presidency of Ronald Reagan', 'George H. W. Bush']",0.0,0.3333333333333333,False,0.0,0.4,True,0.0,0.3333333333333333,False
+5ae4ec1e5542990ba0bbb19b,['The Bears and I'],"['The Bears and I', 'Oceans (film)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5add405f5542992c1e3a2581,['Patterns of Sexual Behavior'],"['Patterns of Sexual Behavior', 'Masters and Johnson']",1.0,1.0,True,0.0,0.25,False,1.0,1.0,True
+5adf8fe55542993344016d0f,['Bedknobs and Broomsticks'],"['The Age of Not Believing', 'Bedknobs and Broomsticks']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a7a3a945542996a35c17147,['Hong Kong'],"['One Raffles Place', 'Bank of China Tower (Hong Kong)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab9b29c554299743d22ebae,['Craig v. Boren'],"['Craig v. Boren', 'United States v. Paramount Pictures, Inc.']",0.0,0.2222222222222222,True,0.0,0.2222222222222222,True,0.0,0.2,True
+5ae4c49a5542995dadf24400,['acidic'],"['Henry Hall (American revolution)', 'Cranberry']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7d3470554299452d57bb56,['Compliance'],"['Compliance (film)', 'Strip search phone call scam']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac32b565542995ef918c154,['North Avenue at Techwood Drive'],"['1964 Georgia Tech Yellow Jackets football team', 'Bobby Dodd Stadium']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a79c8fa5542994bb94570a1,['technical director'],"['Veda Hlubinka-Cook', 'The Last Express']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab6aaff55429953192ad35b,['Phoenix Television'],"['Phoenix Hong Kong Channel', 'Phoenix Television']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a78c7db55429974737f7882,['Christina Ricci'],"['Charlize Theron filmography', 'Monster (2003 film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a79ca585542996c55b2dc71,['John Gielgud'],"['The Human Factor (1979 film)', 'Derek Jacobi']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a74581555429979e2882912,['Mitsubishi'],"['Mitsubishi Motors', 'Renault–Nissan–Mitsubishi Alliance']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,False,0.0,0.6666666666666666,True
+5a8b78775542997f31a41d3d,"['""Peshwa"" (Prime Minister)']","['Chimaji Appa', 'Baji Rao I']",0.0,0.5,False,0.0,0.8,True,0.0,0.5,True
+5a7252db5542990c210a4104,['Donald Trump Jr.'],"['Trump campaign–Russian meeting', 'Donald Trump Jr.']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5a7634f155429976ec32bd6b,['Ogallala Aquifer'],"['Ogallala, Nebraska', 'Ogallala Aquifer']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5a7f392b55429934daa2fd26,['Tel Aviv'],"['Wim Jonk', 'Jordi Cruyff']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5adc8977554299438c868de2,"['various deities, beings, and heroes']","['Hlín', 'Norse mythology']",0.0,0.20000000000000004,False,0.0,0.12500000000000003,False,0.0,0.11764705882352941,False
+5a7dc2495542997cc2c4749a,['1984 South Asian Games'],"['Julian Bolling', '1984 South Asian Games']",0.0,0.8571428571428571,False,1.0,1.0,True,0.0,0.8571428571428571,False
+5ab7bbbf55429928e1fe38bf,['Kansas City crime family'],"['William Cammisano', 'Kansas City crime family']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a84574455429933447460e6,['2015'],"['Cavaliers–Warriors rivalry', 'Andre Iguodala']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae1e9fd5542997f29b3c1a1,['John Francis Kelly'],"['Elaine Duke', 'John F. Kelly']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a8e2ba05542995085b373b8,['no'],"['Tristan und Isolde', 'Ariane et Barbe-bleue']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7757215542993569682d58,['Mr. Church'],"['Mr. Church', 'Lucy Fry']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5a81ff62554299676cceb1c4,['director'],"['Ithu Engal Neethi', 'Shoba Chandrasekhar']",0.0,0.0,False,0.0,0.0,True,1.0,1.0,False
+5abc8d75554299700f9d7900,['Leo Varadkar'],"['Leader of Fine Gael', 'Leo Varadkar']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8bb29b554299240d9c2089,['George Raft'],"['Johnny Angel', 'George Raft']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a8b8b3155429949d91db5d7,['business'],"['Owner earnings', 'Warren Buffett']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ae17daa55429901ffe4aea9,['James Tinling'],"['Last of the Duanes (1941 film)', 'George Montgomery (actor)']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae7c5ef5542993210983f44,"['Gainesville, Florida']","[""Don't Lose Touch"", 'Gainesville, Florida']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5a7313865542994cef4bc442,['Regional Rural Bank'],"['Pondicherry Gramin Bank', 'Regional Rural Bank']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ab8688b55429934fafe6daa,['Starlite'],"['Maurice Ward', 'Starlite']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5add311b5542994ed6169cc5,['Apatosaurus'],"['Raymond Ochoa', 'The Good Dinosaur']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8cfee555429941ae14df5c,['Sanskrit'],"['Gajabrishta', 'Elephant']",0.0,0.19999999999999998,False,0.0,0.1111111111111111,False,0.0,0.0,False
+5ab28e2a5542993be8fa9947,"['Eddie ""The Eagle"" Edwards']","['The Jump', 'Eddie &quot;The Eagle&quot; Edwards']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5ac52fc35542994611c8b403,['The Catholic Church in Ireland'],"['Official Ireland', 'Catholic Church in Ireland']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,False
+5adf043b5542993a75d263d4,['Charles Joseph'],"['Morning Joe', 'Joe Scarborough']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5a818387554299260e20a291,['Blake Shelton'],"['My Eyes (Blake Shelton song)', 'Based on a True Story...']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a83880e554299123d8c214e,['Marvel'],"['Ghost Rider (Suicide song)', 'Suicide (1977 album)']",0.0,0.6666666666666666,True,0.0,0.0,True,0.0,0.0,True
+5add11935542994734353827,['no'],"['Skin Yard', 'Ostava']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ae18d615542997283cd2229,['mixed martial arts'],"['Liz McCarthy (fighter)', 'Atomweight (MMA)']",0.0,0.8571428571428571,False,0.0,0.8571428571428571,False,0.0,0.8571428571428571,False
+5ab9d44255429939ce03dc36,['Miller Brewing'],"['The History of Ranching (Winn)', 'Pearl Brewing Company']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac2a399554299218029dada,"[""Kathleen O'Brien""]","['Atari Assembler Editor', 'Shepardson Microsystems']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5a7ce0bc55429909bec76863,['Friends'],"['The One with the Girl Who Hits Joey', 'Friends']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,True
+5a79118755429974737f7962,['Foo Fighters'],"['Awolnation', 'Foo Fighters']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abfa9745542997ec76fd426,"['""The Big Bang Theory""']","['Young Sheldon', 'Sheldon Cooper']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a866c04554299211dda2b25,['yes'],"['Pterostyrax', 'Dregea']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5a791a97554299148911f9f2,"['Kimberly Couger ""Kimmy"" Schmidt']","['Ellie Kemper', 'Kimmy Schmidt']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a87ab9b5542996e4f3088c2,['nineteenth'],"['Tippecanoe order of battle', 'Tecumseh']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae0f6f5554299422ee99583,['Warner Bros'],"[""I've Been Working"", 'His Band and the Street Choir']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae6860e5542991bbc976112,"['commentary on Isaac Newton\'s book ""Principia""']","['Voltaire in Love', 'Émilie du Châtelet']",0.0,0.3448275862068966,False,0.0,0.23529411764705882,True,0.0,0.0,True
+5a77897f55429949eeb29edc,['an organ'],"['Xyloband', 'Fix You']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae363ff5542992f92d822bc,['Schutzstaffel'],"['Erwin Lambert', 'Schutzstaffel']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5adcde255542992c1e3a243f,['Randy Orton'],"['Rated-RKO', 'Randy Orton']",0.0,0.0,False,1.0,1.0,False,1.0,1.0,False
+5ae5b301554299546bf82f2d,['zona glomerulosa'],"['Angiotensin', 'Aldosterone']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ac120c55542992a796dedfc,['KKR & Co'],"['Maxeda', 'Kohlberg Kravis Roberts']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5abd01205542992ac4f3819b,['Richmond'],"['Mummulgum', 'Casino, New South Wales']",0.0,0.6666666666666666,True,0.0,0.0,False,0.0,0.6666666666666666,True
+5ab69c25554299110f219a39,['Owsley Stanley'],"['Old and in the Way (album)', 'Owsley Stanley']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8ac4085542992d82986f74,['a scholar'],"['Kim Dae-woo', 'Forbidden Quest']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ae15e125542990adbacf773,['Mississippi University for Women'],"['Berghuis v. Thompkins', 'Mississippi University for Women v. Hogan']",0.0,0.0,True,0.0,0.8,True,0.0,0.0,True
+5a77beae5542992a6e59dfae,['Stacey Kent'],"['The Boy Next Door (album)', 'Stacey Kent']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ade908b55429975fa854f13,['DTM'],"['Dario Franchitti', 'Mercedes-AMG']",0.0,0.2857142857142857,True,0.0,0.2857142857142857,False,0.0,0.2857142857142857,True
+5ade6b67554299728e26c71c,['Royal Navy'],"['Michael Pollock', 'Royal Navy']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,True
+5a76cb9b55429966f1a36bf2,['Adam Silver'],"['Commissioner of the NBA', 'Adam Silver']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae4808455429970de88d990,['32 people'],"['NICS Improvement Amendments Act of 2007', 'Seung-Hui Cho']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,False,0.0,0.6666666666666666,True
+5ac537975542996feb3fea3c,['Ronald Wilson Reagan'],"['Walt Zeboski', 'Ronald Reagan']",0.0,0.8,False,0.0,0.8,True,0.0,0.8,True
+5ab7f6d35542993667794070,['Cyclic Defrost'],"['Cyclic Defrost', 'Experimental hip hop']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5abe86365542993f32c2a14d,"['""The Wonder Years""']","['Joel H. Cohen', 'Robert Cohen (writer)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a7571095542992d0ec05f97,['Paula Maxine Patton'],"['Mirrors (film)', 'Paula Patton']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5ae6069c55429929b0807a67,['Fomento Económico Mexicano'],"['Carlos Salazar Lomelín', 'FEMSA']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a711c535542994082a3e59b,['Albanian political party in Montenegro'],"['Albanian Coalition &quot;Perspective&quot;', 'Albanians in Montenegro']",0.0,0.5714285714285715,True,0.0,0.5714285714285715,True,0.0,0.5714285714285715,True
+5a75f0ea5542994ccc91866c,['The A41'],"['Backford Cross', 'A41 road']",0.0,0.0,False,1.0,1.0,True,0.0,0.0,False
+5a89f5815542993b751ca9c5,['Princess Jessica'],"['Caroline Carver (actress)', 'The Magical Legend of the Leprechauns']",1.0,1.0,True,1.0,1.0,False,0.0,0.5,True
+5a8d5fc6554299585d9e37c6,['The Spiderwick Chronicles'],"['Sarah Bolger', 'The Spiderwick Chronicles (film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a73bcf055429978a71e909c,['Howard Melvin Fast'],"['Laura Esquivel', 'Howard Fast']",0.0,0.8,False,0.0,0.8,True,0.0,0.8,True
+5ae0006755429925eb1afbd3,"['San Luis Obispo, California']","['Gum Wall', 'San Luis Obispo, California']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a8574945542997b5ce3fffb,"[""LaLee's Kin: The Legacy of Cotton""]","[""LaLee's Kin: The Legacy of Cotton"", 'Gimme Shelter (1970 film)']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5a7f81425542992097ad2f8e,['Mean Girls'],"[""April Fool's Day (2008 film)"", 'Mean Girls']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a817f6655429938b6142349,['Tori Amos'],"['Tim Armstrong', 'Tori Amos']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5a7d19d85542995ed0d165e8,"['Birmingham, Alabama']","['1984 Tennessee Volunteers football team', 'Southeastern Conference']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7cbf93554299452d57b9f5,['Magdalen College'],"['Waynflete Professorship', 'Magdalen College, Oxford']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,False
+5adf98215542993344016d19,['Kew Gardens'],"['Saproamanita nauseosa', 'Kew Gardens']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae1fa2b5542997f29b3c1df,['Eminem'],"['The Monster (song)', 'Numb (Rihanna song)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a87d8215542994775f60800,['Suicide Squad'],"['Harsh Times', 'David Ayer']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a711cb45542994082a3e59f,['Liezel Huber'],"['Lisa Raymond', 'Liezel Huber']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae60db1554299546bf83041,['German'],"['Luther rose', 'Martin Luther']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7c9d2e55429935c91b5261,['Wendigo'],"['Ghostkeeper', 'Wendigo']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5ae3e2455542994393b9e78c,['Armenian–American'],"['Scout Tufankjian', 'Daron Malakian']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5abd552555429933744ab776,['PPG Paints Arena'],"[""2017 Atlantic 10 Men's Basketball Tournament"", 'PPG Paints Arena']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5ac048cc554299294b218f73,"[""John D Rockefeller's Standard Oil Company""]","['Archbold Gymnasium', 'John Dustin Archbold']",0.0,0.4444444444444444,True,0.0,0.4444444444444444,True,0.0,0.4444444444444444,True
+5ac048ea554299294b218f74,['Michael Swango'],"['Fredric Rieders', 'Michael Swango']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab474135542991751b4d77b,['Best Alternative Music Album'],"['Seven Nation Army', 'Elephant (album)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab7e4dc5542995dae37e9df,['Jackson Storm'],"['The Polar Bears', 'Armie Hammer']",0.0,0.0,True,1.0,1.0,True,1.0,1.0,True
+5ac19d4c55429963665198bb,['May Revolution'],"['Argentine National Anthem', 'May Revolution']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ab4bea15542990594ba9cae,['Dublin'],"['Freebooters F.C.', 'Croke Park']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae0d7315542990adbacf678,['Toshi Ichiyanagi'],"['Music for Electric Metronomes', 'Toshi Ichiyanagi']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7d61775542991319bc93b9,['Lord Combermere'],"['Siege of Bharatpur', 'Stapleton Cotton, 1st Viscount Combermere']",0.0,0.28571428571428575,True,0.0,0.2,False,0.0,0.28571428571428575,True
+5ab4e3065542990594ba9cb4,"['""Teach the Controversy"" campaign']","['Truth in Science', 'Discovery Institute']",0.0,0.8,False,0.0,0.8,False,0.0,0.8,False
+5ae28b76554299495565daa8,"['""personal earnings"" (such as salary and wages), ""business income"" and ""capital gains""']","['Income Tax Assessment Act 1936', 'Income tax in Australia']",0.0,0.7368421052631579,True,0.0,0.7368421052631579,True,0.0,0.7368421052631579,True
+5ab6a8b5554299710c8d1f30,['the National Society of Daughters of the American Revolution'],"['Madonna of the Trail', 'National Old Trails Road']",0.0,0.9333333333333333,False,0.0,0.9333333333333333,False,0.0,0.9333333333333333,False
+5a7a276d5542996c55b2dd27,['Colonel Charles Hastings Judd'],"['Charles Hastings Judd', 'Kalākaua']",0.0,0.0,False,0.0,0.8571428571428571,False,0.0,0.0,False
+5abdba405542993f32c2a023,['Perfect Strangers'],"['Orlando Brown (actor)', 'Family Matters']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5adf734b5542995ec70e9016,['Chelsea Does'],"['Hello Ross', 'Chelsea Handler']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a887f5c554299206df2b2c0,['Eric Clapton'],"['Folk, Blues and Beyond', 'Jimmy Page']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ac240ef55429951e9e684ef,['2006'],"['Our Stories Films', 'The Weinstein Company']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5abdd08d5542991f6610604c,['Guardians of the Galaxy Vol. 2'],"['Ego the Living Planet', 'Guardians of the Galaxy Vol. 2']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ade190f55429975fa854e40,['The sponsorship scandal'],"['Sponsorship scandal', 'Government of Canada']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a8cd381554299653c1aa12b,['Sigmund Freud'],"['Sigmund Freud', 'Evelyn Waugh']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5abd12bb55429933744ab703,['Mount Everest'],"['Conrad Anker', 'George Mallory']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5adeb95d5542992fa25da827,['yes'],"['Chlidanthus', 'Maianthemum']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7c53a855429935c91b515d,['The R-8 Human Rhythm Composer'],"['Roland R-8', 'Polyphony and monophony in instruments']",0.0,0.3333333333333333,False,0.0,0.3333333333333333,False,0.0,0.3333333333333333,False
+5aba14195542994dbf0198a9,['15'],"['West Lodge, Cardiff Castle', 'Animal Wall']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab3af70554299233954ff81,['Orson Welles'],"['Angelo Francesco Lavagnino', 'Chimes at Midnight']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,False
+5adef80b5542993a75d263c4,['Crackle'],"['Snatch (TV series)', 'Snatch (film)']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae0aaf455429945ae959401,['Salford City Football Club'],"['Chris Williams (English footballer)', 'Salford City F.C.']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5a8026a05542992e7d278df8,['3 December'],"['Iselin Solheim', 'Faded (Alan Walker song)']",0.0,0.4,False,0.0,0.4,False,0.0,0.4,False
+5ab6a2be554299710c8d1f08,['Nebo Zovyot'],"['Queen of Blood', 'Battle Beyond the Sun']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab5ed505542997d4ad1f255,['The Beatles'],"['Bruce Spizer', 'The Beatles']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae748d1554299572ea547b0,['1901'],"['Wayne Garland', 'Baltimore Orioles']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a809b575542996402f6a59c,['Dusty Dvoracek'],"['ESPN College Football Friday Primetime', 'Dusty Dvoracek']",0.0,0.0,False,1.0,1.0,False,0.0,0.0,False
+5abed9435542994516f45457,['Tron'],"['Tron', 'The Million Dollar Duck']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ae5e1985542996de7b71a54,['Archbishop of Canterbury'],"['Cardinal Pole Roman Catholic School', 'Reginald Pole']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a87411d5542994846c1cd37,['member of the Executive Council of the General Anthroposophical Society'],"['Jörgen Smit', 'Goetheanum']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ae3d8415542992f92d8239a,['high school diploma or GED'],"['Southeastern Illinois College', 'Associate degree']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,True
+5ab8f3235542991b5579f084,['45th'],"['Annie Caputo', 'Donald Trump']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7ce50f55429909bec76869,['1974'],"['Carsten Olsen', 'S. P. L. Sørensen']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5abaf6865542996cc5e49f3c,['Sean'],"['Thomas Doherty (actor)', 'The Lodge (TV series)']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5ae534bb5542990ba0bbb21d,['Liberty'],"['Liberty (Adventist magazine)', 'MIT Technology Review']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5abebbe65542997719eab59d,"['February 20, 1978']","['Brooklyn Nine-Nine', 'Chelsea Peretti']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5ab5e9865542992aa134a3db,['Greek mythology'],"['Mount Ida', 'Rhea (mythology)']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5a7a112a5542990783324e2b,['drummer'],"['Mark Gaudet', 'Jan Axel Blomberg']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5adf430e5542993a75d2645e,['Dundee Canal'],"['Miami Canal', 'Dundee Canal']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae74fc45542997b22f6a6b4,['severe acute respiratory syndrome'],"['Yi Guan', 'Timeline of the SARS outbreak']",0.0,0.888888888888889,False,0.0,0.888888888888889,False,0.0,0.888888888888889,False
+5ade69e455429975fa854ec5,['Tinu Suresh Desai'],"['1920 (film series)', '1920 (film)']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5ac279345542990b17b153b0,['28 January 1864'],"['Richard Hornsby &amp; Sons', 'Herbert Akroyd Stuart']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5a8704f8554299211dda2ba4,['Kingdom of the Isles'],"['Aonghus Mór', 'Kingdom of the Isles']",1.0,1.0,True,0.0,0.5,True,1.0,1.0,True
+5ab642845542995eadeeff8e,['yes'],"['Broughtonia', 'Laeliocattleya']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a7e1ad155429965cec5ea66,"['Nebula Award, the Philip K. Dick Award, and the Hugo Award']","['Sprawl trilogy', 'Neuromancer']",1.0,1.0,True,0.0,0.7499999999999999,True,1.0,1.0,True
+5a745e1455429929fddd83fd,['Ephedrine'],"['Illegal drug trade in the Philippines', 'Ephedrine']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8ca7d4554299240d9c21b8,"['""Currer Bell""']","['El Ardiente Secreto', 'Jane Eyre']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7ec90055429934daa2fc66,['Scottish Premiership club Hearts'],"['2012–13 FC Sion season', 'Kyle Lafferty']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a82112955429926c1cdae25,"['Southaven, Mississippi']","['WAVN', 'Southaven, Mississippi']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.5,False
+5a85a3005542991dd0999e72,['World War II'],"['Azad Hind Dal', 'Subhas Chandra Bose']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae491155542995ad6573da3,"['June 6, 1959']","['Foxcatcher', 'Dave Schultz (wrestling)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac440385542997ea680ca4e,['Hessians'],"['Carl von Donop', 'Hessian (soldier)']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,False
+5ab98608554299131ca42362,['1926 Paris'],"['The Moderns', 'John Lone']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5abb2f245542996cc5e49fd2,['natural-ingredients-only personal care products'],"['Tom Chappell', ""Tom's of Maine""]",0.0,0.3333333333333333,False,1.0,1.0,True,0.0,0.3333333333333333,False
+5ae0a54e5542993d6555ebdd,['Urijah Christopher Faber'],"['Joseph Benavidez', 'Urijah Faber']",0.0,0.8,False,0.0,0.8,False,0.0,0.8,False
+5a866e7e554299211dda2b29,['Peer'],"['Lady Lever Art Gallery', 'William Lever, 1st Viscount Leverhulme']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac1a04e5542991316484b63,['no'],"['Jim McBride', 'Neil Jordan']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ab2a8b655429929539467ab,['Nikhil Banerjee'],"['Hiren Roy', 'Vilayat Khan']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a8a7d2b55429930ff3c0dfc,['no'],"['Ecballium', 'Elatostema']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7a8a9c554299042af8f666,['Argand lamp'],"['Lewis lamp', 'Argand lamp']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a721d5a55429971e9dc9283,['Ballarat Bitter is a 4.9% (abv) Australian beer'],"['Ballarat Bitter', 'Bitter (beer)']",0.0,0.4444444444444445,False,0.0,0.4444444444444445,False,0.0,0.4444444444444445,False
+5ae7ea695542994a481bbe17,['Apsley George Benet Cherry-Garrard'],"['The Worst Journey in the World', 'Apsley Cherry-Garrard']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ae7eb3c5542994a481bbe20,['Babylon'],"['Panel with striding lion', 'Ishtar Gate']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,True
+5adf69055542995534e8c7a4,"['St Andrews, Fife, Scotland']","['Alice König', 'University of St Andrews']",0.0,0.4,False,0.0,0.4,False,0.0,0.0,False
+5a806cdf5542996402f6a508,['University of Vienna'],"['Vincent Kling (translator)', 'Hugo von Hofmannsthal']",1.0,1.0,True,0.0,0.3333333333333333,True,1.0,1.0,True
+5abc039a5542993f40c73c49,['Clinton'],"['Adoption 2002', 'Adoption and Safe Families Act']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a7ddc5a5542995f4f4022da,['Wichita'],"['Bishop Carroll Catholic High School', 'Kapaun Mt. Carmel Catholic High School']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a82fe5055429966c78a6ad3,['evangelical Christian'],"['The Company They Keep', 'Azusa Pacific University']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5a798f8c5542994bb9457023,"['Port Moresby, Papua New Guinea']","['Kiribati national basketball team', 'Basketball at the 2015 Pacific Games']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5add63845542992ae4cec541,"['April 29, 2005 for US$129.95']","['WWF (file format)', 'Mac OS X Tiger']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5a77c74155429967ab105291,"['Vib Gyor was a band that was formed in Leeds, England.']","['Of Montreal', 'Vib Gyor']",0.0,0.33333333333333337,False,0.0,0.33333333333333337,False,0.0,0.33333333333333337,True
+5ae48e7e55429913cc20449d,['Europe'],"['Gualdo Tadino Cathedral', 'Benedict of Nursia']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8325b35542990548d0b18f,['Kathryn Jean Martin'],"['Kathy Sullivan (Australian politician)', 'Bronwyn Bishop']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a8b4ec155429949d91db53f,['Zachary Levi'],"['Flynn Rider', 'Zachary Levi']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ac52f455542996feb3fea12,['1950'],"['Georgia Rickard', 'Prevention (magazine)']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a81a7f75542995ce29dcc25,['Carrefour'],"['Jin Jing', 'Carrefour']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae0bae555429906c02dab08,['Hidden America with Jonah Ray'],"['Hidden America with Jonah Ray', 'Ralph Garman']",0.0,0.0,False,1.0,1.0,True,0.0,0.0,False
+5a72a9ab5542992359bc315a,['the Pennacook people'],"['Lochmere Archeological District', 'Pennacook']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,False,0.0,0.6666666666666666,True
+5a75ebfc5542992d0ec06018,['Odawa'],"['Treaty of Springwells', 'Odawa']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ababbe9554299232ef4a38a,['Margery Williams'],"['The First Easter Rabbit', 'The Velveteen Rabbit']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae3205c55429928c423961e,['Leslie Knope'],"['Ms. Knope Goes to Washington', 'Parks and Recreation']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abcf2b4554299700f9d7937,['Giotto'],"['Lorenzo Monaco', 'Giotto']",0.0,0.19999999999999998,False,0.0,0.19999999999999998,False,1.0,1.0,False
+5a8b4a5f55429949d91db531,['IK Start'],"['2011 La Manga Cup', 'IK Start']",1.0,1.0,True,0.0,0.6666666666666666,True,1.0,1.0,True
+5adbe9fa55429944faac23ba,['yes'],"['Parodia', 'Thalictrum']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a84e61b5542997b5ce3ff86,"[""show's 500th episode""]","['The Simpsons (season 23)', 'At Long Last Leave']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5a80ecea55429938b6142254,"[""Queen In-hyun's Man""]","['My Secret Hotel', 'Yoo In-na']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7cef5d55429909bec768ac,"['September 13, 1994']","['Unbelievable (The Notorious B.I.G. song)', 'Ready to Die']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae2dfd155429928c423951b,['City of Newcastle'],"['Shelly Beach, New South Wales', 'City of Newcastle']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae533535542993aec5ec173,['political correctness'],"['Watercliffe Meadow Community Primary School', 'Political correctness']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a88dcf9554299206df2b383,['Scotland'],"['Hatton Hill', 'Hatton Castle, Angus']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac0d83a554299294b219038,['Summerlin'],"['Randall Cunningham II', 'Bishop Gorman High School']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5a790d8f554299029c4b5eec,['George Harrison'],"['See Yourself', 'Within You Without You']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ae1d0e8554299234fd0430a,['Guthred or Guthfrith'],"['Eadred Lulisc', 'Guthred']",0.0,0.5,False,0.0,0.0,False,0.0,0.5,False
+5ade99295542992fa25da7d8,['linguistic analysis'],"['Authorship of Titus Andronicus', ""William Shakespeare's collaborations""]",0.0,0.0,False,0.0,0.0851063829787234,True,0.0,0.0,True
+5a734bb65542994cef4bc50f,['Vincent Anthony Guaraldi'],"['Fantasy Records', 'Vince Guaraldi']",0.0,0.4,False,0.0,0.4,True,0.0,0.4,True
+5a7a1cd85542990783324e65,['United States presidential election of 2016'],"['Michigan Democratic primary, 2016', 'United States presidential election, 2016']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5ab7f7465542993667794071,['British Bristol Olympus turbojet'],"['Saab 36', 'Avro Vulcan']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,True,0.0,0.6666666666666666,False
+5ae27f555542992decbdcd30,['Hermione Baddeley'],"['Caste (film)', 'Hermione Baddeley']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a84f7255542991dd0999e33,['Republic of Chad'],"['Geography of the Central African Republic', 'Chad']",0.0,0.5,False,0.0,0.5,False,0.0,0.5,False
+5a70f1685542994082a3e40f,['Symphony No. 7'],"['Violin Sonata No. 5 (Beethoven)', 'Symphony No. 7 (Beethoven)']",0.0,0.28571428571428575,True,0.0,0.28571428571428575,True,0.0,0.28571428571428575,True
+5ae0de1455429924de1b71b4,['orange juice'],"['House of Pies', 'Orange Julius']",0.0,0.5,True,0.0,0.0,True,0.0,0.5,True
+5ab8854555429934fafe6e0c,['drawings'],"['Hanna Varis', 'Albertina']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a7b3f4d5542992d025e67bb,['Pasek & Paul'],"['A Christmas Story: The Musical', 'Pasek and Paul']",0.0,0.8,False,0.0,0.8,False,0.0,0.8,False
+5a8ee4315542990e94052ba7,['Treaty of Gandamak'],"['Second Anglo-Afghan War', 'Treaty of Gandamak']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5adc5b875542996e68525328,['2006 season'],"['2006 St. Louis Cardinals season', 'Jason Isringhausen']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5a877e5d5542993e715abf7d,['David Weissman'],"['David Weissman', 'The Family Man']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5a85fa815542996432c57155,['Western Europe'],"['Auguste Brancart', 'Decadent movement']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7a6ee75542996c55b2ddac,['Krzysztof Zanussi'],"['Krzysztof Zanussi', 'Thom Andersen']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a74701655429979e2882952,['Blonde Redhead'],"['Blonde Redhead', 'Rob Zombie']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5abd9c2355429924427fd06c,['2005'],"['Black Movie Awards', 'Cedric the Entertainer']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5abf04ae5542993fe9a41dbf,['played'],"['Ndebele music', 'Musical bow']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a7642f7554299109176e6e8,['Luca Parmitano'],"['Ulrich Walter', 'Luca Parmitano']",1.0,1.0,True,0.0,0.5,False,1.0,1.0,True
+5ab42b8955429942dd415ea6,['Bourbon County'],"['Iola, Kansas', 'Southeast Kansas']",1.0,1.0,True,0.0,0.5,True,0.0,0.5,True
+5a7166395542994082a3e814,['Kansas Song'],"['Kansas Song', 'University of Kansas']",0.0,0.5714285714285715,True,1.0,1.0,False,0.0,0.0,True
+5a7bbb64554299042af8f7cc,['Terry Richardson'],"['Annie Morton', 'Terry Richardson']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab6ba245542995eadef007f,['yes'],"['Bamboo Mañalac', 'Danny Jones']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a8739a05542994775f607ab,"['Brooklyn, New York']","[""New York's 1st State Senate district"", 'Kenneth LaValle']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae0a59a55429945ae9593e2,['Roman'],"['Togodumnus', 'Catuvellauni']",0.0,0.6666666666666666,False,1.0,1.0,True,0.0,0.6666666666666666,True
+5abe7eb05542993f32c2a12c,['1 September 1864'],"['Congo Reform Association', 'Roger Casement']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab3e45655429976abd1bcd4,['the North Atlantic Conference'],"[""Vermont Catamounts men's soccer"", 'America East Conference']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab467975542991751b4d75f,['1992'],"['Freaky Like Me', 'Madcon']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab266b5554299340b5254b4,['Citizens for a Sound Economy'],"['Moneybomb', 'Ron Paul']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae2120e5542997283cd23ad,['yes'],"['Distortion Mirrors', 'OK Go']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ae31bbd55429928c42395fc,['yes'],"['Guildford Cathedral', ""St Paul's Cathedral""]",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5a7cb9b95542990527d55515,['2013'],"['Making Today a Perfect Day', 'Frozen Fever']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7ec61a55429934daa2fc5f,['yes'],"['Staten Island Catapult', 'This Is Elvis']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ac3ae475542995ef918c1e5,['no'],"['Skeptical Inquirer', 'The Progressive Populist']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abba584554299642a094afa,"['1,925 yards']","['Ivory Lee Brown', 'Adrian Peterson']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.0,True
+5ab1ebff5542993be8fa9882,['Eustoma'],"['Myrtus', 'Eustoma']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab29c24554299449642c932,['yes'],"['Giuseppe Verdi', 'Ambroise Thomas']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7daad55542995f4f4022b7,['1599'],"['Lion Gardiner', 'Gardiners Island']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5ae6050f55429929b0807a5e,['Sonic'],"['A Rather Blustery Day', 'Jim Cummings']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a835c9f5542992ef85e228a,['Continental Army'],"['SS General von Steuben', 'Friedrich Wilhelm von Steuben']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8463545542990548d0b2a3,['supervisor of the royal works'],"['Jean Baptiste Androuet du Cerceau', 'Henry III of France']",0.0,0.0,True,0.0,0.0,True,0.0,0.3333333333333333,True
+5a90580655429933b8a204ef,['a record of 13–3'],"['2000 Tennessee Titans season', '1999 St. Louis Rams season']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5a7555215542996c70cfaee1,"[""Hey Pa! There's a Goat on the Roof""]","[""Hey Pa! There's a Goat on the Roof"", 'Poleconomy']",1.0,1.0,True,0.0,0.8,True,0.0,0.8,True
+5ab2c5e255429916697740ba,['Canadian professional ice hockey centre'],"['60th National Hockey League All-Star Game', 'Jonathan Toews']",0.0,0.33333333333333337,True,0.0,0.33333333333333337,True,0.0,0.33333333333333337,True
+5ac1b5de5542994d76dccec6,['My Beautiful Dark Twisted Fantasy'],"['Rex Riot', 'All of the Lights']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5ae1319c55429920d5234301,"['""An All-Colored Vaudeville Show""']","['My Feet Keep Dancing', 'Fayard Nicholas']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5ab344fc55429969a97a811e,['no'],"['Bloody Mary (cocktail)', 'Sidecar (cocktail)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a73cad5554299623ed4ac5e,"['Wesley ""Wes"" Studi']","['Powwow Highway', 'Wes Studi']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5add4f3a5542997545bbbd2c,['United Holy Salvation Army and Uganda Christian Army/Movement'],"['A Brilliant Genocide', ""Lord's Resistance Army""]",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5adca8375542990d50227cd4,['2008'],"['Fading (song)', 'Take a Bow (Rihanna song)']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5a8485fa5542992a431d1a41,['Cuyler Reynolds'],"['Hook and Ladder No. 4', 'Marcus T. Reynolds']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae3c0cc5542992f92d82369,['1957'],"['Peter Marc Jacobson', 'Fran Drescher']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab9374b554299131ca422c6,['Frank Lowy'],"['Australia 2022 FIFA World Cup bid', 'Frank Lowy']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae819ac55429952e35eaa16,['National Broadcasting Company'],"['Marry Me a Little, Marry Me a Little More', 'Will &amp; Grace']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a7997a2554299029c4b5f59,['1943'],"['Tefik Mborja', 'Albanian Fascist Party']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab271fe554299449642c8a6,['no'],"['The Importance of Being Icelandic', 'The Five Obstructions']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a722b8655429971e9dc9329,['Barton Lee Hazlewood'],"[""These Boots Are Made for Walkin'"", 'Lee Hazlewood']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5abaf4535542996cc5e49f35,['Boulder High School'],"['1999 Oklahoma State Cowboys football team', 'Bob Simmons (American football coach)']",0.0,0.4,True,0.0,0.4,True,0.0,0.4,True
+5abbd3ac55429931dba1458b,['no'],"['Duke Energy', 'Affiliated Managers Group']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae68fcb5542992ae0d1635b,"['Bay Ridge, Brooklyn']","['Ew!', 'Jimmy Fallon']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a76387d554299109176e6ba,['Am Rong'],"['Am Rong', 'Ava DuVernay']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5a7c6bcc55429935c91b519c,['1944'],"['Rock Springs (short story collection)', 'Richard Ford']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abaeda95542992ccd8e7e5d,['Twin Pines/Lone Pine Mall'],"['EverTrust Bank', 'Puente Hills Mall']",0.0,0.28571428571428575,True,0.0,0.28571428571428575,True,0.0,0.28571428571428575,True
+5abeb0da5542997ec76fd34b,['yes'],"['Monkey Kingdom', 'Anaganaga O Dheerudu']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5ac4392e5542997ea680ca32,['yes'],"['Enrique Carreras', 'Lionel Ngakane']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5a7d147955429909bec76942,['Felicity Rose Hadley Jones'],"['Chalet Girl', 'Felicity Jones']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5a7577785542992d0ec05fa0,['Tatton Park'],"['Northern Chamber Orchestra', 'Tatton Park']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab341f755429969a97a8114,['1989'],"['Chim Chim Cher-ee', 'The Great Movie Ride']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7d2afd5542995f4f402221,['Ferdi Taygan'],"['Ferdi Taygan', 'Mahesh Bhupathi']",1.0,1.0,True,1.0,1.0,False,0.0,0.5,True
+5ac119335542992a796dede4,['Hanna'],"[""I'd Come for You"", 'Nickelback']",1.0,1.0,False,0.0,0.0,False,0.0,0.0,False
+5a78db8055429970f5fffdb2,['James Franco'],"['Flyboys (film)', 'James Franco']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7633ad5542992db9473741,['The Seven Days Battles'],"['Seven Days Battles', 'Battle of Manila (1945)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a906a685542990a9849362e,['Brazil'],"['Algeria at the FIFA World Cup', '2014 FIFA World Cup']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adffe7155429906c02daa9e,['seven'],"['When Harry Met Sally... (soundtrack)', 'Harry Connick Jr.']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a825bb455429940e5e1a874,['Wilmette'],"['Folie à Deux (album)', 'Fall Out Boy']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a8e3dc05542995085b37401,['1964'],"['Selle v. Gibb', 'Reynolds v. Sims']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a7cf29255429909bec768b8,['150 million copies'],"['Ingerophrynus gollum', 'The Lord of the Rings']",0.0,0.8,True,0.0,0.8,False,0.0,0.8,True
+5ae3dc205542992f92d823a1,['a minor basilica'],"['Colonna di San Zanobi, Florence', 'Florence Baptistery']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5a88c68d55429938390d3fba,['Irish'],"[""E! Hollywood Hold'em"", 'Phil Laak']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a77c8905542995d831812ce,['Levi Weeks'],"['Auburn (Natchez, Mississippi)', 'Levi Weeks']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab90fdd55429916710eb0fc,"['London, England']","['Wheelock Whitney', 'Whitney family']",1.0,1.0,True,0.0,0.6666666666666666,True,1.0,1.0,True
+5ab85e9e55429934fafe6d8b,['1614'],"['Jan Borgman', 'University of Groningen']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7ca4485542990527d554f1,['2027 Fairmount Avenue'],"['Jimmy Elliott', 'Eastern State Penitentiary']",1.0,1.0,True,1.0,1.0,True,0.0,0.4444444444444444,True
+5a80721b554299485f5985ef,['World War II'],"['Livesey Hall War Memorial', 'World War II casualties']",0.0,0.6666666666666666,True,0.0,0.6,False,0.0,0.6,False
+5ae3f2395542995ad6573cc6,['yes'],"['Ganzhou', 'Jimo District']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a78bc6b554299148911f979,['fortnightly women interest magazine'],"[""Woman's Era"", 'Naj']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a8ef2a75542995a26add583,['2000'],"['Seven Brief Lessons on Physics', 'Carlo Rovelli']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac0641f554299294b218fbe,['2.1 million'],"['Immanuel Lutheran School (Perryville, Missouri)', 'Lutheran Church–Missouri Synod']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae70ed7554299572ea546a1,['Charlie Murphy'],"['Twisted Fortune', 'Charlie Murphy']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab4107a554299753aec5a2f,['1961'],"['Dogwoman', 'Magda Szubanski']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adfc50355429942ec259b43,"['Alice Springs, Northern Territory']","['Will Brodie', 'Traeger Park']",0.0,0.888888888888889,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ac31066554299741d48a19d,['Melbourne'],"['Jack Evans (footballer, born 1930)', 'St Kilda Football Club']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a88d745554299206df2b378,['director'],"['David Yates', 'Pietro Germi']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a738d27554299623ed4abf3,['Erika Jayne'],"['Marco Da Silva (dancer)', 'Erika Jayne']",0.0,0.0,True,1.0,1.0,True,0.0,0.5,True
+5adf65555542992d7e9f9334,['Wendell Berry'],"['Dim Gray Bar Press', 'Wendell Berry']",0.0,0.0,False,0.0,0.0,True,1.0,1.0,True
+5a87bada5542994846c1cddc,['Murray Hill'],"['Ravi Sethi', 'Bell Labs']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,True
+5a779be75542995d83181215,['England'],"['Lance Todd Trophy', 'AJ Bell Stadium']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab4475c5542996a3a969f6c,['Eddie Izzard'],"['Stripped (tour)', 'Eddie Izzard']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,False
+5a80541d5542996402f6a4d2,['2016'],"['Guild of Music Supervisors Awards', 'Carol (film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae6914755429908198fa627,['January 2001'],"['Brian Olsen', 'Zuffa']",0.0,0.6666666666666666,True,0.0,0.0,False,0.0,0.0,False
+5ab2d3df554299194fa9352c,['sovereignty'],"['Giuseppe Arimondi', 'Battle of Adwa']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a79311755429970f5fffe67,['1962'],"['Masakazu Katsura', 'I&quot;s']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,False
+5a74106b55429979e288289e,['Mumbai'],"['Sachin Warrier', 'Tata Consultancy Services']",1.0,1.0,True,0.0,0.6666666666666666,True,1.0,1.0,True
+5ae5072e55429960a22e0246,['Matt Flynn'],"['What Lovers Do', 'Maroon 5']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab811e95542995dae37ea22,['Wiz Khalifa'],"['Julie Frost', 'Charlie Puth']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab85a1155429934fafe6d7c,['yes'],"['Rutgers University', 'Carnegie Mellon University']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ae54eea5542993aec5ec19d,['Social Code'],"['Wavves', 'Social Code']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab3eeb5554299233954fff4,['2011'],"['Doomsday Prophecy', 'Jewel Staite']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae7945d5542997b22f6a7ba,['Big 12'],"['Stacey Totman', 'Texas Tech Red Raiders golf']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5adf4ba65542992d7e9f931c,['Beauty and the Beast'],"['Beauty and the Beast (franchise)', 'Beauty and the Beast (1991 film)']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,False
+5a8bbfb15542995e66a474f6,['former tennis player'],"['Peter Curtis (tennis)', 'Scott Draper']",0.0,0.4,True,0.0,0.0,False,0.0,0.0,True
+5a8b8f5b55429949d91db5e1,['video game'],"['Yameen', 'Activision']",0.0,0.5,False,0.0,0.0,True,0.0,0.5,True
+5abb1e1b5542992ccd8e7f19,['Nobel Prize in Literature'],"['José Saramago', 'Ivo Andrić']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab9812d554299753720f821,['no'],"['Mauritz Stiller', 'Johannes Grenzfurthner']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7a27ce5542996c55b2dd28,['The Western Allied invasion of Germany'],"['Korean War', 'Western Allied invasion of Germany']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5add61d65542995b365fab21,['Organizations could come together to address global issues'],"['World Summit of Nobel Peace Laureates', 'Mikhail Gorbachev']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5ab859a955429934fafe6d7b,['Phil Spector'],"['Back to Mono (1958–1969)', 'To Know Him Is to Love Him']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae5e1345542996de7b71a50,['Jack Ryan'],"['The Sum of All Fears', 'Jack Ryan (character)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac497025542997ea680ca8d,"['Dan Lin, Roy Lee, Phil Lord and Christopher Miller']","['Chris McKay', 'The Lego Batman Movie']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae7385d5542992ae0d163da,['Worcester County'],"[""Bartlett's Bridge"", 'Worcester, Massachusetts']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ab6bf6d55429953192ad372,['no'],"['Phlebodium', 'Pieris (plant)']",1.0,1.0,False,1.0,1.0,True,0.0,0.0,True
+5ab8f57b5542991b5579f097,['no'],"['Thomas H. Ince', 'Joseph McGrath (film director)']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,False
+5ab8ee035542991b5579f04b,['yes'],"['Hot Rod (magazine)', 'The Memory of Our People']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5ab47d765542991751b4d78f,['architect Michael Graves'],"['1991 Mr. Olympia', 'Walt Disney World Dolphin']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5adf39295542992d7e9f92df,['Apium'],"['Apium', 'Elodea']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adde3a45542997545bbbdc2,['yes'],"['Delmer Daves', 'Jean-Pierre Jeunet']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a80b0565542996402f6a5f0,['Adorable'],"['Lit (band)', 'Adorable (band)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae370295542992e3233c402,['American'],"['Henry Roth', 'Lewis Mumford']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae829ea5542997ec2727738,"['city of Springfield, Massachusetts']","['Springfield Model 1840 flintlock musket', 'Springfield Armory']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ae1ba55554299234fd042d9,"['Kings Point, New York']","['Joseph D. Stewart', 'United States Merchant Marine Academy']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abbf698554299114383a0b5,['English Electric Canberra'],"['No. 2 Squadron RAAF', 'English Electric Canberra']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a8e068b5542995085b37384,['yes'],"['Ferocactus', 'Silene']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5adf72d35542992d7e9f9369,['no'],"['William Kronick', 'Jon Turteltaub']",0.0,0.0,True,0.0,0.0,True,1.0,1.0,True
+5a7e37095542995ed0d166d5,['Sinclair Hill'],"['Robert Z. Leonard', 'Sinclair Hill']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a80956e5542996402f6a579,['Gaius Julius Caesar Augustus Germanicus'],"['Lollia Paulina', 'Caligula']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a81ca835542990a1d231ebd,['Yarrow and Stookey'],"['Leather-Winged Bat', 'Peter, Paul and Mary']",0.0,0.4,True,0.0,0.5,True,0.0,0.4,True
+5a80aeff5542996402f6a5eb,['first freshman to finish as the runner-up'],"['Ivory Lee Brown', 'Adrian Peterson']",0.0,0.2857142857142857,True,0.0,0.7499999999999999,True,0.0,0.7499999999999999,True
+5ae73c065542991e8301cc18,"['""The Marshall Mathers LP 2""']","['The Monster (song)', 'Numb (Rihanna song)']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,True
+5ac298f9554299657fa28fc9,['Lostprophets disbanded in 2013 after Watkins was charged with sexual offences in late 2012.'],"['Josey Scott', 'Ian Watkins (Lostprophets)']",0.0,0.125,True,0.0,0.125,False,0.0,0.125,True
+5ac1c6805542994ab5c67e11,"['seasonal television specials, particularly its work in stop motion animation']","['The Year Without a Santa Claus', 'Rankin/Bass Productions']",0.0,0.4615384615384615,True,0.0,0.4615384615384615,True,0.0,0.16666666666666669,True
+5a839c8b5542996488c2e479,['Lord Chancellor of England'],"['James Spedding', 'Francis Bacon']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a7b65ab5542997c3ec97144,['Cambridge University'],"[""Governor's House, Knutsford"", 'Edmund Sharpe']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abffd10554299012d1db556,['Lombardy'],"['Slinzega', 'Bresaola']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae3fd2c5542995dadf2428f,['no'],"['Ian Brown', 'Dee Snider']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae207a65542994d89d5b317,['Oplismenus'],"['Lavatera', 'Oplismenus']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac26eed55429951e9e685bf,['the U.S. state of Kansas'],"['Purcell, Kansas', 'Doniphan County, Kansas']",0.0,0.28571428571428575,True,0.0,0.18181818181818182,False,0.0,0.0,False
+5a7631cd5542994ccc91870c,"['Franconia, New Hampshire']","['Jeanne Marie Beaumont', 'The Frost Place']",0.0,0.7499999999999999,True,0.0,0.7499999999999999,True,0.0,0.0,True
+5ac5199a5542994611c8b38a,['yes'],"['Stenocereus', 'Pachypodium']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5ae3ff575542995dadf242aa,"['3,384,569']","['National Archives and Library of Ethiopia', 'Addis Ababa']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5a7332935542991f9a20c67d,"[""Pirate's Cove""]","[""Pirate's Cove"", 'Catan']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a7e05ba5542995f4f402392,['The Late Late Show'],"['For One Night Only (Irish TV series)', 'Gay Byrne']",1.0,1.0,True,1.0,1.0,True,0.0,0.4,True
+5a8c66db554299585d9e3683,['2017'],"['Shashaa Tirupati', 'Mom (film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a85dfcc5542994775f60673,['Jung Yun-ho'],"['Heading to the Ground', 'Yunho']",0.0,0.6666666666666666,True,0.0,0.5,False,0.0,0.0,True
+5abc8620554299700f9d78e2,['documentary'],"['Bitter Jester', 'Sicko']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a77309d55429972597f1487,['José Echegaray y Eizaguirre'],"['José Echegaray', ""P. J. O'Rourke""]",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7ad9865542995eb53be8aa,['Honda Ballade'],"['Honda Ballade', 'Honda CR-X']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5adf860e5542993344016cbc,['1964 to 1974'],"['Pentastar: In the Style of Demons', 'Plymouth Barracuda']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5a7b7ff75542995eb53be93d,['Arthur Ignatius Conan Doyle'],"['Arthur Conan Doyle', 'Penelope Lively']",0.0,0.8571428571428571,True,0.0,0.8571428571428571,True,0.0,0.8571428571428571,True
+5ab41d855542996a3a969f4b,['right-hand'],"['Kent County Cricket Club in 2011', 'Wahab Riaz']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,False,0.0,0.6666666666666666,True
+5a79ea435542996c55b2dc9e,['Rear Adm. J. Edward Snyder'],"['J. Edward Snyder', 'USS New Jersey (BB-62)']",0.0,0.7499999999999999,True,0.0,0.7499999999999999,True,0.0,0.7499999999999999,True
+5a8cca64554299653c1aa125,['British Army'],"['James Hill (British Army officer)', 'John Vereker, 6th Viscount Gort']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5a77121a5542994aec3b71db,"['The Boatniks is a 1970 American comedy film starring Robert Morse, Stefanie Powers, Don Ameche and Phil Silvers.']","['Charley and the Angel', 'The Boatniks']",0.0,0.11764705882352941,True,0.0,0.10526315789473684,True,0.0,0.10526315789473684,True
+5adf39ce5542995534e8c76d,['Shakespeare performances'],"['Karan Kapoor', 'Geoffrey Kendal']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae10df355429920d52342ac,"['Warrnambool, Victoria']","[""Australia's Got Talent (season 8)"", 'Dave Hughes']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,True
+5adc53f75542996e6852530a,['no'],"['Cypress', 'Ajuga']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a7320565542991f9a20c61d,['Keith Bostic'],"['Keith Bostic (American football)', 'Jerry Glanville']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5ade7a435542997c77adee3a,['Mountbatten family'],"['Mountbatten-Windsor', 'Mountbatten family']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ab6ddb655429953192ad39e,['Montreal'],"['Roden Brothers', 'Birks Group']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7b12a355429927d897bf2a,['the late 12th Century'],"['Columba de Dunbar', 'Spynie Palace']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5ae4c5595542990ba0bbb123,['Soha Ali Khan'],"['War Chhod Na Yaar', 'Soha Ali Khan']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8bae135542996e8ac889b6,['Roy Richard Scheider'],"['Nathan Bridger', 'Roy Scheider']",0.0,0.0,True,0.0,0.8,True,0.0,0.0,True
+5ab47cd75542991751b4d78d,['2002'],"['2009 Cleveland Browns season', 'AFC North']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8aa1685542992d82986f32,['Beijing Dance Academy'],"['The Glory of Tang Dynasty', 'Jing Tian']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5ae686535542996d980e7bdc,['Ringo Starr'],"['Black Belly of the Tarantula', 'Barbara Bach']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5a86769c5542994775f60776,['Slaughterhouse-Five'],"['Armageddon in Retrospect', 'Kurt Vonnegut']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac3ad7f5542995ef918c1de,['Bergen'],"['Aviation Hall of Fame and Museum of New Jersey', 'Teterboro Airport']",0.0,0.6666666666666666,True,1.0,1.0,True,1.0,1.0,True
+5a78f753554299078472776e,['Philip Steven Labonte'],"['Philip Labonte', 'Alexi Laiho']",0.0,0.4,True,0.0,0.8,True,0.0,0.8,True
+5a8c5569554299240d9c2126,['yes'],"['Daryl Hall', 'Gerry Marsden']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a887bc0554299206df2b2b6,['230'],"['Argentine PGA Championship', 'Roberto De Vicenzo']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5abe689a55429976d4830b16,['French Open'],"['Francesca Schiavone', 'Olga Morozova']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac0e6fa5542996f0d89cc35,['Mad Hot Ballroom'],"['Koyaanisqatsi', 'Mad Hot Ballroom']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abd516a5542992ac4f3825c,['Hindi'],"['Krrish (franchise)', 'Rajesh Roshan']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a79332555429907847277e7,['Juan Carlos Onetti'],"['Bryce Courtenay', 'Juan Carlos Onetti']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5a845e9055429933447460ec,['Sacramento Kings'],"['2015 Diamond Head Classic', 'Buddy Hield']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5a7e5ec25542991319bc947a,['Květa Peschke'],"['John Newcombe', 'Květa Peschke']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adeffa85542992d7e9f926f,['rock'],"['Tappi Tíkarrass', 'INXS']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5ae7ba7a5542993210983f12,['Usher'],"[""I Don't Wanna Know"", 'Yeah! (Usher song)']",0.0,0.0,True,0.0,0.0,False,1.0,1.0,False
+5a8361b65542992ef85e22a0,['International Boxing Hall of Fame'],"['Vince Phillips', 'International Boxing Federation']",0.0,0.9090909090909091,True,1.0,1.0,True,0.0,0.9090909090909091,True
+5adfeb0555429942ec259b88,['four months in jail'],"['Detroit mayoral election, 2009', 'Kwame Kilpatrick']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5adc1ae5554299438c868d5c,['Motörhead'],"['Hate Them', 'Darkthrone']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae0c7e755429945ae95944c,['Orange County'],"[""Casey Jr. Splash 'n' Soak Station"", 'Bay Lake, Florida']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,1.0,1.0,True
+5a7a455c5542994f819ef1a7,['George Archainbaud'],"['George Archainbaud', 'Ralph Murphy']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abd2eab5542992ac4f38210,['Erinsborough'],"['Beverly Marshall', 'Ramsay Street']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5ab2659e554299340b5254b2,['the Parthian Empire'],"['Farrukhzad Khosrow V', 'Sasanian Empire']",1.0,1.0,True,1.0,1.0,True,0.0,0.5,True
+5ae7ed17554299540e5a56a3,['44'],"['Ernest Foot', 'Albert Ball']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab6ff3a5542991d3222372a,['Berea College'],"['James Fieser', 'Berea College']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a879ba55542993e715abfc3,['Scott Sidney'],"['Alain Resnais', 'Scott Sidney']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5a83411655429966c78a6b5d,['Justin Spitzer'],"['Johnny Pemberton', 'Superstore (TV series)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab5cd4f554299488d4d9a31,['In Pursuit'],"['The Outsiders (Eric Church album)', 'Jay Joyce']",1.0,1.0,True,0.0,0.33333333333333337,True,1.0,1.0,True
+5a77321355429972597f1493,['The Agronomist'],"['The Agronomist', 'American Scary']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5a7a1b845542990783324e5f,['Stadio Olimpico'],"['Jupp Heynckes', '1977 European Cup Final']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5abce9ca554299114383a193,['racehorse breeder and owner'],"['Terry Owen', 'Michael Owen']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8a6a2155429930ff3c0dd0,['Kenneth Eliot Flach'],"['Ken Flach', 'Lucie Šafářová']",0.0,0.4,True,0.0,0.4,True,0.0,0.0,True
+5a8d0efd5542994ba4e3dbc6,"['Warsaw, Poland']","['Lev Oborin', 'International Chopin Piano Competition']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,False,0.0,0.6666666666666666,True
+5a88f9555542995153361214,['1963 to 1991'],"['Jeep Cherokee', 'Jeep Wagoneer (SJ)']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5a78daf855429970f5fffdae,['Icehouse pieces'],"['Icehouse pieces', 'Kill Doctor Lucky']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a79c1335542994bb9457066,['author'],"['Eric Ambler', 'Carol Shields']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a86399e5542994775f60733,['Punjabi/Pashtun'],"['Jihad: A Story of the Others', 'Deeyah Khan']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a88a1475542997e5c09a646,['Salvia'],"['Salvia', 'Arachis']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7633ff5542994ccc918712,['1932'],"['Ron Ayers', 'Bloodhound SSC']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae7eaf65542994a481bbe1d,['7 October 1978'],"['2000 ICC KnockOut Trophy', 'Zaheer Khan']",0.0,0.5,True,0.0,0.0,True,1.0,1.0,True
+5adc65e85542996e68525350,['no'],"['Dafeng District', 'Dazhou']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abfc8675542993fe9a41e52,['McLaren Vale'],"['Electoral district of Mawson', 'McLaren Vale']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a73977d554299623ed4ac08,['Armenian'],"['Art Laboe', 'Scout Tufankjian']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5abbf3845542993f40c73c2e,"[""The Go-Go's,""]","['I Get Weak', 'Belinda Carlisle']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab9547755429970cfb8ea6c,['87'],"['St Dionis Backchurch', 'Great Fire of London']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5a807ea1554299485f598624,['Presbyterian Church'],"['Marjorie Hass', 'Rhodes College']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5a8781b65542993e715abf8f,['no'],"['David O. Russell', 'Tony Gatlif']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae5691055429960a22e02f3,"['1,800']","['Boggle', 'Parker Brothers']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8f9b8c5542997ba9cb32e6,['Dirty Pretty Things'],"['Fireflight', 'Dirty Pretty Things (band)']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae82ae555429952e35eaa71,['Rawhide'],"['Pat Hingle', 'Clint Eastwood']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5a77cb335542997042120b3a,['John John Florence'],"['MEO Rip Curl Pro Portugal', 'John John Florence']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab67bf255429954757d32f5,"['McLean, Virginia']","['PISCES', 'Booz Allen Hamilton']",1.0,1.0,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ab7fa7b5542992aa3b8c897,['punk rock'],"['Billie Joe Armstrong', 'Frank Iero']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab531cc5542990594ba9d23,"['728,000 ft²']","['KGOT', 'Dimond Center']",1.0,1.0,True,0.0,0.0,False,0.0,0.6666666666666666,True
+5a8f05b1554299458435d517,['Viscount Cranborne'],"['William Pery, 3rd Earl of Limerick', 'Robert Gascoyne-Cecil, 3rd Marquess of Salisbury']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a877dd65542993e715abf79,['no'],"['Halldór Laxness', 'Timothy Leary']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab84d5a55429916710eb028,['Dallas Cowboys'],"['Horse-collar tackle', 'Roy Williams (safety)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7fc70155429969796c1b59,['AngloGold Ashanti'],"['Bobby Godsell', 'AngloGold Ashanti']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7a978555429941d65f26db,['Paper Trail'],"['All the Above (Maino song)', 'Live Your Life (T.I. song)']",0.0,0.0,False,1.0,1.0,False,0.0,0.0,False
+5a7b1023554299042af8f6c2,['Ride a Wild Pony'],"['Ride a Wild Pony', 'The Many Adventures of Winnie the Pooh']",0.0,0.0,True,1.0,1.0,True,1.0,1.0,True
+5a822a5e55429926c1cdae43,"['film director, film producer, writer']","['Charles Burnett (director)', 'Alan J. Pakula']",0.0,0.33333333333333337,False,0.0,0.8000000000000002,True,0.0,0.8000000000000002,True
+5a7574e25542996c70cfaf01,['ibnʿArabī'],"['Mahbub ul Haq', 'Ibn Arabi']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ae4890a5542995ad6573d60,"['Executive Search, Board Consulting']","['Claudio Fernández-Aráoz', 'Egon Zehnder']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a71166d5542994082a3e576,['Battle of Guam'],"['Battle of Manila (1945)', 'Battle of Guam (1944)']",1.0,1.0,True,0.0,0.5714285714285715,True,1.0,1.0,True
+5ae60426554299546bf83019,['BraveStarr'],"['Celebrity Home Entertainment', 'BraveStarr']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5abdf12255429976d4830a2f,['Bob Seger'],"['Against the Wind (album)', 'Bob Seger']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae2dd2055429928c423950d,['Newport'],"['East Lempster, New Hampshire', 'Sullivan County, New Hampshire']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ade42b55542992fa25da717,['fifteen'],"['Shadows in Flight', ""Ender's Game (series)""]",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ab72a025542992aa3b8c7b8,['documentary'],"['A Summer in the Cage', 'American Hardcore (film)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a8b99c355429950cd6afd28,['Columbus'],"['La Senza', 'L Brands']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8af28555429951533613b5,['Albert Park'],"['1956 Night Series Cup', 'Albert Park, Victoria']",0.0,0.0,False,1.0,1.0,False,0.0,0.0,False
+5ae058e855429945ae959331,['yes'],"['Chrysalis (magazine)', 'Look (UK magazine)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5abe239355429976d4830a7d,['Brad Silberling'],"['Jamie Harris (actor)', ""Lemony Snicket's A Series of Unfortunate Events""]",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5aba5d2e55429901930fa799,['Monica Lewinsky'],"['Their Lives', 'Monica Lewinsky']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5a84c4135542994c784dda31,['no'],"['Yingkou', 'Fuding']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8e0a005542995085b373a1,['IT products and services'],"['Bordan Tkachuk', 'Viglen']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab6f0c25542995eadef00ea,['no'],"['Buried Country', 'South of the Border (2009 film)']",0.0,0.0,False,1.0,1.0,True,0.0,0.0,True
+5abf10b75542997719eab659,['1.95 m'],"['2015 AFL Rising Star', 'Jesse Hogan']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab28c89554299340b525513,['Reichsführer-SS'],"['Karl Hermann Frank', 'Obergruppenführer']",0.0,0.0,True,0.0,0.0,True,1.0,1.0,True
+5ab40e1c5542996a3a969f00,['1988'],"['Lawrence Turman', 'Short Circuit (1986 film)']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5a738225554299623ed4abc3,['Bedknobs and Broomsticks'],"['Bedknobs and Broomsticks', 'The Muppet Christmas Carol']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7cdcbf55429907fabef04f,['Still Kicking: Six Artistic Women of Project Arts & Longevity'],"['Still Kicking (film)', 'Time Bombs']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ae21937554299234fd043d3,['Philip Livingston'],"['Livingston family', 'Philip Livingston']",0.0,0.5,True,0.0,0.5,False,0.0,0.5,True
+5a8d8eb5554299068b959d3a,['Parsifal'],"['Parsifal', 'Manon']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5addfc425542997dc7907101,['Esteban Ocon'],"['Force India VJM10', 'Esteban Ocon']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5a78f59755429970f5fffdf7,"['46 Albert Square, Walford, London E20']","['Mick Carter', 'The Queen Victoria']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a71717d5542994082a3e834,['Larry Richard Drake'],"['Gryphon (film)', 'Larry Drake']",0.0,0.0,True,0.0,0.8,True,0.0,0.0,True
+5abc5951554299114383a116,['Graduados'],"['Patricia Longo', 'Graduados']",0.0,0.0,True,0.0,0.0,True,1.0,1.0,True
+5ae2ee5e5542991a06ce990a,['Royal Governor Lord Dunmore'],"['1st Virginia Regiment', 'Battle of Great Bridge']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ae0a6ea5542993d6555ebe9,['no'],"['Waste Land (film)', 'Shikashika']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a86fde6554299211dda2b7f,['IT'],"['Pramod Bhasin', 'Genpact']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae164685542997b2ef7d1cb,['Thomas Warburton'],"['Codename: Kids Next Door', 'Tom Warburton']",0.0,0.5,False,0.0,0.5,False,0.0,0.5,False
+5a90b6985542990a984936c2,"['""The Royal Family""']","['Arthur Newman (film)', 'Emily Blunt']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adbd70c55429947ff173843,['Personal History'],"['Black and White Ball', 'Katharine Graham']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5aba749055429901930fa7d8,['director'],"['Aram Avakian', 'Chris Menges']",0.0,0.6666666666666666,True,0.0,0.0,True,0.0,0.0,True
+5ab3306a55429969a97a80fd,['Walt Disney Productions'],"['The Boatniks', 'The Great Locomotive Chase']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac1f4495542991316484bd2,['Delmer Lawrence Daves'],"['Delmer Daves', 'Phil Rosen']",0.0,0.0,True,0.0,0.8,False,0.0,0.8,False
+5ab1d7ac554299449642c7e6,['Ehretia'],"['Xanthoceras', 'Ehretia']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae4f2c75542993aec5ec0fb,['Logan International Airport'],"['American Airlines Shuttle', 'Logan International Airport']",0.0,0.8571428571428571,True,1.0,1.0,True,0.0,0.8571428571428571,True
+5ac056385542997d64295a08,"['""The Ring"" magazine']","['Ambrose Mendy', 'Chris Eubank Jr.']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab78edc5542995dae37e95c,"['located in Olathe, Kansas']","['Tyler Kalinoski', 'Olathe East High School']",0.0,0.5,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a79d2fe5542994f819ef0c3,['Aleksandr Ivanovsky'],"['Aleksandr Ivanovsky', 'Arthur Lubin']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae376a35542990afbd1e163,['yes'],"['Peter Balakian', 'James Der Derian']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5adfa3da554299025d62a317,['23 November 1946'],"['Revengers Tragedy', 'Diana Quick']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae7edee554299540e5a56ad,['Macaronesia'],"['Church of the Guanche People', 'Tenerife']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5abb8aaf5542993f40c73b1c,['Los Angeles'],"['Jennifer Paige Chambers', 'Martin Short']",1.0,1.0,True,1.0,1.0,False,0.0,0.0,True
+5ab56e32554299637185c594,['no'],"['Random House Tower', '888 7th Avenue']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab3b0bf5542992ade7c6e39,['1999'],"[""Oh My God (Guns N' Roses song)"", 'End of Days (film)']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,False
+5a8b57f25542995d1e6f1371,['yes'],"['Scott Derrickson', 'Ed Wood']",0.0,0.0,False,0.0,0.0,True,1.0,1.0,True
+5a85ea095542994775f606a8,['Animorphs'],"['The Hork-Bajir Chronicles', 'Animorphs']",1.0,1.0,True,0.0,0.6666666666666666,True,1.0,1.0,True
+5a8e3ea95542995a26add48d,"['Greenwich Village, New York City']","['Big Stone Gap (film)', 'Adriana Trigiani']",0.0,0.7499999999999999,True,0.0,0.7499999999999999,True,0.0,0.7499999999999999,True
+5abd94525542992ac4f382d2,['YG Entertainment'],"['2014 S/S', 'Winner (band)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a87ab905542996e4f3088c1,"['3,677 seated']","['Lewiston Maineiacs', 'Androscoggin Bank Colisée']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a8b63fa55429950cd6afcd7,"['""Queen City""']","[""Darling's Waterfront Pavilion"", 'Bangor, Maine']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ade51b45542997c77adedf4,['Arrowhead Stadium'],"[""Children's Mercy Park"", 'CommunityAmerica Ballpark']",1.0,1.0,True,1.0,1.0,False,0.0,0.3333333333333333,True
+5adfdc7d55429942ec259b64,['Andrew Johnson'],"['George Atzerodt', 'Andrew Johnson']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,True
+5a9052765542995651fb513d,['Prof Bhabananda Deka'],"['Czesław Miłosz', 'Bhabananda Deka']",0.0,0.8,False,0.0,0.8,True,0.0,0.8,True
+5a90b43455429916514e7523,"['Sun Valley, Idaho']","['Allen &amp; Company Sun Valley Conference', 'Rupert Murdoch']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a88e605554299206df2b39c,"['8,211 at the 2010 census']","['Wytheville, Virginia', 'Interstate 81 in Virginia']",0.0,0.4,True,0.0,0.0,False,0.0,0.0,True
+5a85eed75542996432c5713b,"['Coahuila, Mexico']","['Mascogos', 'Black Seminoles']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a8a495055429930ff3c0d6a,"['Tumwater, Washington']","['Chicagoland Sports Hall of Fame', 'Olympia Brewing Company']",0.0,0.6666666666666666,True,0.0,0.0,True,0.0,0.0,True
+5a85ab905542994c784ddb35,['The Saturdays'],"['The Voice of Ireland (series 4)', 'The Saturdays']",0.0,0.0,True,0.0,0.0,True,1.0,1.0,True
+5ae4a3265542995ad6573de5,"['Fujioka, Gunma']","['Hayden (musician)', 'Buck-Tick']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5a713a5a5542994082a3e6a9,['Manchester United'],"['Manchester United F.C. in European football', 'Old Trafford, Greater Manchester']",0.0,0.8,False,0.0,0.0,False,0.0,0.8,False
+5a8c5c6f554299653c1aa04d,['Coyote Ugly'],"['The Best of LeAnn Rimes', ""Can't Fight the Moonlight""]",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a726b0f5542997f827839be,['Jean-Loup Jacques Marie Chrétien'],"['Samantha Cristoforetti', 'Jean-Loup Chrétien']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.3333333333333333,True
+5ac547525542993e66e822a3,['Prescription Drug User Fee Act'],"['Melarsomine', 'Food and Drug Administration']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab438395542990594ba9bb9,['Michael Seater'],"['Vacation with Derek', 'Life with Derek']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5a90bd7b55429916514e7547,['Polypodium'],"['Aichryson', 'Polypodium']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab5499e5542992aa134a295,['1963'],"['Luke Clark', 'Curzon Ashton F.C.']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7be2595542997c3ec972ac,['Adeline Virginia Woolf'],"['Emma Bull', 'Virginia Woolf']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5ae25ed15542992decbdccd2,['no'],"['Sorbaria', 'Goldenrod']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae63dad55429929b0807afe,['7 January 1936'],"['Here We Go Round the Mulberry Bush (film)', 'Hunter Davies']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac3b5d3554299741d48a2f3,"['September 30, 2017']","['Luke Null', 'Saturday Night Live (season 43)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae4627d5542991a06ce9a4d,['Oxford'],"['Sexual Politics', 'Kate Millett']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.0,True
+5a84873e5542997175ce1eec,['137th'],"['Petra Kvitová career statistics', '2017 US Open (tennis)']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5adbe1a7554299438c868cc3,"[""Lowe's""]","['House Rules (2003 TV series)', ""Lowe's""]",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae628f55542995703ce8b32,['Venice'],"['Six Violin Sonatas, Op. 5 (Vivaldi)', 'Antonio Vivaldi']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,True
+5ae1436e55429901ffe4ae31,['gull-wing doors'],"['Emmett Brown', 'DeLorean DMC-12']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac2efd65542990b17b154c7,['the tenth season'],"['Lopamudra Raut', 'Bigg Boss 10']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5abffc41554299012d1db551,['1901'],"['Marlene (1984 film)', 'Marlene Dietrich']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adfbca255429942ec259b2c,['early 1970s'],"['All Join Hands', 'Slade']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8db916554299441c6ba057,['Hindi'],"['Padosan', 'Kishore Kumar']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5a8c7595554299585d9e36b6,['Chief of Protocol'],"['Kiss and Tell (1945 film)', 'Shirley Temple']",0.0,0.0,False,0.0,0.2857142857142857,True,0.0,0.0,False
+5ae4a2b25542995ad6573de0,['pro-Confederate'],"['Red Mountain (film)', ""Quantrill's Raiders""]",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8b987f5542997f31a41d7a,['C. W. Grafton'],"['&quot;Q&quot; Is for Quarry', 'Sue Grafton']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae67dba55429908198fa5f0,"['48,982']","['Memphis Hustle', 'Southaven, Mississippi']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5aba77be55429955dce3ee44,"[""7°56'""]","['Ascension night heron', 'Ascension Island']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8a2d2155429930ff3c0cdc,['Academy Award for Best Animated Feature'],"['House of Many Ways', ""Howl's Moving Castle""]",0.0,0.5,True,0.0,0.5,True,0.0,0.5,True
+5a88fa9e5542993b751ca8de,['the Bears'],"['ESPN College Football Friday Primetime', 'Dusty Dvoracek']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae7882b554299540e5a55dd,['great-grandfather'],"['Fred Gehrke', 'Christian Yelich']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5ae236da5542994d89d5b397,"['July 26, 1959']","['Dana Brunetti', 'Kevin Spacey']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8db19d5542994ba4e3dd00,['yes'],"['Local H', 'For Against']",1.0,1.0,False,0.0,0.0,True,1.0,1.0,True
+5ab6d09255429954757d337d,['from 1986 to 2013'],"['1995–96 Manchester United F.C. season', 'Alex Ferguson']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5a75e05c55429976ec32bc5f,"['9,984']","['Brown State Fishing Lake', 'Brown County, Kansas']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8a764555429930ff3c0de1,['American-born'],"['Bill Pollack', 'Phil Hill']",0.0,0.0,False,0.0,0.15384615384615385,True,0.0,0.0,True
+5a7caae75542996dd594b971,['Anabolic steroids'],"['Steroid use in Australia', 'Anabolic steroid']",1.0,1.0,False,1.0,1.0,False,0.0,0.4,False
+5abc3a65554299700f9d782d,['Charles Kelley'],"['Candy Coburn', 'Lady Antebellum']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8da81e554299068b959d7e,['impresario'],"['Vanessa Bley', 'Impresario']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab96ab755429970cfb8eacd,"['Max Martin, Savan Kotecha and Ilya Salmanzadeh']","['Delirium (Ellie Goulding album)', 'On My Mind (Ellie Goulding song)']",0.0,0.0,True,0.0,0.18181818181818182,True,0.0,0.07142857142857142,True
+5a8a43eb5542996c9b8d5e82,"['Marion, South Australia']","['Westminster School, Adelaide', 'Marion, South Australia']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae0b2f25542993d6555ec1c,['hamburgers'],"['Daniel Greene (artist)', 'Dave Thomas (businessman)']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,True
+5a8a265b5542992d82986ecc,['Frederick King Keller'],"['Frederick King Keller', 'Ian Schneider']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae53de455429908b6326599,['Delaware River'],"['Paradise Creek (Pennsylvania)', 'Brodhead Creek']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5a84b4005542991dd0999d99,"['October 16, 2015']","['G Hannelius', 'Jessie (2011 TV series)']",0.0,0.3333333333333333,False,0.0,0.3333333333333333,False,0.0,0.3333333333333333,False
+5a7af32e55429931da12c99c,"['Brooklyn, New York']","['Judgment Night (soundtrack)', 'Biohazard (band)']",0.0,0.5,True,0.0,0.0,False,1.0,1.0,True
+5a8752955542994775f607d1,['Arizona State Sun Devils'],"['1966 Arizona State Sun Devils football team', 'Western Athletic Conference']",1.0,1.0,True,0.0,0.3333333333333333,False,0.0,0.3333333333333333,False
+5a77c60255429967ab105285,['theory of direct scattering and inverse scattering'],"['Progress in Optics', 'Emil Wolf']",0.0,0.0,True,0.0,0.2,True,0.0,0.0,True
+5a8e1027554299653c1aa15f,['2009 Big 12 Conference'],"['2009 Colorado Buffaloes football team', '2009 Big 12 Conference football season']",0.0,0.4,False,0.0,0.0,False,0.0,0.0,False
+5a77724455429972597f153e,['Indianapolis Motor Speedway'],"['1957 Indianapolis 500', 'Indianapolis Motor Speedway']",0.0,0.0,False,1.0,1.0,False,1.0,1.0,False
+5a87c13f5542996e4f30890c,['Rome'],"['Tosca (1956 film)', 'Franco Corelli']",0.0,0.0,True,0.0,0.0,True,1.0,1.0,True
+5a71443f5542994082a3e727,['It lies two kilometres WSW of Mount Everest.'],"['Gasherbrum II', 'Nuptse']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae650fb55429929b0807b2e,['people working in film and the performing arts'],"['Christopher Oscar Peña', 'Backstage (magazine)']",1.0,1.0,False,0.0,0.0,False,0.0,0.0,False
+5ae305df5542992decbdcdc3,['Mercedes-Benz Superdome'],"['2012 Louisville Cardinals football team', '2013 Sugar Bowl']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,False
+5a80071f5542992bc0c4a684,['Crystal Dynamics'],"['Alice David', 'Tomb Raider (2013 video game)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ac2ffbd554299677310267b,['Jillian Belk'],"['SuperMansion', 'Jillian Bell']",0.0,0.5,True,0.0,0.5,True,1.0,1.0,True
+5a855b5c5542997b5ce3ffeb,['papermaking industry'],"['Mountain Valley High School', 'Mexico, Maine']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5abba581554299642a094af9,['four'],"['E. C. Was Here', 'Derek and the Dominos']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,False
+5a89706055429951533612f9,['Saint Louis County'],"['Scott Sandelin', 'Hibbing, Minnesota']",0.0,0.4,True,1.0,1.0,True,1.0,1.0,True
+5a85597c5542997175ce1fba,['Canadian'],"['Hostage for a Day', 'John Candy']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5ab92e02554299753720f775,['219'],"['BOAC Flight 911', 'Boeing 707']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,False
+5ab58f9a554299488d4d99da,['22 November'],"['Elizabeth Hay, Countess of Erroll', 'Dorothea Jordan']",0.0,0.4,True,0.0,0.8,False,0.0,0.8,False
+5ae479745542996836b02cb1,['Sex Drive'],"['Katrina Bowden', 'Sex Drive (film)']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5a852cd05542997b5ce3ffb0,['Bay of Fundy'],"['George McCall Theal', 'Saint John, New Brunswick']",0.0,0.3333333333333333,False,0.0,0.0,False,1.0,1.0,False
+5a8babf05542996e8ac8899e,['Daviesia'],"['Beech', 'Daviesia']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5a790f5e55429970f5fffe40,"['November 15, 1903']","['Hans Knirsch', 'Austrian National Socialism']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5add10ca5542994ed6169c59,['yes'],"['Illinois Institute of Technology', 'Boise State University']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a7ed2c655429930675135e5,['multiple awards'],"['71st Golden Globe Awards', 'Brooklyn Nine-Nine']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ac3e0f7554299194317388b,['Kevin Spacey'],"['American Beauty (soundtrack)', 'American Beauty (1999 film)']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5a7bae20554299294a54aa96,['Ryan Seacrest'],"['American Idol (season 12)', 'Nicki Minaj']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a9068a95542990a98493621,['7 miles'],"['Filming of James Bond in the 1990s', 'Pinewood Studios']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab6369655429953192ad2a1,['Eucryphia'],"['Eucryphia', 'Lepidozamia']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5ab611cc5542992aa134a411,['director and producer'],"['S. Sylvan Simon', 'Danny Cannon']",0.0,0.5,True,0.0,0.0,True,1.0,1.0,True
+5ab7c87d55429928e1fe38de,['third'],"['Inside the Electric Circus', 'Blackie Lawless']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ade9c9c5542997c77adee8c,['Julius Caesar'],"['Edward Carfagno', 'Julius Caesar (1953 film)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8b81bc55429949d91db5b8,['magazine'],"['St. Anthony Messenger', 'Revolver (magazine)']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ab207f65542993be8fa98b8,['Preston'],"['Edmund Robert Harris', 'Harris Museum']",1.0,1.0,True,1.0,1.0,True,0.0,0.5,True
+5a7766b15542993569682d7e,"[""Casement's Fort""]","['Rahoneen', 'Roger Casement']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ac1a3fa5542991316484b7d,['the flags'],"['Gallery of flags of dependent territories', 'Dependent territory']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5ac038db554299294b218f57,['Constantine'],"['Rich Lee', 'Constantine (film)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae320a95542991a06ce992e,"['about 26,000.']","['Deep Purple', 'Hertford']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a72ba165542992359bc318a,['Wikimedia Foundation'],"['Baidu Baike', 'Chinese Wikipedia']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a85ae455542997175ce1ff0,['stunt performances'],"['Rachelle Beinart', 'Rogue One']",0.0,0.0,False,0.0,0.5,True,0.0,0.0,False
+5ab72b5c5542993667793f63,['American'],"['The Late Late Show (U.S. TV series)', 'Craig Kilborn']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a876b265542993e715abf33,['and lead guitarist'],"['Stephen Christian', 'Joe Gooch']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a76f5b155429972597f1400,['Philip Morris Glass'],"['Steve Reich', 'Philip Glass']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a764c0b55429976ec32bd89,['comparable to the seven Wonders of the World'],"['Astrodome', 'Eighth Wonder of the World']",0.0,0.07692307692307691,True,0.0,0.06896551724137931,True,0.0,0.0,True
+5a7c9f325542990527d554e6,['Blue'],"['Innocent Records', 'Blue']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae694a15542991bbc976141,['defence of the Cathedral'],"['Minster Pool', 'Lichfield Cathedral']",0.0,0.0625,False,0.0,0.0588235294117647,False,0.0,0.0,False
+5a876f785542993e715abf42,"['musician, editor and composer.']","['William Blake Herron', 'John Carpenter']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5ae4d8475542993aec5ec0e0,['Giuseppe Verdi'],"['Repertoire of Plácido Domingo', 'Macbeth (opera)']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5a717d4c5542994082a3e854,['Pavel Sergeyevich Alexandrov'],"['Semyon Aranovich Gershgorin', 'Pavel Alexandrov']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5ac02e31554299294b218f3f,['Gal Gadot'],"['Justice League (film)', 'Gal Gadot']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5a834ed95542990548d0b1ca,['712 5th Avenue'],"['712 Fifth Avenue', 'Manhattan Life Insurance Building']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ab7c1a955429928e1fe38c8,['The Bye Bye Man'],"['The Bye Bye Man', 'Cressida Bonas']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5abc19705542993a06baf86e,['Dutch'],"['Black Book (film)', 'Halina Reijn']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5adc9b7a5542994d58a2f679,['American'],"['Shani Gandhi', 'Kelsea Ballerini']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae4585c5542996836b02c89,['Live'],"['Band of Skulls', 'Live (band)']",0.0,0.0,False,0.0,0.0,True,1.0,1.0,True
+5ae2c696554299495565db32,['Keeper of the Privy Seal of Scotland'],"['Richard Maitland', 'Thirlestane Castle']",0.0,0.2222222222222222,True,0.0,0.2,True,0.0,0.4,True
+5a84cf175542992a431d1aa2,['Ratatat'],"['Lilys', 'Ratatat']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5ae675245542991bbc9760dc,['Merovech'],"['Childeric I', 'Merovingian dynasty']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ac26b7f55429951e9e685ae,['hardcore'],"['Scotchausen', 'Breakcore']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a760ab65542994ccc918697,['Nelson Rockefeller'],"['Alfred Balk', 'Nelson Rockefeller']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7d54165542995f4f402256,['Yellowcraig'],"['Yellowcraigs', 'Dirleton Castle']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a8ba59a554299240d9c2058,['1999'],"['The Duke Steps Out', 'Joan Crawford']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5ab626d555429953192ad279,['lower Manhattan'],"['Anthony Avent', 'Newark, New Jersey']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a8f45ca5542997ba9cb320e,['documentary'],"['500 Years Later', 'Manson (film)']",0.0,0.5,True,1.0,1.0,True,1.0,1.0,True
+5a7b374c5542995eb53be8cc,"['New York City, New York']","['John Frazee', 'Buttered cat paradox']",0.0,0.25,True,0.0,0.0,False,0.0,0.0,True
+5a79b7f6554299029c4b5f6f,"['4,613']","['Ron Joyce', 'Tim Hortons']",0.0,0.0,True,1.0,1.0,True,1.0,1.0,True
+5adf85e05542993344016cba,['Championship'],"['John Moncur', 'Ipswich Town F.C.']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae1b2b9554299422ee99684,['Robert Digges Wimberly Connor'],"['Robert Digges Wimberly Connor', 'National Archives and Records Administration']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ac3d4b6554299204fd21e93,['Paper'],"['Jack and Jill (magazine)', 'Paper (magazine)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac29cf8554299218029dac2,['Rowan Blanchard'],"['Matthew Tishler', 'Rowan Blanchard']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,False
+5ab1e984554299340b525428,['Gulangyu'],"['Gulangyu', 'Asante Traditional Buildings']",0.0,0.0,True,1.0,1.0,False,0.0,0.0,True
+5ae497f15542995ad6573db8,['Distillery'],"['Sean Connor', 'Lisburn Distillery F.C.']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8fa4d95542995b4424207b,['Trenton–Mercer Airport'],"['Palm Springs International Airport', 'Trenton–Mercer Airport']",1.0,1.0,True,0.0,0.3333333333333333,True,0.0,0.3333333333333333,True
+5a84d80c5542992a431d1ab5,['MiMA'],"['MiMA (building)', '270 Park Avenue']",0.0,0.0,True,0.0,0.0,True,1.0,1.0,True
+5aba65a055429939ce03dcd2,['North African Arab'],"['Georges-Henri Bousquet', 'Ibn Khaldun']",0.0,0.5,True,0.0,0.5,True,0.0,0.5,True
+5ae057fd55429945ae959328,"['Golden Valley, Minnesota,']","['Robert Smith (Illinois politician)', 'General Mills']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab28019554299722f9b4d51,['$10.5 million'],"['Son of al Qaeda', 'Omar Khadr']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a75f79555429976ec32bcca,['1999 Odisha cyclone'],"['Kathantara', '1999 Odisha cyclone']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5a7c960655429935c91b5244,['Texas Tech University'],"['1974 Texas Tech Red Raiders football team', 'Texas Tech University']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a7a230e5542996a35c170ee,['2014'],"['The Fault in Our Stars (film)', 'Nat Wolff']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5ac2d1d755429921a00ab053,['Roberta Vinci'],"['Roberta Vinci', 'Jorge Lozano']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7b81715542997c3ec971d4,['Hugo Award'],"['Daniel Abraham (author)', 'The Expanse (novel series)']",1.0,1.0,True,1.0,1.0,True,0.0,0.4,True
+5ae0c29c5542993d6555ec46,"['professional wrestler, actor, and hip hop musician']","['Tha Trademarc', 'The Time Is Now (John Cena song)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5a90843c5542995651fb517e,['1961'],"['Francisco Jose Hernandez', 'Bay of Pigs Invasion']",0.0,0.0,False,1.0,1.0,True,0.0,0.0,True
+5a8324815542990548d0b184,['Copenhagen'],"['Dead but Rising', 'Volbeat']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5adf4a275542993a75d26498,['middle America'],"['Summer of the Monkeys', 'William Allen White']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5ab5057b5542991779162d56,['South Korean horror film'],"['Wishing Stairs', 'Voice (film)']",0.0,0.28571428571428575,False,0.0,0.4,True,0.0,0.4,True
+5a837d9a554299123d8c213e,['Lucas Stephen Grabeel'],"['Alice Upside Down', 'Lucas Grabeel']",0.0,0.8,True,0.0,0.8,False,0.0,0.0,False
+5a901f735542990a98493591,['second'],"['Galeria Fundana', 'Vitellius']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a77a41a5542997042120ab9,['2006'],"['Hugh Jackman', 'The Prestige (film)']",1.0,1.0,False,0.0,0.0,False,1.0,1.0,False
+5a8759395542994775f607e0,['Joel David Coen'],"['J. Todd Anderson', 'Coen brothers']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a84992e5542992a431d1a6d,['Boyd Gaming'],"['ROH 13th Anniversary Show', 'The Orleans']",0.0,0.0,False,1.0,1.0,True,0.0,0.8,False
+5a756fa15542996c70cfaefb,"['about 450,000']","['Július Satinský', 'Bratislava']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.0,False
+5a72c6f65542994cef4bc402,['tomato'],"['Wheat salad', 'Tomato']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a78b209554299148911f93e,['Edward Franklin Albee III'],"['Edward Albee', 'J. M. Barrie']",0.0,0.0,False,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ac2546a554299636651997b,['Motion City Soundtrack'],"['Candlelight Red', 'Motion City Soundtrack']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae32e125542991a06ce9946,"['35,124']","['Kirton End', 'Boston, Lincolnshire']",0.0,0.0,False,1.0,1.0,True,0.0,0.0,False
+5a85fb085542994775f606de,['Ronald Shusett'],"['Alien (soundtrack)', 'Alien (film)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a77152355429966f1a36c2e,['821'],"['What Are Little Girls Made Of?', 'What Are Little Boys Made Of?']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5adbf2805542994650320c15,['The High Sheriff changes every March.'],"['William Vere Reeve King-Fane', 'High Sheriff of Lincolnshire']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a88bd1d554299206df2b357,"['season six, episode 5, ""Invasion""']","['Jesse Williams (actor)', 'Jackson Avery']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a81ebee554299676cceb16d,['American supernatural psychological horror film'],"['Matilda Lutz', 'Rings (2017 film)']",0.0,0.33333333333333337,True,0.0,0.0,False,0.0,0.33333333333333337,False
+5adcfbf45542990d50227d86,"['Santa Monica, California']","['Into Dust', 'Mazzy Star']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab30d1155429976abd1bc3d,['Tim Allen'],"['Rebecca Forstadt', 'The Santa Clause']",0.0,0.0,True,1.0,1.0,True,1.0,1.0,True
+5a7dcc775542990b8f503ab5,['picric acid'],"['Shellite (explosive)', 'Picric acid']",0.0,0.5,False,0.0,0.0,False,0.0,0.0,False
+5a879adb5542996e4f30887f,['United States Senator'],"['DISCLOSE Act', 'Chris Van Hollen']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a864ff7554299211dda2af2,['Taylor Swift'],"['Yoann Lemoine', 'Back to December']",1.0,1.0,False,1.0,1.0,False,0.0,0.0,False
+5a7b46e55542995eb53be8e5,['Ordos City'],"['Spaceware Sky Vision II', 'Ordos City']",0.0,0.3076923076923077,False,0.0,0.3076923076923077,False,0.0,0.3076923076923077,True
+5ab2a186554299295394677b,['2009'],"['Reading Post', 'Maiwand Lion']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a77c1505542997042120b1b,"['""We\'ll Burn That Bridge""']","[""We'll Burn That Bridge"", 'Chattahoochee (song)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ab5b6c1554299637185c5e5,['The Four Seasons'],"['Hellogoodbye', 'The Four Seasons (band)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab808ea5542991d3222380e,"['76,416']","['Charles Deaton', 'Arrowhead Stadium']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5add67555542992ae4cec54e,['The Battle of Belleau Wood'],"['Battle of Belleau Wood', 'Battle of Peleliu']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8b770f5542995d1e6f13a7,['Philadelphia'],"['B Boy (song)', 'Meek Mill']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ade24e35542992fa25da6e6,['CBS'],"['Mamie Gummer', 'The Good Wife']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ae73d505542991e8301cc2c,['Mathieu Kassovitz'],"['Sebastian Gutierrez', 'Gothika']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a863b27554299211dda2ab6,['no'],"['Disney Magazine', 'The Ring (magazine)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae10a5b55429920d52342a0,['Todd Phillips'],"['Amy Smart', 'Road Trip (film)']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,True
+5ab639e65542995eadeeff7f,['Helen Elizabeth Hunt'],"['Dan Schneider (TV producer)', 'Helen Hunt']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5a75e33855429976ec32bc74,['the Phoenix Suns'],"['2013–14 Phoenix Suns season', 'Goran Dragić']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5ab1eac95542993be8fa987f,['33'],"['Nancy Soderberg', 'United States elections, 2018']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5ae1f5a15542997f29b3c1b5,['1966'],"[""Charlotte's Shorts"", 'Gary Anthony Williams']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5ae250b45542996483e64977,['former Speaker of the U.S. House of Representatives'],"['Nine Days that Changed the World', 'Callista Gingrich']",0.0,0.6,True,0.0,0.6,False,0.0,0.8333333333333333,True
+5a733c925542991f9a20c6b7,['cocktails'],"['Polar Bear (cocktail)', 'Daiquiri']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a8b3fe85542995d1e6f1323,['Johnson Press'],"['Lytham St Annes Express', 'Blackpool Gazette']",0.0,0.0,True,0.0,0.0,True,0.0,0.4,True
+5a7dedef5542995f4f40231a,['Michael Patrick Smith'],"['Chalk and Cheese', 'Michael Crawford']",0.0,0.0,False,0.0,0.4,True,0.0,0.0,False
+5abc0bea554299658360040d,['Prince of Denmark'],"['Johnston Forbes-Robertson', 'Prince Hamlet']",0.0,0.0,False,0.0,0.5,True,0.0,0.0,False
+5a87954f5542996e4f308856,['Bactris'],"['Bactris', 'Epigaea']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5a72f74a55429901807daf59,"[""Rosie O'Donnell""]","['Sleepless in Seattle', ""Rosie O'Donnell""]",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5a88a19a5542997e5c09a64b,['moth'],"['Phyllocnistis liquidambarisella', 'Liquidambar styraciflua']",0.0,0.0,False,0.0,0.0,False,0.0,0.2222222222222222,False
+5a7b8749554299294a54a9db,['Thomas Loren Friedman'],"['Thomas Friedman', 'Henri Bergson']",0.0,0.8,True,0.0,0.8,True,0.0,0.8,True
+5ab48c325542996a3a969f93,['Essex'],"['Edith Walks', 'Waltham Abbey Church']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8488f45542992a431d1a47,['Peter Hall'],"['The Devils (play)', 'Peter Hall (director)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae32b6755429928c4239644,['Portal A Interactive'],"['Wengie', 'YouTube Rewind']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5adde17f5542992200553b87,['Orlando Magic'],"[""2013 McDonald's All-American Boys Game"", 'Aaron Gordon']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a776ac75542993569682d9b,"['Daniel Patrick ""Pat"" Moynihan']","['Dennis Kux', 'Daniel Patrick Moynihan']",0.0,0.8571428571428571,True,0.0,0.0,True,0.0,0.8571428571428571,True
+5ac1c9a15542994ab5c67e1c,['more than 10 million'],"['South American Youth Games', 'Lima']",0.0,0.6666666666666666,True,0.0,0.0,True,0.0,0.0,True
+5a7f62405542992e7d278cf0,['Teriade'],"['Verve (1937–60)', 'James Joyce']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5abc0a5d5542993f40c73c64,['no'],"['Freakonomics (film)', 'In the Realm of the Hackers']",0.0,0.0,True,0.0,0.0,True,1.0,1.0,True
+5a7cc50e554299452d57ba3e,['Letters to Cleo'],"['Letters to Cleo', 'Screaming Trees']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5ab51dae5542991779162d82,['no'],"['Elko Regional Airport', 'Gerald R. Ford International Airport']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5abcfc365542993a06baf9d6,['1952'],"['CBS Television Workshop', 'James Dean']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a8ee6915542990e94052bad,['third'],"['Kuvira', 'The Legend of Korra']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5abba4855542993f40c73b68,['Mark Neveldine and Brian Taylor'],"['Gamer (film)', 'Michael C. Hall']",0.0,0.4444444444444445,True,0.0,0.0,False,0.0,0.0,True
+5add673e5542992ae4cec54d,['Oregon Ducks football'],"['Joe Walker (American football)', 'Oregon Ducks football']",0.0,0.3333333333333333,True,0.0,0.0,False,0.0,0.3333333333333333,False
+5ae327e05542992f92d82220,['13'],"['GamesMaster (magazine)', 'Edge (magazine)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7ab51055429927d897bef6,['1961'],"['Cock and Bull (book)', 'Will Self']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae1316555429901ffe4adda,['no'],"['Goo Goo Dolls', 'Echosmith']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5adfd2f255429925eb1afaa5,['Gateways'],"['Gateways (video game)', 'Portal (video game)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae80919554299540e5a56f6,['The Changing Scottish Landscape'],"['Isabella Kelly', 'Cairnburgh Castle']",0.0,0.0,True,0.0,0.0,True,0.0,0.8571428571428571,True
+5adda7585542997dc790700c,"['Edmonton, Alberta']","['Bridge to Terabithia (1985 film)', 'Bridge to Terabithia (novel)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5abd6bf055429933744ab7c8,['NCAA Division I FBS football'],"['2006 Miami Hurricanes football team', 'Larry Coker']",0.0,0.33333333333333337,True,0.0,0.0,False,0.0,0.33333333333333337,False
+5ae0038655429925eb1afbe0,['Tea Moderna'],"['Hänt Extra', 'Tea Moderna (magazine)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a80c74f554299260e20a158,"['Dennis Hull, as well as painter Manley MacDonald.']","['Point Anne, Ontario', 'Bobby Hull']",0.0,0.0,False,0.0,0.4,True,0.0,0.4,True
+5ab1d983554299340b52540a,['Ghostbusters Spooktacular'],"['Twister...Ride it Out', 'Race Through New York Starring Jimmy Fallon']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae09ce855429924de1b7113,['25'],"['Magic Bus (song)', 'Pete Townshend']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae20e265542994d89d5b325,['James G. Kiernan'],"['James G. Kiernan', 'Mary MacLane']",1.0,1.0,False,0.0,0.0,False,0.0,0.0,False
+5abaf3195542996cc5e49f2c,['Samoa'],"['Gerald Reive', 'Samoa']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,True
+5adf58f15542993a75d264d2,"['""The Comic Strip Presents...""']","['Bad News (band)', 'Ade Edmondson']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae789615542997ec2727695,['Martha Coolidge'],"['Kam Heskin', 'The Prince and Me']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ab659e355429954757d324e,['1887'],"['Three Men on a Horse', 'George Abbott']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8c4c625542995e66a475a1,['B-17 Flying Fortress bomber'],"['514th Flight Test Squadron', 'Hill Air Force Base']",0.0,0.8571428571428571,True,0.0,0.0,False,0.0,0.0,False
+5ab978855542996be2020512,['three centuries'],"['Flaming Feather', 'Montezuma Castle National Monument']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,False
+5a874ce15542996432c57256,"['Laurel, Mississippi']","['Mississippi Institute of Arts and Letters', 'Leontyne Price']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7e7ed05542991319bc94c2,"['arose on the ""Playboy"" magazine pattern in the 1970s.']","['Dime Magazine', 'Gallery (magazine)']",0.0,0.22222222222222224,True,0.0,0.0,True,0.0,0.0,True
+5abf44025542993fe9a41def,['Langston Hughes'],"['Langston Hughes', 'Ian McEwan']",1.0,1.0,True,0.0,0.0,True,1.0,1.0,True
+5a8f4c8d554299458435d5a3,['more than 70 countries'],"['Scott Parkin', 'Halliburton']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5ac2acff55429921a00ab02b,['Bill Murray'],"['The Hard Easy (Adventure Time)', 'Brian Doyle-Murray']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5abe7f695542993f32c2a12d,['focus on young superheroes'],"['Nolan North', 'Young Justice (TV series)']",0.0,0.3333333333333333,False,0.0,0.08333333333333334,False,0.0,0.3333333333333333,True
+5add98985542990dbb2f7e82,['American schoolteacher and publisher'],"['Moses Harman', 'Lucifer the Lightbearer']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae1465855429920d5234373,['New York Yankees'],"['Berk Communications', 'CC Sabathia']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5a78d01d55429974737f78b3,['SBS'],"['My Girlfriend Is a Nine-Tailed Fox', 'Lee Seung-gi']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5adf62d05542992d7e9f932d,"['""Walk Like an Egyptian""']","['Ezo (band)', 'The Bangles']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae791ef55429952e35ea979,['February'],"['Gameel Al-Batouti', 'EgyptAir Flight 990']",0.0,0.0,True,1.0,1.0,True,1.0,1.0,True
+5ab8f7535542991b5579f0a7,['Sacred Planet'],"['Sacred Planet', 'Oz the Great and Powerful']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8dd5f955429917b4a5bcc7,['paracyclist'],"['1998 Toyota Grand Prix of Long Beach', 'Alex Zanardi']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5a83a532554299334474606f,['The Dragon School in Oxford'],"['Ian Harland', 'Peterhouse, Cambridge']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5aba7cfe554299232ef4a2fd,['Carabao Cup'],"['2017–18 Wigan Athletic F.C. season', 'EFL Cup']",0.0,0.5,False,1.0,1.0,False,0.0,0.5,False
+5ae1f4cb554299234fd0436d,"['276,170 inhabitants']","['122nd SS-Standarte', 'Strasbourg']",0.0,0.0,True,0.0,0.6666666666666666,True,0.0,0.0,True
+5a8cec13554299441c6b9f7d,['yes'],"['Vanessa (opera)', 'Le roi malgré lui']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae33c4d5542992f92d82262,['William Jefferson Clinton'],"['Robert Suettinger', 'Bill Clinton']",0.0,0.0,False,0.0,0.4,True,0.0,0.4,True
+5a8979f4554299669944a52e,['Ann'],"['Bobbi Bacha', 'Sela Ward']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5a7625e8554299109176e66a,['1865'],"['1925 Birthday Honours', 'George V']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5a90605d5542995651fb514d,"['Royce da 5\'9"" (Bad) and Eminem (Evil)']","['Jason Gilbert', 'Bad Meets Evil']",0.0,0.2,False,0.0,0.8333333333333333,True,0.0,0.2,False
+5a8d02cc554299441c6b9fb6,['King George IV'],"['John MacGregor, Baron MacGregor of Pulham Market', ""King's College London""]",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ac2616b5542996366519997,['Ghana'],"['Cudjoe', 'Nanny of the Maroons']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5ae4f3c455429960a22e0221,['575 acres (2.08 km²)'],"['Dick Biddle', 'Colgate University']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5abd259d55429924427fcf1a,['yes'],"['Dictyosperma', 'Huernia']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8a3e745542996c9b8d5e70,['Arena of Khazan'],"['Arena of Khazan', 'Tunnels &amp; Trolls']",0.0,0.3157894736842105,True,1.0,1.0,True,0.0,0.0,True
+5ae68e0055429908198fa607,['Hindi'],"['Tamanchey', 'Richa Chadda']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a83a2a15542993344746063,['June 1925'],"['Manchester Central High School', 'Manchester High School West']",0.0,0.6666666666666666,True,0.0,0.0,True,0.0,0.6666666666666666,True
+5a8347d65542996488c2e3f6,['Kurt Russell'],"['Mark Ciardi', 'Miracle (2004 film)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5a8c616f5542995e66a475de,['Steeles Avenue'],"['Splendid China Mall', 'Pacific Mall']",0.0,0.0,True,0.0,0.5,True,0.0,0.0,True
+5adc094a55429947ff1738c0,['ZZ Top'],"['American Blues', 'Frank Beard (musician)']",0.0,0.0,False,1.0,1.0,True,0.0,0.0,False
+5ae77c245542997b22f6a795,['1977'],"['Mera Damad', 'Farooq Sheikh']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5adccf645542990d50227d32,['Oklahoma City'],"['Gayla Peevey', 'I Want a Hippopotamus for Christmas']",0.0,0.0,True,0.0,0.0,False,1.0,1.0,True
+5ac176555542994d76dcce47,['journalist'],"['H. L. Mencken', 'Albert Camus']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5ab31864554299233954ff06,['strings'],"['Apratim Majumdar', 'Sarod']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ac2659b55429963665199a1,['25 laps'],"['Harry Prowell', '10,000 metres']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ac45b58554299076e296dad,['Shanghai'],"['Shanghai', 'Hanggin Rear Banner']",0.0,0.0,False,1.0,1.0,False,1.0,1.0,True
+5a8eb4d65542990e94052b82,['Terry Gilliam'],"['Jacques Mathou', 'Delicatessen (film)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac1b8ee5542994d76dccedc,['Levni Yilmaz'],"['Lev Yilmaz', 'Pamela B. Green']",0.0,0.5,True,0.0,0.5,True,0.0,0.0,True
+5adccd795542990d50227d2c,['Beijing'],"['Moroccan Ambassador to China', 'Rabat']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,True
+5a8d93ad554299653c1aa13d,['Serri'],"['Serri (singer)', 'John Fogerty']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,False
+5a77cb5e55429967ab1052a7,['Kodos'],"['Kang and Kodos', 'Dan Castellaneta']",0.0,0.0,False,0.0,0.0,True,1.0,1.0,True
+5a83aaeb5542996488c2e483,['My Beautiful Dark Twisted Fantasy'],"['Power (Kanye West song)', 'My Beautiful Dark Twisted Fantasy']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a901e5c55429933b8a2047c,['Euripides'],"['Madge Ryan', 'Medea (play)']",1.0,1.0,False,0.0,0.0,False,0.0,0.0,False
+5ab528a3554299637185c4e5,"['musician, singer, and songwriter']","['James Hetfield', 'Bob Marley']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5a88fc4255429938390d4019,"['September 25, 2017']","['Crash Pad', 'Nina Dobrev']",1.0,1.0,True,1.0,1.0,False,1.0,1.0,True
+5ae0345855429924de1b705f,['Las Vegas Sands company.'],"['Cotai Arena', 'The Venetian Macao']",0.0,0.0,False,0.0,0.8571428571428571,True,0.0,0.75,True
+5a74ce9655429974ef308c6c,['Lush Ltd.'],"['ABQ Uptown', 'Lush (company)']",0.0,0.6666666666666666,True,0.0,0.0,False,0.0,0.6666666666666666,True
+5a774e9c55429972597f14f3,['Larnelle Harris'],"['David Huntsinger', 'Larnelle Harris']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae738f75542991bbc9761c4,['2003'],"['Boss Bailey', 'Champ Bailey']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,False
+5a8ec7cc5542995a26add518,['Girlfriends'],"['Popular Science', 'Girlfriends (magazine)']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5ac1bff05542994ab5c67dfc,['Francisco Rafael Arellano Félix'],"['Francisco Rafael Arellano Félix', 'Benjamín Arellano Félix']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7c2f145542996dd594b8b4,['McG'],"['3 Days to Kill', 'Amber Heard']",0.0,0.0,True,0.0,0.0,False,1.0,1.0,True
+5a85cead5542991dd0999ea9,['a pinball machine'],"[""Frank Thomas' Big Hurt"", 'Frank Thomas (designated hitter)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae1801955429901ffe4aec4,"['Battle Creek, Michigan']","['Adventures of Superman (TV series)', ""Kellogg's""]",1.0,1.0,False,1.0,1.0,False,0.0,0.7499999999999999,False
+5abd0d635542992ac4f381b8,['29'],"['Robson &amp; Jerome (album)', 'Adele']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5adf37a95542995ec70e8f97,['1838'],"[""2011–12 VCU Rams men's basketball team"", 'Virginia Commonwealth University']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7f113d55429934daa2fcbe,"['Reginald Martinez ""Reggie"" Jackson']","['Greatest Sports Legends', 'Reggie Jackson']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,False,0.0,0.6666666666666666,True
+5ae1f596554299234fd04372,['in 1896'],"['2008 Summer Olympics', 'Summer Olympic Games']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a8b3af455429971feec467b,['Unbreakable'],"['Blinding Edge Pictures', 'Unbreakable (film)']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5ac1a3665542994ab5c67daf,['Private Secretary and Treasurer'],"['Neil Blair', 'Prince Andrew, Duke of York']",0.0,0.0,False,0.0,0.75,False,0.0,0.6666666666666666,False
+5adc0c2b55429947ff1738db,['no'],"['Agee (film)', 'To Shoot an Elephant']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac1d40c5542994d76dccef5,"['143,372']","['WLLZ-LP', 'Traverse City, Michigan']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a7c6b6655429935c91b519a,['town meeting legislative body'],"['Richford, Vermont', 'New England town']",0.0,0.4,False,0.0,0.4,False,0.0,0.4,False
+5a73522d5542994cef4bc541,['526'],"['Altnahinch Dam', 'County Antrim']",0.0,0.0,True,1.0,1.0,False,1.0,1.0,True
+5ab5ec0a5542997d4ad1f250,['650 locations'],"['US Vision', ""BJ's Wholesale Club""]",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a848b5c5542997175ce1ef2,['Glam metal'],"[""It's Alive (band)"", 'Glam metal']",0.0,0.5,False,0.0,0.5,False,0.0,0.5,False
+5a7cdd6b55429909bec76858,['Louis XIV'],"['Edward Sharpe and the Magnetic Zeros', 'Louis XIV (band)']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8209845542990a1d231f1f,['Ducks'],"['Hyatt Regency Orlando', 'Peabody Hotel']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5a8ff6635542995651fb5086,"[""Bearno's Pizza""]","[""Bearno's"", ""Patxi's Chicago Pizza""]",0.0,0.4,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5ae0d5335542990adbacf674,"['Robert Smigel, Michael Koman and David Feldman']","['Triumph the Insult Comic Dog', 'The Jack and Triumph Show']",0.0,0.0,False,0.0,0.4444444444444445,True,0.0,0.4444444444444445,True
+5ab45a0b5542991779162c7e,['Viaport Rotterdam'],"['Viaport Rotterdam', 'Wilton Mall']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a8b452655429971feec468e,['signing free agent Chauncey Billups'],"['2000–01 Minnesota Timberwolves season', 'Kevin Garnett']",0.0,0.5714285714285715,True,0.0,0.5714285714285715,False,0.0,0.0,False
+5a8d7b1755429941ae14dfc6,"['51,271']","['Marietta Air Force Station', 'Smyrna, Georgia']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5a81e4e8554299676cceb140,['Campbellsville University'],"['Richard Williams (basketball coach)', 'Rick Stansbury']",0.0,0.4,False,1.0,1.0,True,1.0,1.0,True
+5a83041355429966c78a6ae8,['film director'],"['Ralph Bakshi', 'Béla Gaál']",0.0,0.6666666666666666,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a7f3f7c55429934daa2fd45,['The Futureheads'],"['The Futureheads', 'Marcy Playground']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7265825542997f827839a3,['a silver medal'],"['Crawford Ashley', 'Virgil Hill']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5ae135fb55429920d523431f,['WB Television Network'],"['Scott Workman', 'Buffy the Vampire Slayer']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,True
+5a8f0a01554299458435d539,['Indianapolis'],"['Telos (album)', 'Forevermore (band)']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a738fe855429908901be2fb,['Awake'],"['Samuel Sim', 'Awake (film)']",0.0,0.0,True,0.0,0.0,False,1.0,1.0,True
+5adebea1554299728e26c7b6,['Prof Media'],"['Muz-TV', 'MTV Russia']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae6795855429908198fa5e4,['16th Street and Georgetown Road'],"['1954 Indianapolis 500', 'Indianapolis Motor Speedway']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5a8eea4a5542990e94052bb7,['between the 8th and 16th centuries'],"['Leda (river)', 'Old Frisian']",0.0,0.0,False,0.0,0.28571428571428575,True,0.0,0.22222222222222224,True
+5ae4c39f5542995dadf243fb,['Bolton'],"['Rivington Hall Barn', 'Bolton']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,False
+5a867089554299211dda2b30,['Rolling Stone'],"['Shonen Jump (magazine)', 'Rolling Stone']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,True
+5add67915542992200553af8,['The Crowned Prince of the Philadelphia Mob'],"['Salvatore Testa', 'Philadelphia crime family']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a74c85055429916b0164218,['Alistair Grant'],"['Alistair Grant', 'British people']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7625c7554299109176e668,['Comedy Film Nerds'],"['Comedy Film Nerds', 'Chris Hardwick']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a8c65a1554299585d9e3680,['French Canadians'],"[""Shiners' War"", 'French Canadians']",0.0,0.0,True,1.0,1.0,True,1.0,1.0,True
+5ac2bbd0554299218029db09,['American'],"['The Thing of It Is...', 'William Goldman']",0.0,0.0,False,1.0,1.0,True,0.0,0.0,False
+5adf3e355542993a75d26440,['8 km'],"['Øresund Region', 'Øresund Bridge']",1.0,1.0,True,1.0,1.0,True,0.0,0.0,True
+5ac289ff5542996366519a02,['Marsilea'],"['Marsilea', 'Brabejum']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5a7a5b3a5542996c55b2dd71,"[""Mark Masons' Hall""]","[""Mark Masons' Hall, London"", ""St James's Palace""]",0.0,0.8571428571428571,True,0.0,0.0,False,0.0,0.0,False
+5ae5736e5542990ba0bbb2b3,"['April 1, 1949']","['Trump campaign–Russian meeting', 'Paul Manafort']",0.0,0.5,True,1.0,1.0,False,1.0,1.0,False
+5ae005b555429942ec259bec,['1866'],"['Lourenço Mutarelli', 'Crime and Punishment']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7759fc5542993569682d60,"['Canary Islands, Spain']","['Teide National Park', 'Garajonay National Park']",0.0,0.5,True,1.0,1.0,True,0.0,0.5,True
+5a7e04b05542995f4f40238a,['Vanarama'],"['Macclesfield Town F.C.', 'National League (division)']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ac31456554299741d48a1b4,['Lawson'],"['Lawson (band)', 'American Music Club']",0.0,0.0,False,1.0,1.0,True,1.0,1.0,True
+5ae24abc5542994d89d5b3c3,"['Bury St Edmunds,']","['Hungry Horse', 'Greene King']",0.0,0.0,False,0.0,0.7499999999999999,True,0.0,0.7499999999999999,True
+5ab802085542990e739ec7ca,['early 20s'],"['Alexander Gordon Smith', 'Young adult fiction']",1.0,1.0,True,0.0,0.0,True,0.0,0.0,True
+5a76e88555429972597f13f4,['The Soloist'],"['Patrick Tatten', 'The Soloist']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,True
+5ae0d4c9554299603e418468,['1969 until 1974'],"['Roger O. Egeberg', 'Richard Nixon']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ae2070a5542994d89d5b313,['Badly Drawn Boy'],"['Badly Drawn Boy', 'Wolf Alice']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae2bb545542992decbdcd88,['fortnightly'],"['Aditya Puri', 'India Today']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7fd7305542992e7d278dc2,['The Life of Larry and Larry & Steve'],"['Peter Griffin', 'The Life of Larry and Larry &amp; Steve']",0.0,0.21052631578947367,False,1.0,1.0,True,1.0,1.0,False
+5abb11c15542992ccd8e7ef8,"['March 30, 2025']","['Mirador de la Flor', 'Yolanda Saldívar']",1.0,1.0,True,0.0,0.0,False,1.0,1.0,True
+5a7b73ad5542997c3ec9718c,['martial arts action films'],"['Lionheart (1990 film)', 'Jean-Claude Van Damme']",0.0,0.4,True,0.0,0.6666666666666666,True,0.0,0.6666666666666666,True
+5a89a02955429946c8d6e975,['Voices of Iraq'],"['The Climb (2007 film)', 'Voices of Iraq']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5abdf1fe55429976d4830a31,['media for the 65.8 million'],"['Peter Daou', 'Verrit']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a77b0395542997042120ae1,['Jessica Lange'],"['Hush (1998 film)', 'Jessica Lange']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5add564a5542990dbb2f7e38,['MGM Resorts International'],"['Las Vegas Festival Grounds', 'Circus Circus Las Vegas']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5adddd075542992200553b71,['Wes Archer'],"['Rick and Morty (season 2)', 'A Rickle in Time']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5a79be0e5542994f819ef084,"['March 13, 2013']","['Red (Taylor Swift album)', 'The Red Tour']",1.0,1.0,True,0.0,0.3333333333333333,True,1.0,1.0,True
+5ae69e3f5542996d980e7c61,['University of New York Upstate'],"['Chicago Institute for Psychoanalysis', 'Thomas Szasz']",0.0,0.5,True,0.0,0.5,False,0.0,0.5,True
+5a8242c155429940e5e1a81d,['Germany'],"['Thoughts on Machiavelli', 'Leo Strauss']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7319e755429901807daf86,['most total touchdowns in NCAA history'],"['Dan LeFevour', 'Case Keenum']",0.0,0.0,False,0.0,0.0,True,0.0,0.0,False
+5ae52c0f5542992663a4f12e,['Las Vegas'],"['Faith Lutheran Middle School &amp; High School', 'Summerlin, Nevada']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,False
+5adbfbd555429947ff173893,['Kelly Lee Osbourne'],"['2014 Young Hollywood Awards', 'Kelly Osbourne']",0.0,0.8,False,0.0,0.0,False,0.0,0.8,False
+5ab7f0015542992aa3b8c88b,['Sean Yseult.'],"['Supagroup', 'Sean Yseult']",0.0,0.0,True,0.0,0.0,False,0.0,0.0,True
+5a7cbf8c554299452d57b9f4,['Dinosaur'],"['Dinosaur (film)', 'McFarland, USA']",1.0,1.0,False,0.0,0.6666666666666666,True,1.0,1.0,True
+5a8cb288554299585d9e3726,['Oregon'],"['Oikos University shooting', 'Umpqua Community College shooting']",1.0,1.0,False,0.0,0.0,False,0.0,0.0,False
+5abcc96c5542996583600492,['Planet Terror'],"['Earl and Edgar McGraw', 'Planet Terror']",1.0,1.0,True,1.0,1.0,False,0.0,0.0,False
+5a8099935542996402f6a58b,['Darkroom'],"['Darkroom (TV series)', 'Brian Dennehy']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,True
+5a835478554299123d8c20ed,['250 million'],"[""Mrs. Bixby and the Colonel's Coat"", 'Roald Dahl']",0.0,0.0,True,0.0,0.6666666666666666,False,0.0,0.0,True
+5ae224da554299234fd043ee,['no'],"['Gibson (cocktail)', 'Zurracapote']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5a763986554299109176e6bd,['Pierre Nlend Womé'],"['Pierre Womé', 'Christian Poulsen']",0.0,0.0,True,0.0,0.0,False,0.0,0.8,True
+5a86113355429960ec39b618,['Jānis Strazdiņš'],"['Cosmos (band)', 'Bass (voice type)']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,False
+5a722fae55429971e9dc9343,['Chloë Alexandra Adele Emily Agnew'],"['Adele King', 'Chloë Agnew']",0.0,0.0,False,0.0,0.0,True,0.0,0.5714285714285715,True
+5abcedb355429959677d6b4f,['Scott Paul Carson'],"['Chris Jones (footballer, born 1985)', 'Scott Carson']",0.0,0.8,True,0.0,0.8,False,0.0,0.8,True
+5a713dcb5542994082a3e6d9,"['American educator, writer,']","['Gevork Minaskanian', 'George Stambolian']",0.0,0.0,True,0.0,0.0,True,0.0,0.0,True
+5ae383e15542992f92d822fb,['Heavyweights'],"['The Apple Dumpling Gang (film)', 'Heavyweights']",1.0,1.0,False,1.0,1.0,True,1.0,1.0,True
+5a85df525542994c784ddb9f,['Robert A. Iger'],"['Christine McCarthy', 'Bob Iger']",0.0,0.5,True,0.0,0.0,False,0.0,0.5,True
+5ade3d75554299728e26c68b,['Finding Nemo'],"[""Crush's Coaster"", 'Walt Disney Studios Park']",1.0,1.0,False,1.0,1.0,False,1.0,1.0,False
+5abbc58455429931dba14502,['Sam Raimi'],"['The Grudge 2', 'Sam Raimi']",0.0,0.0,False,0.0,0.0,False,1.0,1.0,False
+5ab865235542992aa3b8c8db,['500 metres'],"['Lucas Carvalho', '4 × 400 metres relay']",1.0,1.0,True,0.0,0.0,False,0.0,0.0,True
+5ae064985542993d6555eb47,['no'],"['Out of Place', 'The Mosuo Sisters']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ae531a95542990ba0bbb1fc,['1986'],"['Streak (film)', 'Brittany Snow']",0.0,0.0,True,1.0,1.0,True,0.0,0.0,True
+5a7af4cd55429931da12c9a6,"['Karachi, Pakistan']","['Beena Sarwar', 'Daily Jang']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a7d9bc65542990b8f5039cb,['Big 12 Conference'],"['Justin Brown (wide receiver)', 'Oklahoma Sooners football']",0.0,0.6666666666666666,False,0.0,0.6666666666666666,False,0.0,0.6666666666666666,False
+5a82e25555429954d2e2ebbf,['Eva Ibbotson'],"['A Company of Swans', 'Patricia Veryan']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5ac0cf0f554299294b219018,['X Ambassadors'],"['Test Icicles', 'X Ambassadors']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ade0fb95542997545bbbe39,['2844 km'],"['Frenchmans Creek (New South Wales)', 'Darling River']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a80b3a9554299485f5986cc,['Fairfax County'],"['McLean, Virginia', 'Tysons Galleria']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
+5ac51a055542994611c8b390,['Mossad'],"[""Commanders for Israel's Security"", 'Mossad']",0.0,0.0,False,0.0,0.0,False,0.0,0.0,False
+5a9030ef5542995651fb50e4,['American football'],"['Show Her', 'Mike Reid (singer)']",0.0,0.0,False,0.0,0.0,False,0.0,0.6666666666666666,False
+5a8d93bf554299068b959d46,['no'],"['Yangzhou', 'Jiangyan District']",1.0,1.0,True,1.0,1.0,True,1.0,1.0,True
