@@ -1,0 +1,14 @@
+{
+  "judge": "dpo_joined",
+  "n": 300,
+  "valid_json_%": 100.0,
+  "parsed_by_system_%": 100.0,
+  "accuracy_%": 80.3,
+  "f1_enough_%": 58.7,
+  "says_enough_%": 14.3,
+  "wrong_enough": 1,
+  "wrong_not_enough": 58,
+  "gap_target_match_%": 60.3,
+  "string_booleans": 0,
+  "seconds": 281.3
+}

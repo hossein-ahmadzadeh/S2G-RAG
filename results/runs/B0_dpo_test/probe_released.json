@@ -1,0 +1,14 @@
+{
+  "judge": "released",
+  "n": 300,
+  "valid_json_%": 100.0,
+  "parsed_by_system_%": 100.0,
+  "accuracy_%": 91.3,
+  "f1_enough_%": 87.0,
+  "says_enough_%": 33.3,
+  "wrong_enough": 13,
+  "wrong_not_enough": 13,
+  "gap_target_match_%": 59.9,
+  "string_booleans": 0,
+  "seconds": 280.5
+}
