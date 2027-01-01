@@ -1,0 +1,1787 @@
+n,id,turn,question,answer,gold_titles,supporting_sentences,evidence,label_strict,hand_label
+1,5ae3cb655542992f92d82371,1,Which actress is married to John Travolta and starred in a 1994 film about a pregnant woman who is stranded at a trading post during the American Civil War?,Kelly Preston,Cheyenne Warrior; Kelly Preston,"[Cheyenne Warrior] Cheyenne Warrior is a 1994 American film written by Michael B. Druxman, directed by Mark Griffiths, and stars Kelly Preston, Dan Haggerty and Pato Hoffmann.
+[Cheyenne Warrior]  The film follows the struggle of a widowed, pregnant woman who is stranded at a trading post during the American Civil War.
+[Kelly Preston]  She is married to John Travolta, with whom she collaborated on the fantasy film ""Battlefield Earth"".","[Cheyenne Warrior] EVIDENCE:
+- The film follows the struggle of a widowed, pregnant woman who is stranded at a trading post during the American Civil War.
+
+---
+
+[Kelly Preston] EVIDENCE:
+- She is married to John Travolta, with whom she collaborated on the fantasy film ""Battlefield Earth"".",enough,
+2,5ae664955542992ae0d1631b,1,"Cincinnati Bearcats baseball, the varsity intercollegiate team representing the University of Cincinnati in the sport of college baseball, includes notable alumnus Sandy Koufax, who played what posiiton?",pitcher,Cincinnati Bearcats baseball; Sandy Koufax,"[Cincinnati Bearcats baseball] Cincinnati Bearcats baseball is the varsity intercollegiate team representing the University of Cincinnati in the sport of college baseball at the Division I level of the National Collegiate Athletic Association (NCAA).
+[Cincinnati Bearcats baseball]  Some notable alumni include Hall of Famers Sandy Koufax and Miller Huggins, All-Star and World Series Champion Kevin Youkilis, and All-Star Josh Harrison.
+[Sandy Koufax] Sanford Koufax ( ; born Sanford Braun; December 30, 1935) is a former American Major League Baseball (MLB) left-handed pitcher.","[Cincinnati Bearcats baseball] EVIDENCE:
+- Some notable alumni include Hall of Famers Sandy Koufax and Miller Huggins, All-Star and World Series Champion Kevin Youkilis, and All-Star Josh Harrison.
+
+---
+
+[Sandy Koufax] EVIDENCE:
+- Sanford Koufax ( ; born Sanford Braun; December 30, 1935) is a former American Major League Baseball (MLB) left-handed pitcher.
+- He pitched 12 seasons for the Brooklyn/Los Angeles Dodgers, from 1955 to 1966.",enough,
+3,5a8a52325542995153361362,2,"Legend is a science fiction Western television show starring an American , director, producer, writer, singer, musician, voice artist and stand-up what?",comedian,Legend (TV series); John de Lancie,"[Legend (TV series)] Legend is a science fiction Western television show that ran on UPN from April 18, 1995 until August 22, 1995, with one final re-airing of the pilot on July 3, 1996.
+[Legend (TV series)]  It starred Richard Dean Anderson and John de Lancie.
+[John de Lancie] Jonathan de Lancie (born March 20, 1948) is an American stand-up comedian, actor, director, producer, writer, singer, musician, and voice artist, best known for his role as Q in """" (1987–94), """" (1993–99), and """" (1995–2001) and the voice of in """" (2010–present).","[Legend (TV series)] EVIDENCE:
+- It starred Richard Dean Anderson and John de Lancie.
+
+---
+
+[Vernon Chatman] EVIDENCE:
+- Vernon Chatman (born October 31, 1972) is an American television producer, writer, voice actor, stand-up comedian, musician and a member of PFFR, an art collective based in Brooklyn, New York City.
+
+---
+
+[John de Lancie] EVIDENCE:
+- Jonathan de Lancie (born March 20, 1948) is an American stand-up comedian, actor, director, producer, writer, singer, musician, and voice artist, best known for his role as Q in """" (1987–94), """" (1993–99), and """" (1995–2001) and the voice of in """" (2010–present).
+
+---
+
+[Brad Anderson (director)] EVIDENCE:
+- Brad Anderson (born 1964) is an American film director, producer and writer.
+
+---
+
+[Dean Edwards] EVIDENCE:
+- Dean Edwards (born July 30, 1970) is an American stand-up comedian, actor, singer, writer, musician and voice artist.",enough,
+4,5a8207a45542990a1d231f19,2,Are Edna St. Vincent Millay and Robert Penn Warren both Pulitzer Prize-winners for their poetry?,yes,Edna St. Vincent Millay; Robert Penn Warren,"[Edna St. Vincent Millay]  She received the Pulitzer Prize for Poetry in 1923, the third woman to win the award for poetry, and was also known for her feminist activism.
+[Robert Penn Warren]  He received the 1947 Pulitzer Prize for the Novel for his novel ""All the King's Men"" (1946) and the Pulitzer Prize for Poetry in 1958 and 1979.
+[Robert Penn Warren]  He is the only person to have won Pulitzer Prizes for both fiction and poetry.","[Steepletop] EVIDENCE:
+- Steepletop, also known as the Edna St. Vincent Millay House, was the farmhouse home of Pulitzer Prize-winning poet Edna St. Vincent Millay and her husband Eugene Jan Boissevain, in Austerlitz, New York, United States.
+
+---
+
+[Edna St. Vincent Millay] EVIDENCE:
+- She received the Pulitzer Prize for Poetry in 1923, the third woman to win the award for poetry, and was also known for her feminist activism.
+
+---
+
+[Robert Penn Warren] EVIDENCE:
+- He received the 1947 Pulitzer Prize for the Novel for his novel ""All the King's Men"" (1946) and the Pulitzer Prize for Poetry in 1958 and 1979.
+- He is the only person to have won Pulitzer Prizes for both fiction and poetry.
+
+---
+
+[All the King's Men] EVIDENCE:
+- In 1947 Warren won the Pulitzer Prize for ""All the King's Men.""",enough,
+5,5ae4d8525542990ba0bbb171,2,"Who had their Houston Aeros debut in the 1973-74 season and is nicknamed ""Mr. Hockey""?",Gordie Howe,1973–74 Houston Aeros season; Gordie Howe,"[1973–74 Houston Aeros season] The 1973–74 Houston Aeros season was the Houston Aeros second season of operation in the World Hockey Association (WHA).
+[1973–74 Houston Aeros season]  The season saw the debut of Gordie Howe and his sons in the WHA.
+[Gordie Howe]  Nicknamed ""Mr. Hockey"", Howe is considered the most complete player to ever play the game and one of the greatest ice hockey players of all time.","[1973–74 Houston Aeros season] EVIDENCE:
+- The season saw the debut of Gordie Howe and his sons in the WHA.
+
+---
+
+[1973–74 Chicago Cougars season] EVIDENCE:
+- The team qualified for the playoff and won two playoff series to make it to the Avco Cup Final before losing to the Houston Aeros.
+
+---
+
+[Gordie Howe] EVIDENCE:
+- Gordon ""Gordie"" Howe, OC (March 31, 1928 – June 10, 2016) was a Canadian professional ice hockey player.
+- Nicknamed ""Mr. Hockey"", Howe is considered the most complete player to ever play the game and one of the greatest ice hockey players of all time.
+
+---
+
+[Macon Whoopees (SHL)] EVIDENCE:
+- The Whoopees were affiliated with both the Houston Aeros and Cleveland Crusaders of the World Hockey Association.",enough,
+6,5ae4a4685542996836b02cf0,2,What was the pen name of the husband of Grand Duchess Yelizaveta Mavrikiyevna ?,"""K.R.""",Prince Georgy Konstantinovich of Russia; Grand Duke Konstantin Konstantinovich of Russia,"[Prince Georgy Konstantinovich of Russia] Prince Georgy Konstantinovich of Russia (6 May 1903 – 7 November 1938), was the youngest son of Grand Duke Konstantin Konstantinovich of Russia and his wife Grand Duchess Yelizaveta Mavrikiyevna.
+[Grand Duke Konstantin Konstantinovich of Russia]  He wrote under the pen name ""K.R."", initials of his given name and family name, Konstantin Romanov.","[Prince Georgy Konstantinovich of Russia] EVIDENCE:
+- Prince Georgy Konstantinovich of Russia (6 May 1903 – 7 November 1938), was the youngest son of Grand Duke Konstantin Konstantinovich of Russia and his wife Grand Duchess Yelizaveta Mavrikiyevna.
+
+---
+
+[Grand Duchess Elena Vladimirovna of Russia] EVIDENCE:
+- Her husband was Prince Nicholas of Greece and Denmark and they were both first cousins of Tsar Nicholas II of Russia.
+
+---
+
+[Prince Felix of Bourbon-Parma] EVIDENCE:
+- Prince Félix of Bourbon-Parma (""Félix Marie Vincent""; 28 September 1893 – 8 April 1970), later Prince Félix of Luxembourg, was the husband of Charlotte, Grand Duchess of Luxembourg and the father of her six children, including her successor: Grand Duke Jean.
+
+---
+
+[Grand Duke Konstantin Konstantinovich of Russia] EVIDENCE:
+- He wrote under the pen name ""K.R."", initials of his given name and family name, Konstantin Romanov.
+
+---
+
+[Prince John Konstantinovich of Russia] EVIDENCE:
+- Prince Ioann Konstantinovich of Russia (Russian: Иоанн Константинович ) (5 July 1886 – 18 July 1918), sometimes also known as Prince John, Prince Ivan or Prince Johan, was the eldest son of Grand Duke Konstantin Konstantinovich of Russia by his wife Yelizaveta Mavrikievna, née Princess Elisabeth of Saxe-Altenburg.",enough,
+7,5addca545542997dc790702b,4,What part did Rolls-Royce Holdings make for Sea Jet?,an underwater discharge water jet,Sea Jet; Rolls-Royce Holdings,"[Sea Jet]  Among the first technologies tested was an underwater discharge water jet from Rolls-Royce Naval Marine, Inc., called AWJ-21, a propulsion concept with the goals of providing increased propulsive efficiency, reduced acoustic signature, and improved maneuverability over previous Destroyer Class combatants.
+[Rolls-Royce Holdings] Rolls-Royce Holdings plc is a British multinational public limited company incorporated in February 2011 that owns Rolls-Royce, a business established in 1904 and today designs, manufactures and distributes power systems for aviation and other industries.","[Rolls-Royce Derwent] EVIDENCE:
+- Essentially an improved version of the Rolls-Royce Welland, itself a renamed version of Frank Whittle's Power Jets W.2B, Rolls inherited the Derwent design from Rover when they took over their jet engine development in 1943.
+- Performance over the Welland was somewhat increased and reliability dramatically improved, making the Derwent the chosen engine for the Gloster Meteor and many other post-World War II British jet designs.
+
+---
+
+[Rolls-Royce Nene] EVIDENCE:
+- The Rolls-Royce RB.41
+
+---
+
+[Sea Jet] EVIDENCE:
+- Sea Jet, or Advanced Electric Ship Demonstrator (AESD), is a naval testbed funded by the U.S. Navy's Office of Naval Research.
+- Among the first technologies tested was an underwater discharge water jet from Rolls-Royce Naval Marine, Inc., called AWJ-21, a propulsion concept with the goals of providing increased propulsive efficiency, reduced acoustic signature, and improved maneuverability over previous Destroyer Class combatants.
+
+---
+
+[Rolls-Royce Pegasus] EVIDENCE:
+- The Rolls-Royce Pegasus, formerly the Bristol Siddeley Pegasus, is a turbofan engine originally designed by Bristol Siddeley.
+- It was manufactured by Rolls-Royce plc.
+
+---
+
+[Rolls-Royce Holdings] EVIDENCE:
+- Rolls-Royce Holdings plc is a British multinational public limited company incorporated in February 2011 that owns Rolls-Royce, a business established in 1904 and today designs, manufactures and distributes power systems for aviation and other industries.
+- Rolls-Royce is the world’s second-largest maker of aircraft engines and has major businesses in the marine propulsion and energy sectors.
+
+---
+
+[Rolls-Royce Merlin alternative uses] EVIDENCE:
+- The Rolls-Royce Merlin, although designed as an aero engine, was used in other applications both on land and at sea.
+- A derivative called the Meteor was developed for use in tanks.",enough,
+8,5ac4c61a5542996feb3fe93c,2,"If you use the lyrics from Tom Lehrer and the tune of Major-General's Song The Pirates of Penzance, what list will you be able to recite?",all the chemical elements,The Elements (song); Major-General's Song,"[The Elements (song)] ""The Elements"" is a song by musical humorist and lecturer Tom Lehrer, which recites the names of all the chemical elements known at the time of writing, up to number 102, nobelium.
+[The Elements (song)]  The song is sung to the tune of the Major-General's Song from ""The Pirates of Penzance"" by Gilbert and Sullivan.
+[Major-General's Song] ""I Am the Very Model of a Modern Major-General"" (often referred to as the ""Major-General's Song"" or ""Modern Major-General's Song"") is a patter song from Gilbert and Sullivan's 1879 comic opera ""The Pirates of Penzance"".","[The Elements (song)] EVIDENCE:
+- The song is sung to the tune of the Major-General's Song from ""The Pirates of Penzance"" by Gilbert and Sullivan.
+
+---
+
+[Major-General's Song] EVIDENCE:
+- ""I Am the Very Model of a Modern Major-General"" (often referred to as the ""Major-General's Song"" or ""Modern Major-General's Song"") is a patter song from Gilbert and Sullivan's 1879 comic opera ""The Pirates of Penzance"".
+
+---
+
+[Songs &amp; More Songs by Tom Lehrer] EVIDENCE:
+- ""Agnes"" was a song from Lehrer's early live repertoire which he ""polished up"" for the Cameron Mackintosh-produced musical revue ""Tom Foolery"" in 1981, but which Lehrer himself never professionally recorded until 1996.
+
+---
+
+[Songs by Tom Lehrer] EVIDENCE:
+- Songs by Tom Lehrer is the debut album of musical satirist Tom Lehrer, released in 1953 on his own label, Lehrer Records.",enough,
+9,5a81ff6155429926c1cdadde,2,"Once More, with Feeling is a 2003 book by an English writer and presenter, who is also a professional at what card game?",poker,"Once More, with Feeling (book); Victoria Coren Mitchell","[Once More, with Feeling (book)] Once More, with Feeling: How We Tried to Make the Greatest Porn Film Ever is a 2003 book by Victoria Coren and Charlie Skelton.
+[Victoria Coren Mitchell] Victoria Elizabeth Coren Mitchell (born Victoria Elizabeth Coren; 18 August 1972) is an English writer, presenter and professional poker player.","[Once More, with Feeling (book)] EVIDENCE:
+- Once More, with Feeling: How We Tried to Make the Greatest Porn Film Ever is a 2003 book by Victoria Coren and Charlie Skelton.
+
+---
+
+[Victoria Coren Mitchell] EVIDENCE:
+- Victoria Elizabeth Coren Mitchell (born Victoria Elizabeth Coren; 18 August 1972) is an English writer, presenter and professional poker player.
+
+---
+
+[Les Quatre Coins] EVIDENCE:
+- Les Quatre Coins, also known under the English titles Four Corners (the literal translation), Cornerstones, or Corner Patience, is a solitaire card game which is played with two decks of playing cards.",enough,
+10,5ab3865055429969a97a8172,1,What is the name of the sixth studio album by American rapper Future which contains the song titled Selfish?,Hndrxx,Selfish (Future song); Hndrxx,"[Selfish (Future song)] ""Selfish"" is a song by American rapper Future for his sixth studio album, ""Hndrxx"" (2017), featuring Barbadian singer Rihanna, the song was released as the lead single from ""Hndrxx"" on February 28, 2017.
+[Hndrxx] Hndrxx (stylized as HNDRXX and pronounced ""Hendrix"") is the sixth studio album by American rapper Future.","[Selfish (Future song)] EVIDENCE:
+- ""Selfish"" is a song by American rapper Future for his sixth studio album, ""Hndrxx"" (2017), featuring Barbadian singer Rihanna, the song was released as the lead single from ""Hndrxx"" on February 28, 2017.
+
+---
+
+[Hndrxx] EVIDENCE:
+- Hndrxx (stylized as HNDRXX and pronounced ""Hendrix"") is the sixth studio album by American rapper Future.",enough,
+11,5addf5925542990dbb2f7f1d,2,Are Horton Foote and David Foster Wallace both playwrights?,no,Horton Foote; David Foster Wallace,"[Horton Foote] Albert Horton Foote Jr. (March 14, 1916March 4, 2009) was an American playwright and screenwriter, perhaps best known for his screenplays for the 1962 film ""To Kill a Mockingbird"" and the 1983 film ""Tender Mercies"", and his notable live television dramas during the Golden Age of Television.
+[David Foster Wallace] David Foster Wallace (February 21, 1962 – September 12, 2008) was an American writer and university instructor of English and creative writing.","[Horton Foote] EVIDENCE:
+- Albert Horton Foote Jr. (March 14, 1916March 4, 2009) was an American playwright and screenwriter, perhaps best known for his screenplays for the 1962 film ""To Kill a Mockingbird"" and the 1983 film ""Tender Mercies"", and his notable live television dramas during the Golden Age of Television.
+- He received the Pulitzer Prize for Drama in 1995 for his play ""The Young Man From Atlanta"" and two Academy Awards, one for an original screenplay, ""Tender Mercies"", and one for adapted screenplay, ""To Kill a Mockingbird"".
+
+---
+
+[David Foster Wallace bibliography] EVIDENCE:
+- David Foster Wallace (1962–2008) was an American author of novels, essays, and short stories, and a professor at Pomona College in Claremont, California.
+
+---
+
+[David Foster Wallace] EVIDENCE:
+- David Foster Wallace (February 21, 1962 – September 12, 2008) was an American writer and university instructor of English and creative writing.",enough,
+12,5ae49b0c5542995ad6573dbb,3,When was the director of King of the Dancehall born?,"October 8, 1980",King of the Dancehall (film); Nick Cannon,"[King of the Dancehall (film)] King of the Dancehall is a 2016 American drama film directed by Nick Cannon.
+[Nick Cannon] Nicholas Scott ""Nick"" Cannon (born October 8, 1980) is an American rapper, actor, comedian, director, screenwriter, film producer, entrepreneur, record producer, radio and television personality.","[Mykal Cushnie] EVIDENCE:
+- Michael Edward Cushnie (born 28 December 1980) also known as Mykal Cushnie, is a Jamaican film director, film producer and editor.
+- He is the CEO of DSE Media and founder of Edward Cushnie Films.
+
+---
+
+[King of the Dancehall (film)] EVIDENCE:
+- King of the Dancehall is a 2016 American drama film directed by Nick Cannon.
+
+---
+
+[Nick Cannon] EVIDENCE:
+- Nicholas Scott ""Nick"" Cannon (born October 8, 1980) is an American rapper, actor, comedian, director, screenwriter, film producer, entrepreneur, record producer, radio and television personality.
+- In 2007 he played the role of the fictional footballer TJ Harper in the film """". In 2006, Cannon recorded the singles ""Dime Piece"" and ""My Wife"" for the planned album ""Stages"", which was never released.
+
+---
+
+[Nick Cannon (album)] EVIDENCE:
+- It features the song ""Gigolo"" that reached number 9 on the US Rap Songs chart and number 24 on the ""Billboard"" Hot 100 in 2004.
+
+---
+
+[The Nick Cannon Show] EVIDENCE:
+- On November 11, 2013, iTunes release volumes 1 and 2 of The Nick Cannon Show with a total of 19 episodes.
+
+---
+
+[Place of birth] EVIDENCE:
+- The place of birth (POB) is the place where a person was born.
+- This place is often used in legal documents, together with name and date of birth, to uniquely identify a person.",enough,
+13,5ac40c465542997ea680c9bc,1,What is Bern Minster's branch of Protestantism called?,The Swiss Reformed Church,Bern Minster; Swiss Reformed Church,"[Bern Minster] The Bern Minster (German: ""Berner Münster"" ) is a Swiss Reformed cathedral, (or minster) in the old city of Bern, Switzerland.
+[Swiss Reformed Church] The Swiss Reformed Church (German: ""Evangelisch-reformierte Kirchen der Schweiz"" , ""Evangelical Reformed Churches of Switzerland"") refers to the Reformed branch of Protestantism in Switzerland started in Zürich by Huldrych Zwingli and spread within a few years to Basel (Johannes Oecolampadius), Bern (Berchtold Haller and Niklaus Manuel), St. Gallen (Joachim Vadian), to cities in southern Germany and via Alsace (Martin Bucer) to France.","[Bern Minster] EVIDENCE:
+- The Bern Minster (German: ""Berner Münster"" ) is a Swiss Reformed cathedral, (or minster) in the old city of Bern, Switzerland.
+
+---
+
+[Swiss Reformed Church] EVIDENCE:
+- The Swiss Reformed Church (German: ""Evangelisch-reformierte Kirchen der Schweiz"" , ""Evangelical Reformed Churches of Switzerland"") refers to the Reformed branch of Protestantism in Switzerland started in Zürich by Huldrych Zwingli and spread within a few years to Basel (Johannes Oecolampadius), Bern (Berchtold Haller and Niklaus Manuel), St. Gallen (Joachim Vadian), to cities in southern Germany and via Alsace (Martin Bucer) to France.",enough,
+14,5ae60b9b554299546bf8302f,2,The 2013 Indiana Hoosiers football team were lead by which current offensive coordinator at Ohio State?,Kevin Reece Wilson,2013 Indiana Hoosiers football team; Kevin Wilson (American football),"[2013 Indiana Hoosiers football team] The 2013 Indiana Hoosiers football team represented the Indiana University during the 2013 NCAA Division I FBS football season.
+[2013 Indiana Hoosiers football team]  The team was led by head coach Kevin Wilson, who was in his third season.
+[Kevin Wilson (American football)] Kevin Reece Wilson (born October 23, 1961) is an American football coach and former player who is the current offensive coordinator at Ohio State University.","[2013 Indiana Hoosiers football team] EVIDENCE:
+- The team was led by head coach Kevin Wilson, who was in his third season.
+
+---
+
+[Kevin Wilson (American football)] EVIDENCE:
+- Kevin Reece Wilson (born October 23, 1961) is an American football coach and former player who is the current offensive coordinator at Ohio State University.
+
+---
+
+[Jim Bollman] EVIDENCE:
+- Previously, Bollman served as the offensive coordinator and offensive line coach at Ohio State University from 2001 to 2011.",enough,
+15,5adc5eda5542996e68525336,2,"When was the film produced by the wife of Nick Hornby, starring Saoirse Ronan, Emory Cohen, Domhnall Gleeson, Jim Broadbent, and Julie Walters released?",2015,Amanda Posey; Brooklyn (film),"[Amanda Posey] Amanda Rachel Posey (born June 1965) is a British film producer, best known for her films ""An Education"" and ""Brooklyn"", produced with frequent collaborator Finola Dwyer.
+[Amanda Posey]  She is the wife of novelist and screenwriter Nick Hornby.
+[Brooklyn (film)] Brooklyn is a 2015 British-Canadian-Irish romantic drama film directed by John Crowley and written by Nick Hornby, based on Colm Tóibín's 2009 novel of the same name.
+[Brooklyn (film)]  The film stars Saoirse Ronan, Emory Cohen, Domhnall Gleeson, Jim Broadbent, and Julie Walters.","[Brooklyn (film)] EVIDENCE:
+- The film stars Saoirse Ronan, Emory Cohen, Domhnall Gleeson, Jim Broadbent, and Julie Walters.
+
+---
+
+[Amanda Posey] EVIDENCE:
+- She is the wife of novelist and screenwriter Nick Hornby.
+
+---
+
+[Paddington (film)] EVIDENCE:
+- Paddington is a 2014 comedy film directed by Paul King, written by King and Hamish McColl and produced by David Heyman.
+- Based on ""Paddington Bear"" by Michael Bond, the film stars Ben Whishaw as the voice of the title character, along with Hugh Bonneville, Sally Hawkins, Julie Walters, Jim Broadbent, Peter Capaldi and Nicole Kidman in live-action roles.
+- A sequel, ""Paddington 2"", is scheduled to be released in 2017.",enough,
+16,5a7d689b5542995f4f40226f,2,Stoke City football has a new shirt sponsor based in what country?,United Kingdom,2012–13 Stoke City F.C. season; Bet365,"[2012–13 Stoke City F.C. season]  It was also the club's 150th year in existence and to mark the occasion the club had a special crest and the away kit was the same colours that Stoke Ramblers wore back in 1863, navy and cardinal Stoke also had a new shirt sponsor Bet365 taking over from Britannia.
+[Bet365] Bet365 Group Ltd (styled as ""bet365"") is a gambling company based in the United Kingdom.","[2012–13 Stoke City F.C. season] EVIDENCE:
+- It was also the club's 150th year in existence and to mark the occasion the club had a special crest and the away kit was the same colours that Stoke Ramblers wore back in 1863, navy and cardinal Stoke also had a new shirt sponsor Bet365 taking over from Britannia.
+
+---
+
+[Stoke City F.C.] EVIDENCE:
+- Stoke City Football Club is a professional football club based in Stoke-on-Trent, Staffordshire, England, that plays in the Premier League, the top flight of English football.
+
+---
+
+[Bet365] EVIDENCE:
+- Bet365 Group Ltd (styled as ""bet365"") is a gambling company based in the United Kingdom.
+
+---
+
+[Bet365 Stadium] EVIDENCE:
+- The stadium was previously called the Britannia Stadium but was renamed on 1 June 2016 when the club entered into a new stadium-naming rights agreement with its parent company, bet365.",enough,
+17,5a90451755429916514e7451,2,"What Golden Globe nominated American actor from Juilliard School played a role in the 1986 romantic drama film, Children of a Lesser God, directed by Randa Haines?",William Hurt,Children of a Lesser God; William Hurt,"[Children of a Lesser God] Children of a Lesser God is a 1986 American romantic drama film directed by Randa Haines and written by Hesper Anderson and Mark Medoff.
+[Children of a Lesser God]  An adaptation of Medoff's Tony Award–winning stage play of the same name, the film stars Marlee Matlin (in an Oscar-winning performance) and William Hurt as employees at a school for the deaf: a deaf custodian and a hearing speech teacher, whose conflicting ideologies on speech and deafness create tension and discord in their developing romantic relationship.
+[William Hurt] William McChord Hurt (born March 20, 1950) is an American actor.
+[William Hurt]  He received his acting training at the Juilliard School and began acting on stage in the 1970s.
+[William Hurt]  Hurt made his film debut in 1980 as a troubled scientist in Ken Russell's science-fiction feature ""Altered States"", for which he received a Golden Globe nomination for New Star of the Year.","[Children of a Lesser God] EVIDENCE:
+- An adaptation of Medoff's Tony Award–winning stage play of the same name, the film stars Marlee Matlin (in an Oscar-winning performance) and William Hurt as employees at a school for the deaf: a deaf custodian and a hearing speech teacher, whose conflicting ideologies on speech and deafness create tension and discord in their developing romantic relationship.
+
+---
+
+[Children of a Lesser God (play)] EVIDENCE:
+- Children of a Lesser God is a play by Mark Medoff, published in 1979 focusing on the conflicted professional and romantic relationship between deaf former student, Sarah Norman, and her teacher, James Leeds.
+
+---
+
+[Randa Haines] EVIDENCE:
+- She is perhaps most famous for directing the critically acclaimed feature film ""Children of a Lesser God"" (1986), which starred William Hurt and Marlee Matlin, for which Matlin won the 1987 Academy Award as Best Actress.
+
+---
+
+[William Hurt] EVIDENCE:
+- Hurt made his film debut in 1980 as a troubled scientist in Ken Russell's science-fiction feature ""Altered States"", for which he received a Golden Globe nomination for New Star of the Year.
+
+---
+
+[The Dark at the Top of the Stairs (film)] EVIDENCE:
+- Shirley Knight garnered an Oscar nomination for Best Supporting Actress, and Lee Kinsolving was nominated for a Golden Globe Award as Best Supporting Actor.",enough,
+18,5ab29b23554299706120966c,1,"Choi Min-sik, is a South Korean actor, he also starred alongside Scarlett Johansson in Lucy, an English-language French science fiction action film written and directed by who?",Luc Besson,Choi Min-sik; Lucy (2014 film),"[Choi Min-sik]  He also starred alongside Scarlett Johansson in the 2014 French film ""Lucy"".
+[Lucy (2014 film)] Lucy is a 2014 English-language French science fiction action film written and directed by Luc Besson and produced by his wife Virginie Besson-Silla for his company Europacorp.","[Choi Min-sik] EVIDENCE:
+- He is best known for his critically acclaimed roles in ""Oldboy"" (2003), ""I Saw the Devil"" (2010), and """" (2014). He also starred alongside Scarlett Johansson in the 2014 French film ""Lucy"".
+
+---
+
+[Lucy (2014 film)] EVIDENCE:
+- Lucy is a 2014 English-language French science fiction action film written and directed by Luc Besson and produced by his wife Virginie Besson-Silla for his company Europacorp.
+- It stars Scarlett Johansson, Morgan Freeman, Choi Min-sik and Amr Waked.",enough,
+19,5a87ecb85542993e715ac00f,2,Were Yasuzo Masumura and Peter Glenville both directors?,yes,Yasuzo Masumura; Peter Glenville,"[Yasuzo Masumura] Yasuzo Masumura (増村 保造 , Masumura Yasuzō , August 25, 1924 – November 23, 1986) was a Japanese film director.
+[Peter Glenville] Peter Glenville (born Peter Patrick Brabazon Browne; 28 October 19133 June 1996) was an English film and stage actor and director.","[Yasuzo Masumura] EVIDENCE:
+- Yasuzo Masumura (増村 保造 , Masumura Yasuzō , August 25, 1924 – November 23, 1986) was a Japanese film director.
+
+---
+
+[A False Student] EVIDENCE:
+- A False Student (Japanese: Nise daigakusei ) is a 1960 Japanese drama film directed by Yasuzo Masumura and starring Ayako Wakao.
+
+---
+
+[A Wife Confesses] EVIDENCE:
+- A Wife Confesses (妻は告白する , Tsuma wa kokuhaku suru ) is a 1961 Japanese film directed by Yasuzo Masumura.
+
+---
+
+[Peter Glenville] EVIDENCE:
+- Peter Glenville (born Peter Patrick Brabazon Browne; 28 October 19133 June 1996) was an English film and stage actor and director.
+
+---
+
+[The Comedians (1967 film)] EVIDENCE:
+- The Comedians is a 1967 film directed and produced by Peter Glenville, based on the novel of the same name by Graham Greene, who also wrote the screenplay.
+
+---
+
+[Me and the Colonel] EVIDENCE:
+- It was directed by Peter Glenville and stars Danny Kaye, Curt Jürgens and Nicole Maurey.",enough,
+20,5adc1bd35542994650320c7b,2,"Between Willow and Darwinia, which genus has more species?",Darwinia,Willow; Darwinia (plant),"[Willow] Willows, also called sallows, and osiers, form the genus Salix, around 400 species of deciduous trees and shrubs, found primarily on moist soils in cold and temperate regions of the Northern Hemisphere.
+[Darwinia (plant)] Darwinia, sometimes commonly known as mountain bells or simply bells, is a genus of about 70 species of evergreen shrubs in the family Myrtaceae, endemic to southeastern and southwestern Australia.","[Willow] EVIDENCE:
+- Willows, also called sallows, and osiers, form the genus Salix, around 400 species of deciduous trees and shrubs, found primarily on moist soils in cold and temperate regions of the Northern Hemisphere.
+- Most species are known as willow, but some narrow-leaved shrub species are called osier, and some broader-leaved species are referred to as sallow (from Old English ""sealh"", related to the Latin word ""salix"", willow).
+
+---
+
+[Darwinia (plant)] EVIDENCE:
+- Darwinia, sometimes commonly known as mountain bells or simply bells, is a genus of about 70 species of evergreen shrubs in the family Myrtaceae, endemic to southeastern and southwestern Australia.
+- The majority are native to southern Western Australia, but a few species occur in South Australia, New South Wales and Victoria.
+
+---
+
+[Darwinia squarrosa] EVIDENCE:
+- Darwinia squarrosa, the pink mountain bell or fringed mountain bell, is a shrub which is endemic to the south-west of Western Australia.",enough,
+21,5ac4fc805542996feb3fe9b9,3,Which footballing city beat the Netherlands in the 1974 FIFA World Cup Final?,Munich,Football in Munich; 1974 FIFA World Cup Final,"[Football in Munich] Munich is one of the most successful footballing cities in Europe and the World with over 40 trophies, including Germany's victory in the 1974 FIFA World Cup Final.
+[1974 FIFA World Cup Final] The 1974 FIFA World Cup Final was the final match of the 1974 FIFA World Cup, the 10th FIFA World Cup, a competition to determine the world champion among national men's football sides.
+[1974 FIFA World Cup Final]  The match was contested by the Netherlands and West Germany, with the West Germans winning 2–1.","[1974 FIFA World Cup Final] EVIDENCE:
+- The match was contested by the Netherlands and West Germany, with the West Germans winning 2–1.
+
+---
+
+[1974 FIFA World Cup] EVIDENCE:
+- The host nation won the title beating the Netherlands in the final, 2–1.
+
+---
+
+[2006 FIFA World Cup] EVIDENCE:
+- It was the second time that Germany staged the competition (the first was in 1974 as West Germany and also a re-FIFA World Cup), and the tenth time that it was held in Europe.
+
+---
+
+[1974 FIFA World Cup qualification] EVIDENCE:
+- West Germany, as the hosts, and Brazil, as the defending champions, qualified automatically, leaving 14 spots open for competition.
+
+---
+
+[Football in Munich] EVIDENCE:
+- Munich is one of the most successful footballing cities in Europe and the World with over 40 trophies, including Germany's victory in the 1974 FIFA World Cup Final.",enough,
+22,5a8dd4f8554299068b959dfb,2,Who starred in the British gangster film in which Daragh O'Malley had one of his first roles?,Bob Hoskins and Helen Mirren,Daragh O'Malley; The Long Good Friday,"[Daragh O'Malley]  O'Malley first appeared in roles in the iconic films ""The Long Good Friday"" and ""Withnail and I"", leading guest roles in many UK television series including ""Tales of The Unexpected (TV Series)"", ""Waking The Dead"", ""Wire in the Blood"", ""Silent Witness"" and ""Vera"", and roles in Longitude, Cleopatra for ABC and The Magnificent Seven for CBS and in the US TV films 'Vendetta"", ""Camelot"" (TV Series) and ""Shaughnessy"".
+[The Long Good Friday] The Long Good Friday is a British gangster film starring Bob Hoskins and Helen Mirren.","[Daragh O'Malley] EVIDENCE:
+- O'Malley first appeared in roles in the iconic films ""The Long Good Friday"" and ""Withnail and I"", leading guest roles in many UK television series including ""Tales of The Unexpected (TV Series)"", ""Waking The Dead"", ""Wire in the Blood"", ""Silent Witness"" and ""Vera"", and roles in Longitude, Cleopatra for ABC and The Magnificent Seven for CBS and in the US TV films 'Vendetta"", ""Camelot"" (TV Series) and ""Shaughnessy"".
+
+---
+
+[Sharpe's Rifles (TV programme)] EVIDENCE:
+- Shown on ITV in 1993, the adaptation stars Sean Bean, Daragh O'Malley and Assumpta Serna.
+
+---
+
+[The Long Good Friday] EVIDENCE:
+- The Long Good Friday is a British gangster film starring Bob Hoskins and Helen Mirren.
+- It was voted at number 21 in the British Film Institute's list of the top 100 British films of the 20th century, and provided Bob Hoskins with his breakthrough film role.
+
+---
+
+[Brian Hall (actor)] EVIDENCE:
+- He played leading roles in police drama """" (1971–72), crime drama ""McVicar"" (1980), and sitcom ""You Must Be The Husband"" (1987). He also had several guest-starring roles in ""The Professionals"", ""The Long Good Friday"", ""The Bill"", ""London's Burning"", ""The Sweeney"" and ""Minder"" in Series 1 episode ""You Gotta Have Friends"".
+
+---
+
+[Dave King (actor)] EVIDENCE:
+- He is best remembered as the corrupt policeman, 'Parky', in the British gangster film, ""The Long Good Friday"" (1980).",enough,
+23,5ab68d55554299710c8d1ec3,2,Are both Matt Willis and The Mekons British?,no,Matt Willis; The Mekons,"[Matt Willis] Mathew James ""Matt"" Willis (born 8 May 1983), also previously known as Mattie Jay, is an English singer-songwriter, television presenter and actor, best known as the bassist and one of the vocalists of the pop punk band, Busted.
+[The Mekons] The Mekons are a British-American rock band.","[Matt Willis] EVIDENCE:
+- Mathew James ""Matt"" Willis (born 8 May 1983), also previously known as Mattie Jay, is an English singer-songwriter, television presenter and actor, best known as the bassist and one of the vocalists of the pop punk band, Busted.
+
+---
+
+[The Mekons] EVIDENCE:
+- The Mekons are a British-American rock band.
+- Formed in the late 1970s as an art collective, they are one of the longest-running and most prolific of the first-wave British punk rock bands.",enough,
+24,5ab28cfb554299340b525515,1,Axle Whitehead was a part of an American comedy-drama television series that is a remake of the British series with the same name set in what city?,Chicago,Axle Whitehead; Shameless (U.S. TV series),"[Axle Whitehead]  In 2015, Whitehead began playing the role of Davis, a musician, in the critically acclaimed Showtime series, ""Shameless"".
+[Shameless (U.S. TV series)] Shameless is an American comedy-drama television series which airs on Showtime.
+[Shameless (U.S. TV series)]  It is the remake of the British series of the same name.
+[Shameless (U.S. TV series)]  Set in Chicago, the series is filmed in Los Angeles, with the exterior scenes shot in Chicago.","[Shameless (U.S. TV series)] EVIDENCE:
+- It is the remake of the British series of the same name.
+- Set in Chicago, the series is filmed in Los Angeles, with the exterior scenes shot in Chicago.
+
+---
+
+[Axle Whitehead] EVIDENCE:
+- In 2015, Whitehead began playing the role of Davis, a musician, in the critically acclaimed Showtime series, ""Shameless"".",enough,
+25,5ab7d11a5542995dae37e9a7,1,Name the member of Ratt that has played music with Dario Seixas Filho and Firedome?,Stephen Pearcy,Dario Seixas; Stephen Pearcy,"[Dario Seixas]  Seixas has also toured with metal legend Stephen Pearcy of RATT, and is a current member of the bands Goodbye Thrill and Crown of Thorns.
+[Stephen Pearcy]  He has also been in the bands Firedome, Crystal Pystal, Arcade, Vicious Delite, Vertex.","[Dario Seixas] EVIDENCE:
+- Seixas has also toured with metal legend Stephen Pearcy of RATT, and is a current member of the bands Goodbye Thrill and Crown of Thorns.
+
+---
+
+[Stephen Pearcy] EVIDENCE:
+- He is best known as the founder, singer, and songwriter of the heavy metal band Ratt.
+- He has also been in the bands Firedome, Crystal Pystal, Arcade, Vicious Delite, Vertex.",enough,
+26,5a8c7f195542995e66a47622,1,"In addition to A Bayou Legend, how many other works did William Grant Still compose?","more than 150 works, including five symphonies and eight operas.",A Bayou Legend; William Grant Still,"[A Bayou Legend] A Bayou Legend is an American opera composed by William Grant Still, with a libretto by his wife and frequent collaborator, Verna Arvey.
+[William Grant Still] William Grant Still (May 11, 1895 – December 3, 1978) was an American composer, who composed more than 150 works, including five symphonies and eight operas.","[A Bayou Legend] EVIDENCE:
+- A Bayou Legend is an American opera composed by William Grant Still, with a libretto by his wife and frequent collaborator, Verna Arvey.
+
+---
+
+[William Grant Still] EVIDENCE:
+- William Grant Still (May 11, 1895 – December 3, 1978) was an American composer, who composed more than 150 works, including five symphonies and eight operas.",enough,
+27,5abbdf5d554299642a094b86,3,"For what show set in Dillon Texas did the show runner of ""Bates Motel"" work as a consulting producer on?",Friday Night Lights,Kerry Ehrin; Friday Night Lights (TV series),"[Kerry Ehrin] Kerry Anne Ehrin (born October 8, 1960) is an American screenwriter, showrunner, and producer.
+[Kerry Ehrin]  In 1990, she was nominated for the Primetime Emmy Award for Outstanding Comedy Series for her work on the ABC comedy-drama series ""The Wonder Years"".
+[Kerry Ehrin]  From 2006 until its ending in 2011, she worked as a consulting producer on the NBC drama series ""Friday Night Lights"".
+[Kerry Ehrin]  She was a showrunner of the A&E drama series ""Bates Motel"", which aired from 2013 to 2017.
+[Friday Night Lights (TV series)] Friday Night Lights is an American drama television series about a high school football team in the fictional town of Dillon, Texas.","[Psycho (franchise)] EVIDENCE:
+- Psycho is an American horror franchise consisting of six films loosely based on the ""Psycho"" novels by Robert Bloch, namely ""Psycho"", ""Psycho II"", ""Psycho III"", ""Bates Motel"", """", the 1998 remake of the original film, and additional merchandise spanning various media. The first film, ""Psycho"", was directed by filmmaker Alfred Hitchcock. Subsequently, another film related to the series was made: an Alfred Hitchcock biopic. Also, an independent documentary called ""The Psycho Legacy"" was released on October 19, 2010. It mostly focused on ""Psycho II"", ""Psycho III"" and """", but did cover the impact and legacy of the original film. A TV series, ""Bates Motel"", aired on A&E between 2013 and 2017, as a contemporary reboot to the first film set in a modern-day setting.
+
+---
+
+[Richard Rothstein] EVIDENCE:
+- He is also known for directing and writing the 1987 pilot ""Bates Motel"", which was a pilot intended for a TV series spin-off of ""Psycho"".
+
+---
+
+[Friday Night Lights (TV series)] EVIDENCE:
+- Friday Night Lights is an American drama television series about a high school football team in the fictional town of Dillon, Texas.
+
+---
+
+[Kerry Ehrin] EVIDENCE:
+- She was a showrunner of the A&E drama series ""Bates Motel"", which aired from 2013 to 2017.
+
+---
+
+[Bates Motel (TV series)] EVIDENCE:
+- It was developed by Carlton Cuse, Kerry Ehrin, and Anthony Cipriano, and is produced by Universal Television and American Genre for the cable network A&E.
+
+---
+
+[Dillon, Texas] EVIDENCE:
+- Dillon is a ghost town in Hopkins County, Texas, located four miles south of Saltillo.
+- The town was named after E.F. Dillon, who started operating the post office in his store in 1901.",enough,
+28,5ae2efcb55429928c423957b,3,What label released Julio José Iglesias de la Cueva's 2003 album?,Columbia Records,Divorcio; Julio Iglesias,"[Divorcio]  It was released in 2003 on Columbia Records.
+[Julio Iglesias] Julio José Iglesias de la Cueva (born 23 September 1943), better known as Julio Iglesias (] ), is a Spanish singer and songwriter.","[Julio Iglesias] EVIDENCE:
+- Julio José Iglesias de la Cueva (born 23 September 1943), better known as Julio Iglesias (] ), is a Spanish singer and songwriter.
+
+---
+
+[America (Julio Iglesias album)] EVIDENCE:
+- America is 1976 album by Julio Iglesias.
+
+---
+
+[Hey! (Julio Iglesias album)] EVIDENCE:
+- Hey! is an album by Julio Iglesias.
+
+---
+
+[Divorcio] EVIDENCE:
+- It was released in 2003 on Columbia Records.
+
+---
+
+[La Carretera] EVIDENCE:
+- La Carretera (The Road) is a studio album by Julio Iglesias.
+
+---
+
+[Raíces (Julio Iglesias album)] EVIDENCE:
+- Raíces is a studio album by Julio Iglesias, released in 1989.",enough,
+29,5a8f938a55429918e830d275,2,Approximately what percentage of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with?,17%,Princess Fragrant; Han Chinese,"[Princess Fragrant]  Its basis is the Fragrant Concubine, a Chinese legend about a Uighur girl from Kashgar who became a concubine of the Qianlong Emperor.
+[Princess Fragrant]  The cartoon was produced to improve relations between the Han Chinese and the Uighurs.
+[Han Chinese]  They constitute approximately 92% of the population of China, 95% of Taiwan (Han Taiwanese), 76% of Singapore, 23% of Malaysia and about 17% of the global population, making them the world's largest ethnic group with over 1.3 billion people.","[Princess Fragrant] EVIDENCE:
+- The cartoon was produced to improve relations between the Han Chinese and the Uighurs.
+
+---
+
+[Han Chinese] EVIDENCE:
+- They constitute approximately 92% of the population of China, 95% of Taiwan (Han Taiwanese), 76% of Singapore, 23% of Malaysia and about 17% of the global population, making them the world's largest ethnic group with over 1.3 billion people.
+
+---
+
+[Adivasi] EVIDENCE:
+- Adivasi make up 8.6% of India's population, or 104 million people, according to the 2011 census, and a large percentage of the Nepalese population.",enough,
+30,5a8f6d1155429918e830d21f,1,"Latrobe Brewing Company in Latrobe, Pennsylvania, founded in 1839, was one of the largest breweries in the United States and the maker of ""Rolling Rock"" beer, which merged later in 2004, into which brewing company that resulted from the merger between Belgium-based company Interbrew and Brazilian brewer AmBev?",InBev,Latrobe Brewing Company; InBev,"[Latrobe Brewing Company]  It was purchased by Labatt Brewing Company in 1987, which in turn was purchased in 1995 by the Belgian brewing conglomerate corporation Interbrew, which merged later into InBev in 2004.
+[InBev] InBev was a brewing company that resulted from the merger between Belgium-based company Interbrew and Brazilian brewer AmBev which took place in 2004.","[Latrobe Brewing Company] EVIDENCE:
+- It was purchased by Labatt Brewing Company in 1987, which in turn was purchased in 1995 by the Belgian brewing conglomerate corporation Interbrew, which merged later into InBev in 2004.
+
+---
+
+[Interbrew] EVIDENCE:
+- In 2004, Interbrew merged with Brazilian brewer AmBev to form InBev, which at the time became the largest brewer in the world by volume, with a 13% global market share.
+
+---
+
+[InBev] EVIDENCE:
+- InBev was a brewing company that resulted from the merger between Belgium-based company Interbrew and Brazilian brewer AmBev which took place in 2004.",enough,
+31,5ae805a2554299321098403f,2,American Ride is a studio album with one song that was a tribute to a basketball player who was elected to what in 2009?,National Collegiate Basketball Hall of Fame,American Ride (Toby Keith album); Wayman Tisdale,"[American Ride (Toby Keith album)] American Ride is the thirteenth studio album by American country music artist Toby Keith.
+[American Ride (Toby Keith album)]  The album includes 12 songs, 11 of which Keith wrote or co-wrote, and one of which is a tribute to Wayman Tisdale.
+[Wayman Tisdale] Wayman Lawrence Tisdale (June 9, 1964 – May 15, 2009) was an American professional basketball player in the NBA and a smooth jazz bass guitarist.
+[Wayman Tisdale]  A three-time All American at the University of Oklahoma, he was elected to the National Collegiate Basketball Hall of Fame in 2009.","[Wayman Tisdale] EVIDENCE:
+- A three-time All American at the University of Oklahoma, he was elected to the National Collegiate Basketball Hall of Fame in 2009.
+
+---
+
+[Kevin Johnson] EVIDENCE:
+- Elected in 2008 and reelected in 2012, Johnson is the first African American to serve in that office.
+
+---
+
+[American Ride (Toby Keith album)] EVIDENCE:
+- The album includes 12 songs, 11 of which Keith wrote or co-wrote, and one of which is a tribute to Wayman Tisdale.
+
+---
+
+[American Ride (song)] EVIDENCE:
+- It is the first single and the title track for Keith's 13th studio album, released in October 2009.
+- It became his 19th Number One hit on the chart dated October 10, 2009.
+
+---
+
+[Good Ride Cowboy] EVIDENCE:
+- The song is a tribute to Brooks' friend Chris LeDoux, champion rodeo bareback rider and country musician.",enough,
+32,5adc8fd45542994ed6169b8e,2,Are San Diego International Airport and McCarran International Airport located in the same state?,no,San Diego International Airport; McCarran International Airport,"[San Diego International Airport] San Diego International Airport (IATA: SAN, ICAO: KSAN, FAA LID: SAN) , formerly known as Lindbergh Field, is an international airport 3 mi northwest of Downtown San Diego, California, United States.
+[McCarran International Airport] McCarran International Airport (IATA: LAS, ICAO: KLAS, FAA LID: LAS) is the primary commercial airport serving the Las Vegas Valley, a major metropolitan area in the U.S. state of Nevada.","[San Diego International Airport] EVIDENCE:
+- San Diego International Airport (IATA: SAN, ICAO: KSAN, FAA LID: SAN) , formerly known as Lindbergh Field, is an international airport 3 mi northwest of Downtown San Diego, California, United States.
+- It is owned and operated by the San Diego County Regional Airport Authority.
+
+---
+
+[Southwest Florida International Airport] EVIDENCE:
+- The airport's market is Southwest Florida: Bonita Springs, Cape Coral, Captiva Island, Estero, Fort Myers, Marco Island, Naples and Sanibel Island.
+
+---
+
+[McCarran International Airport] EVIDENCE:
+- McCarran International Airport (IATA: LAS, ICAO: KLAS, FAA LID: LAS) is the primary commercial airport serving the Las Vegas Valley, a major metropolitan area in the U.S. state of Nevada.
+- It is located in Paradise, about 5 mi south of Downtown Las Vegas.
+
+---
+
+[Primaris Airlines] EVIDENCE:
+- Its main base was McCarran International Airport, Las Vegas.",enough,
+33,5ae65c485542996d980e7b0d,2,Pietà or Revolution by Night is a painting by an artist that died in what year?,1976,Pietà or Revolution by Night; Max Ernst,"[Pietà or Revolution by Night] Pietà or Revolution by Night (Pietà ou La révolution la nuit) (1923) is a painting by German surrealist and Dadaist Max Ernst.
+[Max Ernst] Max Ernst (2 April 1891 – 1 April 1976) was a German painter, sculptor, graphic artist, and poet.","[Pietà or Revolution by Night] EVIDENCE:
+- Pietà or Revolution by Night (Pietà ou La révolution la nuit) (1923) is a painting by German surrealist and Dadaist Max Ernst.
+
+---
+
+[Drip painting] EVIDENCE:
+- This style of action painting was experimented with in the first half of the twentieth century by such artists as Francis Picabia, André Masson and Max Ernst, who employed drip painting in his works ""The Bewildered Planet"", and ""Young Man Intrigued by the Flight of a Non-Euclidean Fly"" (1942).
+
+---
+
+[Max Ernst] EVIDENCE:
+- Max Ernst (2 April 1891 – 1 April 1976) was a German painter, sculptor, graphic artist, and poet.",enough,
+34,5ade1fa85542997c77aded5a,4,Kim Bo-mi is known for appearing in supporting roles in films and television dramas notably this blockbuster 2011 South Korean comedy-drama film that was directed by who,Kang Hyeong-cheol,Kim Bo-mi; Sunny (2011 film),"[Kim Bo-mi]  She has since appeared in supporting roles in films and television dramas, notably the blockbuster film ""Sunny"" (2011) and the popular dramedy ""My Love from the Star"" (2013).
+[Sunny (2011 film)] Sunny () is a 2011 South Korean comedy-drama film.
+[Sunny (2011 film)]  It is the second film by writer-director Kang Hyeong-cheol, who previously directed ""Scandal Makers"" (2008).","[Kim Bo-mi] EVIDENCE:
+- She has since appeared in supporting roles in films and television dramas, notably the blockbuster film ""Sunny"" (2011) and the popular dramedy ""My Love from the Star"" (2013).
+
+---
+
+[Amen (2011 film)] EVIDENCE:
+- Amen is a 2011 South Korean drama film written and directed by Kim Ki-duk, starring Kim Ye-na.
+
+---
+
+[Sunny (2011 film)] EVIDENCE:
+- Sunny () is a 2011 South Korean comedy-drama film.
+- It is the second film by writer-director Kang Hyeong-cheol, who previously directed ""Scandal Makers"" (2008).
+
+---
+
+[Moon Chae-won] EVIDENCE:
+- 2011 marked Moon's career breakthrough, with leading roles in the television period drama ""The Princess' Man"" and the action blockbuster ""War of the Arrows""; both were critical and commercial hits.
+
+---
+
+[Jang Hang-jun] EVIDENCE:
+- In 2011, he turned to the small screen, co-wrote and directed ""Sign"", a medical crime investigation drama starring Park Shin-yang and Kim Ah-joong.
+
+---
+
+[Stopped on Track] EVIDENCE:
+- The win was shared with the South Korean film ""Arirang"", directed by Kim Ki-duk.
+
+---
+
+[The Foul King] EVIDENCE:
+- The Foul King () is a 2000 South Korean comedy-drama film, written and directed by Kim Jee-woon.",enough,
+35,5a81d0f05542990a1d231ed7,4,Do Super Furry Animals and Social Distortion have the same amount of current band members?,yes,Super Furry Animals; Social Distortion,"[Super Furry Animals]  Since their formation in Cardiff, Wales in 1993, the band has consisted of Gruff Rhys (lead vocals, guitar), Huw Bunford (lead guitar, vocals), Guto Pryce (bass guitar), Cian Ciaran (keyboards, synthesisers, various electronics, occasional guitar, vocals) and Dafydd Ieuan (drums, vocals).
+[Social Distortion]  The band currently consists of Mike Ness (lead vocals, lead guitar), Jonny Wickersham (rhythm guitar, backing vocals), Brent Harding (bass, backing vocals), David Hidalgo Jr. (drums), and David Kalish (keyboards).","[Super Furry Animals] EVIDENCE:
+- Since their formation in Cardiff, Wales in 1993, the band has consisted of Gruff Rhys (lead vocals, guitar), Huw Bunford (lead guitar, vocals), Guto Pryce (bass guitar), Cian Ciaran (keyboards, synthesisers, various electronics, occasional guitar, vocals) and Dafydd Ieuan (drums, vocals).
+
+---
+
+[Super Furry Animals discography] EVIDENCE:
+- The discography of Super Furry Animals, a Welsh indie rock band, consists of nine studio albums, four extended plays, twenty three singles and three video albums.
+
+---
+
+[List of Social Distortion band members] EVIDENCE:
+- Social Distortion is an American punk rock band which currently consists of vocalist and guitarist Mike Ness, guitarist Jonny ""2 Bags"" Wickersham, bassist Brent Harding and drummer David Hidalgo Jr..
+
+---
+
+[Social Distortion] EVIDENCE:
+- Social Distortion is an American punk rock band formed in 1978 in Fullerton, California.
+- The band currently consists of Mike Ness (lead vocals, lead guitar), Jonny Wickersham (rhythm guitar, backing vocals), Brent Harding (bass, backing vocals), David Hidalgo Jr. (drums), and David Kalish (keyboards).
+
+---
+
+[Pete Fowler] EVIDENCE:
+- Pete Fowler (born 1969 in Cardiff) is a Welsh artist best known for his artwork for the Welsh band Super Furry Animals and his Monsterism toys and goods.
+
+---
+
+[Hey Venus!] EVIDENCE:
+- It was released on 27 August 2007 in the United Kingdom.
+
+---
+
+[Futurology (song)] EVIDENCE:
+- The song features keyboards from Super Furry Animals member Cian Ciaran.
+
+---
+
+[Fuzzy Logic (Super Furry Animals album)] EVIDENCE:
+- Fuzzy Logic is the debut album by the Welsh rock band Super Furry Animals.
+
+---
+
+[Cian Ciaran] EVIDENCE:
+- Cian Ciarán (born 16 June 1976 in Bangor, Wales) is a Welsh musician best known as the keyboard player in the band Super Furry Animals.",enough,
+36,5ab451f85542991779162c6c,3,What are both Quietdrive and Supergrass?,rock band,Supergrass; Quietdrive,"[Supergrass] Supergrass were an English rock band, formed in 1993 in Oxford.
+[Quietdrive] Quietdrive is an alternative rock band based in Hopkins, Minnesota that formed in 2002.","[Quietdrive] EVIDENCE:
+- Quietdrive is an alternative rock band based in Hopkins, Minnesota that formed in 2002.
+- Their third full-length album, titled ""Quietdrive"", debuted on December 14, 2010 and their full-length album, titled ""Up or Down"", on April 24, 2012.
+
+---
+
+[Quietdrive (EP)] EVIDENCE:
+- Quietdrive EP by Quietdrive was released on August 4, 2004 under Epic Records.
+
+---
+
+[Grace (Supergrass song)] EVIDENCE:
+- ""Grace"" is a song by the Britpop band Supergrass.
+
+---
+
+[Supergrass (album)] EVIDENCE:
+- Supergrass is the third album by the English alternative rock band Supergrass.
+- It was released in the UK on 20 September 1999 and reached #3.
+
+---
+
+[Supergrass] EVIDENCE:
+- Supergrass were an English rock band, formed in 1993 in Oxford.
+- The band consisted of brothers Gaz (guitar and lead vocals) and Rob Coombes (keyboards and backing vocals), Mick Quinn (bass and backing vocals) and Danny Goffey (drums and backing vocals).",enough,
+37,5a81d0f05542990a1d231ed7,2,Do Super Furry Animals and Social Distortion have the same amount of current band members?,yes,Super Furry Animals; Social Distortion,"[Super Furry Animals]  Since their formation in Cardiff, Wales in 1993, the band has consisted of Gruff Rhys (lead vocals, guitar), Huw Bunford (lead guitar, vocals), Guto Pryce (bass guitar), Cian Ciaran (keyboards, synthesisers, various electronics, occasional guitar, vocals) and Dafydd Ieuan (drums, vocals).
+[Social Distortion]  The band currently consists of Mike Ness (lead vocals, lead guitar), Jonny Wickersham (rhythm guitar, backing vocals), Brent Harding (bass, backing vocals), David Hidalgo Jr. (drums), and David Kalish (keyboards).","[Super Furry Animals] EVIDENCE:
+- Since their formation in Cardiff, Wales in 1993, the band has consisted of Gruff Rhys (lead vocals, guitar), Huw Bunford (lead guitar, vocals), Guto Pryce (bass guitar), Cian Ciaran (keyboards, synthesisers, various electronics, occasional guitar, vocals) and Dafydd Ieuan (drums, vocals).
+
+---
+
+[Super Furry Animals discography] EVIDENCE:
+- The discography of Super Furry Animals, a Welsh indie rock band, consists of nine studio albums, four extended plays, twenty three singles and three video albums.
+
+---
+
+[List of Social Distortion band members] EVIDENCE:
+- Social Distortion is an American punk rock band which currently consists of vocalist and guitarist Mike Ness, guitarist Jonny ""2 Bags"" Wickersham, bassist Brent Harding and drummer David Hidalgo Jr..
+
+---
+
+[Social Distortion] EVIDENCE:
+- Social Distortion is an American punk rock band formed in 1978 in Fullerton, California.
+- The band currently consists of Mike Ness (lead vocals, lead guitar), Jonny Wickersham (rhythm guitar, backing vocals), Brent Harding (bass, backing vocals), David Hidalgo Jr. (drums), and David Kalish (keyboards).",enough,
+38,5abaa25155429901930fa868,2,What nationality was the person who wrote the music for Soft Flowing Avon?,English,Soft Flowing Avon; Thomas Arne,"[Soft Flowing Avon] Soft Flowing Avon was a 1769 song with music written by Thomas Arne and lyrics by David Garrick.
+[Thomas Arne] Thomas Augustine Arne ( ; 12 March 1710, London – 5 March 1778, London) was an English composer, best known for the patriotic song ""Rule Britannia"".","[Soft Flowing Avon] EVIDENCE:
+- Soft Flowing Avon was a 1769 song with music written by Thomas Arne and lyrics by David Garrick.
+
+---
+
+[Shakespeare Jubilee] EVIDENCE:
+- Thomas Arne composed the song ""Soft Flowing Avon"" for the Jubilee.
+
+---
+
+[Thomas Arne] EVIDENCE:
+- Thomas Augustine Arne ( ; 12 March 1710, London – 5 March 1778, London) was an English composer, best known for the patriotic song ""Rule Britannia"".
+- Arne was the leading British theatre composer of the 18th century, working at Drury Lane and Covent Garden.",enough,
+39,5ae08d0655429945ae9593b4,4,"Mudvayne's single ""Happy?"" was the theme song of a PPV event that was held in what city?",Las Vegas,Happy? (Mudvayne song); Vengeance (2005),"[Happy? (Mudvayne song)]  The song was the theme song of ""WWE Vengeance 2005"" and has been played as a commercial bumper track for ""The Jim Rome Show"".
+[Vengeance (2005)] Vengeance (2005) was a professional wrestling pay-per-view (PPV) event produced by World Wrestling Entertainment (WWE) and presented by THQ's ""Juiced"", which took place on June 26, 2005, at the Thomas & Mack Center in Las Vegas, Nevada.","[Happy? (Mudvayne song)] EVIDENCE:
+- The song was the theme song of ""WWE Vengeance 2005"" and has been played as a commercial bumper track for ""The Jim Rome Show"".
+
+---
+
+[WWE Night of Champions] EVIDENCE:
+- Vengeance took over WWF Fully Loaded's scheduled date in July 2002 and later moved to June in 2005, switching schedules with The Great American Bash.
+
+---
+
+[Vengeance (2005)] EVIDENCE:
+- Vengeance (2005) was a professional wrestling pay-per-view (PPV) event produced by World Wrestling Entertainment (WWE) and presented by THQ's ""Juiced"", which took place on June 26, 2005, at the Thomas & Mack Center in Las Vegas, Nevada.
+
+---
+
+[Vengeance (2002)] EVIDENCE:
+- Vengeance (2002) was a professional wrestling pay-per-view (PPV) event produced by World Wrestling Entertainment (WWE), which took place on July 21, 2002, at the Joe Louis Arena in Detroit, Michigan.
+
+---
+
+[Vengeance (2003)] EVIDENCE:
+- Vengeance (2003) was a professional wrestling pay-per-view (PPV) event produced by World Wrestling Entertainment (WWE) and presented by Eidos Interactive's """", which took place on July 27, 2003 at the Pepsi Center in Denver, Colorado.
+
+---
+
+[Victim (Eighteen Visions song)] EVIDENCE:
+- The song was featured as the theme song to WWE Vengeance, and has had much airplay on the radio stations.
+
+---
+
+[Vengeance (2004)] EVIDENCE:
+- It was presented by AT&T and took place on July 11, 2004, from the Hartford Civic Center in Hartford, Connecticut and featured talent from the Raw brand.",enough,
+40,5a79272c55429907847277ce,1,"The Trials of Nikki Hill is a legal thriller written by Dick Lochte and which American lawyer, author, actor, lecturer, and practicing attorney?","Christopher Allen ""Chris"" Darden",The Trials of Nikki Hill; Christopher Darden,"[The Trials of Nikki Hill] The Trials of Nikki Hill is a legal thriller written by Christopher Darden and Dick Lochte, and published Time Warner Company in 1999.
+[Christopher Darden] Christopher Allen ""Chris"" Darden (born April 7, 1956) is an American lawyer, author, actor, lecturer, and practicing attorney.","[The Trials of Nikki Hill] EVIDENCE:
+- The Trials of Nikki Hill is a legal thriller written by Christopher Darden and Dick Lochte, and published Time Warner Company in 1999.
+
+---
+
+[Christopher Darden] EVIDENCE:
+- Christopher Allen ""Chris"" Darden (born April 7, 1956) is an American lawyer, author, actor, lecturer, and practicing attorney.",enough,
+41,5ae7d4ca554299540e5a5658,2,In what year was the actress who portrayed Tiffany Valentine-Ray born?,1958,Tiffany (Child's Play); Jennifer Tilly,"[Tiffany (Child's Play)]  She is portrayed by Jennifer Tilly in both live-action and voiceover in ""Bride of Chucky"", ""Seed of Chucky"" and ""Curse of Chucky"".
+[Jennifer Tilly] Jennifer Tilly (born Jennifer Ellen Chan; September 16, 1958) is an American-Canadian actress and poker player.","[Tiffany (Child's Play)] EVIDENCE:
+- She is portrayed by Jennifer Tilly in both live-action and voiceover in ""Bride of Chucky"", ""Seed of Chucky"" and ""Curse of Chucky"".
+
+---
+
+[Tifanie Christun] EVIDENCE:
+- Tifanie Christun (born February 27, 1972) is an American voice actress.
+
+---
+
+[Jennifer Tilly] EVIDENCE:
+- Jennifer Tilly (born Jennifer Ellen Chan; September 16, 1958) is an American-Canadian actress and poker player.
+- Her other film roles include ""Let It Ride""",enough,
+42,5a870bf6554299211dda2bb5,2,Debbie Fields husband is associated with what hotel chain based in Atlanta Georgia?,Holiday Inn,Debbi Fields; Holiday Inn,"[Debbi Fields] Debbi Fields (born September 18, 1956) is the founder and spokesperson of Mrs. Fields Bakeries.
+[Debbi Fields]  She currently lives in Nashville, Tennessee, with her husband, former Holiday Inn and Harrah's CEO Michael Rose.
+[Holiday Inn] Holiday Inn is an American brand of hotels, and a subsidiary of InterContinental Hotels Group.
+[Holiday Inn]  The hotel chain is based in Atlanta, Georgia.","[Debbi Fields] EVIDENCE:
+- She currently lives in Nashville, Tennessee, with her husband, former Holiday Inn and Harrah's CEO Michael Rose.
+
+---
+
+[Taylor Stadium] EVIDENCE:
+- The stadium was named for Mizzou alumnus Ralph Taylor and his wife Debbie, who gave a donation to build the stadium.
+
+---
+
+[Holiday Inn] EVIDENCE:
+- Holiday Inn is an American brand of hotels, and a subsidiary of InterContinental Hotels Group.
+- The hotel chain is based in Atlanta, Georgia.",enough,
+43,5ab766e75542993667793fd0,4,"What was the job title of this American engineer and former astronaut aboard Apollo 11, who inspired the musical Moon Landing?",Lunar Module Pilot,Moon Landing (music drama); Buzz Aldrin,"[Moon Landing (music drama)] Moon Landing is a musical with book, lyrics and music by Stephen Edwards.
+[Moon Landing (music drama)]  The story, from an original idea and synopsis by Justin Fleming, is based on the American Space Race and the Apollo 11 spaceflight which on July 20, 1969 landed the first humans on the Moon and is seen through the eyes of Buzz Aldrin, the second man to walk on the moon.
+[Buzz Aldrin] Buzz Aldrin (born Edwin Eugene Aldrin Jr.; January 20, 1930) is an American engineer and former astronaut.
+[Buzz Aldrin]  As the Lunar Module Pilot on Apollo 11, he was one of the first two humans to land on the Moon, and the second person to walk on it.","[Alan Bean] EVIDENCE:
+- Alan LaVern Bean (born March 15, 1932), (CAPT, USN, Ret.), is an American former naval officer and Naval Aviator, aeronautical engineer, test pilot, and NASA astronaut; he was the fourth person to walk on the Moon.
+- He was selected to become an astronaut by NASA in 1963 as part of Astronaut Group 3.
+- After retiring from the United States Navy in 1975 and NASA in 1981, he pursued his interest in painting, depicting various space-related scenes and documenting his own experiences in space as well as that of his fellow Apollo program astronauts.
+
+---
+
+[Paul Calle] EVIDENCE:
+- The sole artist hired by NASA to cover the Apollo 11 astronauts up close, Calle designed the 10-cent stamp that commemorated the first manned moon landing; it depicted an astronaut stepping onto the moon from the lunar module, with the Earth visible over the moon's horizon.
+
+---
+
+[Moon Landing (music drama)] EVIDENCE:
+- The story, from an original idea and synopsis by Justin Fleming, is based on the American Space Race and the Apollo 11 spaceflight which on July 20, 1969 landed the first humans on the Moon and is seen through the eyes of Buzz Aldrin, the second man to walk on the moon.
+
+---
+
+[Michael Collins (astronaut)] EVIDENCE:
+- His second spaceflight was as the Command Module Pilot for Apollo 11.
+
+---
+
+[Fred Haise] EVIDENCE:
+- Fred Wallace Haise Jr. ( ; born November 14, 1933) is an American former NASA astronaut, fighter pilot with the U.S. Marine Corps and the U.S. Air Force and test pilot.
+
+---
+
+[Buzz Aldrin] EVIDENCE:
+- As the Lunar Module Pilot on Apollo 11, he was one of the first two humans to land on the Moon, and the second person to walk on it.
+
+---
+
+[Buzz Aldrin, hvor ble det av deg i alt mylderet?] EVIDENCE:
+- He looks upon astronaut Buzz Aldrin, the second man on the Moon, as his role model, and tries to live up to what he thinks Aldrin would do in any given situation.
+
+---
+
+[Return to Earth (film)] EVIDENCE:
+- The film stars Cliff Robertson as astronaut Buzz Aldrin and Shirley Knight as Joan Aldrin.
+
+---
+
+[Apollo 11] EVIDENCE:
+- Mission commander Neil Armstrong and pilot Buzz Aldrin, both American, landed the lunar module ""Eagle"" on July 20, 1969, at 20:18 UTC.
+- Armstrong became the first to step onto the lunar surface six hours after landing on July 21 at 02:56:15 UTC; Aldrin joined him about 20 minutes later.",enough,
+44,5ae6ca1a55429908198fa6be,2,How many retailers are there in the Souk across from The Dubai Textile Souk?,over 300 retailers,Dubai Textile Souk; Dubai Gold Souk,"[Dubai Textile Souk] The Dubai Textile Souk (Arabic: سوق الغزل والنسيج‎ ‎ ; also known as the Old Textile Souk) is a traditional souq (market) of textile products located in Dubai's historic Bur Dubai neighbourhood.
+[Dubai Textile Souk]  Opposite to the textile souk on the other side of the Dubai Creek lie the Dubai Spice Souk and Dubai Gold Souk in Deira, accessible via the creek by special abra boats.
+[Dubai Gold Souk]  The souk consists of over 300 retailers, most of whom are jewellery traders.","[Dubai Textile Souk] EVIDENCE:
+- Opposite to the textile souk on the other side of the Dubai Creek lie the Dubai Spice Souk and Dubai Gold Souk in Deira, accessible via the creek by special abra boats.
+
+---
+
+[Dubai Gold Souk] EVIDENCE:
+- The souk consists of over 300 retailers, most of whom are jewellery traders.
+
+---
+
+[Al Hamriya, Dubai] EVIDENCE:
+- Al Hamriya (Arabic: اﻟﺤﻤﺮﻳﺔ‎ ‎ ) is a locality in Dubai, United Arab Emirates (UAE).
+- It is located in western Dubai, along Dubai Creek in Bur Dubai.
+- Dubai Creek is to the north; the locality of Al Souk Al Kabir and Umm Hurair are located to its west and east, respectively.
+
+---
+
+[Al Rifa] EVIDENCE:
+- Al Rifa (Arabic: الرفاعة‎ ‎ ), also spelled Al Raffa, is a locality in Dubai, United Arab Emirates (UAE).",enough,
+45,5ae5365d5542992663a4f16d,4,In what state was the university Darryl Carlton played for?,Florida,Darryl Carlton; University of Tampa,"[Darryl Carlton]  He was a 1st round selection (23rd overall pick) in the 1975 NFL Draft out of the University of Tampa by the Miami Dolphins.
+[University of Tampa] The University of Tampa (UT), is a private co-educational university in Downtown Tampa, Florida, United States.","[Darryl Carlton] EVIDENCE:
+- He was a 1st round selection (23rd overall pick) in the 1975 NFL Draft out of the University of Tampa by the Miami Dolphins.
+
+---
+
+[Daryl Gutterson] EVIDENCE:
+- Darryl Gutterson (born 8 May 1953) is a former Australian rules footballer who played for Carlton in the VFL.
+
+---
+
+[2013 NCBA Division I World Series] EVIDENCE:
+- The 2013 National Club Baseball Association (NCBA) Division I World Series was played at University of Tampa Baseball Stadium in Tampa, FL from May 24 to May 30.
+
+---
+
+[2014 NCBA Division I World Series] EVIDENCE:
+- The 2014 National Club Baseball Association (NCBA) Division I World Series was played at University of Tampa Baseball Stadium in Tampa, FL from May 23 to May 29.
+
+---
+
+[University Park, Pennsylvania] EVIDENCE:
+- University Park is the name given to the Pennsylvania State University's flagship campus, and University Park, Pennsylvania is the postal address used by Penn State.
+
+---
+
+[University of Tampa] EVIDENCE:
+- The University of Tampa (UT), is a private co-educational university in Downtown Tampa, Florida, United States.
+
+---
+
+[Dennis Fryzel] EVIDENCE:
+- Dennis Fryzel (February 21, 1942 – July 6, 2009) was the last head football coach at the University of Tampa.
+
+---
+
+[1972 Fresno State Bulldogs football team] EVIDENCE:
+- The team was led by head coach Darryl Rogers, in his seventh (and last) year, and they played their home games at Ratcliffe Stadium on the campus of Fresno City College in Fresno, California.
+
+---
+
+[1968 Tampa Spartans football team] EVIDENCE:
+- The 1968 Tampa Spartans football team represented the University of Tampa in the 1968 college football season.",enough,
+46,5ae65d0b5542992ae0d162fb,3,What is Chinese name for the science fiction prequel to an American neo-noir science fiction film directed by Denis Villeneuve?,2048: No Escape or 2048: Nowhere to Escape,2048: Nowhere to Run; Blade Runner 2049,"[2048: Nowhere to Run] 2048: Nowhere to Run (known in Chinese and Taiwanese territories as 2048: No Escape or 2048: Nowhere to Escape; alteratively known as Blade Runner 2048) is a 2017 American neo-noir science fiction short film acting as a prequel to the feature film ""Blade Runner 2049"" and the sequel to short film """"; it was released on August 30, 2017, less than one month before the release of the feature film, and features Dave Bautista as ""Blade Runner 2049"" character Sapper Morton, alongside Orion Ben.
+[Blade Runner 2049] Blade Runner 2049 is an upcoming American neo-noir science fiction film directed by Denis Villeneuve and written by Hampton Fancher and Michael Green.","[Blade Runner 2049] EVIDENCE:
+- Blade Runner 2049 is an upcoming American neo-noir science fiction film directed by Denis Villeneuve and written by Hampton Fancher and Michael Green.
+
+---
+
+[Ridley Scott] EVIDENCE:
+- Following his commercial breakthrough with the science-fiction horror film ""Alien"" (1979), his best known works include the neo-noir dystopian science fiction film ""Blade Runner"" (1982), historical drama and Best Picture Oscar winner ""Gladiator"" (2000), and science fiction film ""The Martian"" (2015).
+
+---
+
+[2048: Nowhere to Run] EVIDENCE:
+- 2048: Nowhere to Run (known in Chinese and Taiwanese territories as 2048: No Escape or 2048: Nowhere to Escape; alteratively known as Blade Runner 2048) is a 2017 American neo-noir science fiction short film acting as a prequel to the feature film ""Blade Runner 2049"" and the sequel to short film """"; it was released on August 30, 2017, less than one month before the release of the feature film, and features Dave Bautista as ""Blade Runner 2049"" character Sapper Morton, alongside Orion Ben. The film was written by Hampton Fancher and Michael Green, who also wrote the feature film, and directed by Luke Scott, whose father Ridley Scott directed the original ""Blade Runner"" and is executive producer on the sequel ""Blade Runner 2049"".
+
+---
+
+[2036: Nexus Dawn] EVIDENCE:
+- 2036: Nexus Dawn (known in Chinese and Taiwanese territories as 2036: Clone Era, 2036: Chain Dawn, or 2036: Copy of the Times; alteratively known as Blade Runner 2036) is a 2017 American neo-noir science fiction short film acting as a prequel to the feature film ""Blade Runner 2049""; it was released on August 30, 2017, less than two months before the release of the feature film, and features Jared Leto as ""Blade Runner 2049"" character Niander Wallace, alongside Benedict Wong.
+
+---
+
+[Blade Runner Black Out 2022] EVIDENCE:
+- Blade Runner Black Out 2022 is a neo-noir cyberpunk anime short film prequel directed by Shinichiro Watanabe, debuting on September 27, 2017 on Crunchyroll, serving as a prequel to ""Blade Runner 2049"".
+
+---
+
+[Orion Ben] EVIDENCE:
+- Orion Ben (Hebrew: אוריאן בן‎ ‎ ) is a British and Israeli actress best known for portraying Varde in the BBC Four series ""Detectorists"" and her appearances in the second ""Blade Runner 2049"" prequel short film """" and ""Call the Midwife"".
+
+---
+
+[Blade Runner] EVIDENCE:
+- Blade Runner is a 1982 American neo-noir science fiction film directed by Ridley Scott and starring Harrison Ford, Rutger Hauer, Sean Young, and Edward James Olmos.
+- Set in a dystopian Los Angeles in 2019, the story depicts a future in which bioengineered androids known as replicants are manufactured by the powerful Tyrell Corporation to work on off-world colonies.",enough,
+47,5abc341e554299114383a100,2,The father of Pietro de' Medici was the Duke of Florence between what years?,1537 until 1569,"Pietro de' Medici; Cosimo I de' Medici, Grand Duke of Tuscany","[Pietro de' Medici] Don Pietro de' Medici (3 June 1554 – 25 April 1604) was the youngest son of Cosimo I de' Medici, Grand Duke of Tuscany and Eleonora di Toledo.
+[Cosimo I de' Medici, Grand Duke of Tuscany] Cosimo I de' Medici (12 June 1519 – 21 April 1574) was the second Duke of Florence from 1537 until 1569, when he became the first Grand Duke of Tuscany.","[Pietro de' Medici] EVIDENCE:
+- Don Pietro de' Medici (3 June 1554 – 25 April 1604) was the youngest son of Cosimo I de' Medici, Grand Duke of Tuscany and Eleonora di Toledo.
+
+---
+
+[Taddea Malaspina] EVIDENCE:
+- She was the mistress of Alessandro de' Medici, Duke of Florence from the early 1530s to about 1537 and was likely the mother of at least two of his children, Giulio di Alessandro de' Medici and Giulia de' Medici.
+
+---
+
+[Giovanni di Bicci de' Medici] EVIDENCE:
+- He was the father of Cosimo de' Medici (""Pater Patriae""), grandfather of Piero di Cosimo de' Medici, great-grandfather of Lorenzo de' Medici (the Magnificent) and great-great-great-grandfather of Cosimo I de' Medici, Grand Duke of Tuscany.
+
+---
+
+[Eleonora di Garzia di Toledo] EVIDENCE:
+- Eleonora di Garzia di Toledo (March 1553 – 11 July 1576), more often known as ""Leonora"" or ""Dianora"", was the daughter of García Álvarez de Toledo, 4th Marquis of Villafranca, Duke of Fernandina, and the wife of Don Pietro de' Medici, a son of Cosimo I de' Medici, Grand Duke of Tuscany.
+
+---
+
+[Cosimo I de' Medici, Grand Duke of Tuscany] EVIDENCE:
+- Cosimo I de' Medici (12 June 1519 – 21 April 1574) was the second Duke of Florence from 1537 until 1569, when he became the first Grand Duke of Tuscany.
+
+---
+
+[Battle of Montemurlo] EVIDENCE:
+- On 1 or 2 August 1537 (both dates are given in sources), near the Tuscan village of Montemurlo, the forces of the newly installed Duke Cosimo I of Florence defeated a hastily organized army of those who wished to overthrow the Medici and restore the Republic of Florence.
+- The victory led to the decision of Emperor Charles V to formally recognize Cosimo as Duke of Florence on 30 September 1537.
+
+---
+
+[Alessandro de' Medici, Duke of Florence] EVIDENCE:
+- Alessandro de' Medici (22 June 1510 – 6 January 1537) called ""il Moro"" (""the Moor""), Duke of Penne and also Duke of Florence (from 1532), was ruler of Florence from 1531 until 1537.",enough,
+48,5ab2cb3055429916697740de,1,By how many days per decade has the melt season lengthened in the shallowest of the world's major oceans?,5 days per decade,Arctic sea ice decline; Arctic Ocean,"[Arctic sea ice decline]  It has been established that the region is at its warmest for at least 40,000 years and the Arctic-wide melt season has lengthened at a rate of 5 days per decade (from 1979 to 2013), dominated by a later autumn freezeup.
+[Arctic Ocean] The Arctic Ocean is the smallest and shallowest of the world's five major oceans.","[Arctic sea ice decline] EVIDENCE:
+- It has been established that the region is at its warmest for at least 40,000 years and the Arctic-wide melt season has lengthened at a rate of 5 days per decade (from 1979 to 2013), dominated by a later autumn freezeup.
+
+---
+
+[Arctic Ocean] EVIDENCE:
+- The Arctic Ocean is the smallest and shallowest of the world's five major oceans.",enough,
+49,5ae0dd875542993d6555ec70,1,What Battle which was part of operation gothic serpant did Gary Gordon recieve a Medal of Honor?,The Battle of Mogadishu,Gary Gordon; Battle of Mogadishu (1993),"[Gary Gordon]  Together with his comrade, Sergeant First Class Randy Shughart, Gordon was posthumously awarded the Medal of Honor for actions he performed during the Battle of Mogadishu in October 1993.
+[Battle of Mogadishu (1993)] The Battle of Mogadishu or Day of the Rangers (Somali: ""Maalintii Rangers"" ), was part of Operation Gothic Serpent.","[Gary Gordon] EVIDENCE:
+- Together with his comrade, Sergeant First Class Randy Shughart, Gordon was posthumously awarded the Medal of Honor for actions he performed during the Battle of Mogadishu in October 1993.
+
+---
+
+[Battle of Mogadishu (1993)] EVIDENCE:
+- The Battle of Mogadishu or Day of the Rangers (Somali: ""Maalintii Rangers"" ), was part of Operation Gothic Serpent.
+- It was fought on 3–4 October 1993, in Mogadishu, Somalia, between forces of the United States—supported by UNOSOM II—and Somali militiamen loyal to the self-proclaimed president-to-be Mohamed Farrah Aidid, who had support from armed fighters.",enough,
+50,5a8467cf5542992ef85e23e6,1,Film critic Paul Harris appears on commercial radio stations 3AW and 3RRR in which Australian city? ,Melbourne,Paul Harris (film critic); 3AW,"[Paul Harris (film critic)] Paul Harris, born in 1950 in Melbourne and educated at Assumption College, Kilmore is a film critic, who appears on radio stations 3RRR and 3AW.
+[3AW] 3AW is a talkback radio station based in Melbourne.","[Paul Harris (film critic)] EVIDENCE:
+- Paul Harris, born in 1950 in Melbourne and educated at Assumption College, Kilmore is a film critic, who appears on radio stations 3RRR and 3AW.
+
+---
+
+[3AW] EVIDENCE:
+- 3AW is a talkback radio station based in Melbourne.
+- It began transmission on 22 February 1932 as Melbourne's fifth commercial radio station.",enough,
+51,5a7d3ede5542991319bc937d,1,Who is this American basketball coach who previously served as a coach at Montana Tech and led the Houston Cougars men's basketball team during the season when the team finished in tenth and lost to Tulsa?,Kelvin Sampson,2014–15 Houston Cougars men's basketball team; Kelvin Sampson,"[2014–15 Houston Cougars men's basketball team]  It was their first season under head coach Kelvin Sampson and second as members of the American Athletic Conference.
+[2014–15 Houston Cougars men's basketball team]  Their record was 13–19, and 4–14 in conference play to finish in tenth place.
+[2014–15 Houston Cougars men's basketball team]  They advanced to the quarterfinals of the 2015 American Conference Tournament, where they lost to Tulsa.
+[Kelvin Sampson] Kelvin Matthew Sampson (born October 5, 1955) is an American basketball coach who is currently the head coach of the Houston Cougars men's basketball team.
+[Kelvin Sampson]  He was a head coach at Montana Tech from 1981 to 1985, Washington State University from 1987 to 1994, the University of Oklahoma from 1994 to 2006, and Indiana University 2006 to 2008.","[2014–15 Houston Cougars men's basketball team] EVIDENCE:
+- Their record was 13–19, and 4–14 in conference play to finish in tenth place.
+- They advanced to the quarterfinals of the 2015 American Conference Tournament, where they lost to Tulsa.",not enough,
+52,5ae1e086554299422ee996b6,1,What job did both Elizabeth Bishop and Nelson DeMille have?,writer,Elizabeth Bishop; Nelson DeMille,"[Elizabeth Bishop] Elizabeth Bishop (February 8, 1911 – October 6, 1979) was an American poet and short-story writer.
+[Nelson DeMille] Nelson Richard DeMille (born August 23, 1943) is an American author of action adventure and suspense novels.","[Elizabeth Bishop House] EVIDENCE:
+- The house is associated with Pulitzer Prize winning author Elizabeth Bishop who in her youth lived in the house each summer with her maternal grandparents, William Brown Bulmer and Elizabeth (Hutchinson) Bulmer.
+
+---
+
+[Elizabeth Eaton] EVIDENCE:
+- Elizabeth A. Eaton (born April 2, 1955) is the fourth Presiding Bishop (and the first woman to become Presiding Bishop) of the Evangelical Lutheran Church in America (ELCA).
+
+---
+
+[Elizabeth Bishop] EVIDENCE:
+- Elizabeth Bishop (February 8, 1911 – October 6, 1979) was an American poet and short-story writer.",not enough,
+53,5ae222ed554299234fd043e3,2,Which television channel had a show set at a location adjacent to Silverado Ranch?,Travel Channel,"Nick Groff; South Point Hotel, Casino &amp; Spa","[Nick Groff]  Groff was an executive producer for a show on the Travel Channel called ""Vegas Stripped"", a behind-the-scenes look at the operations of the South Point Hotel, Casino & Spa in Las Vegas, Nevada.
+[South Point Hotel, Casino &amp; Spa] The South Point Hotel and Casino consists of a 25-story hotel tower and 90000 sqft convention center located on a 60 acre site along Las Vegas Boulevard in Enterprise, Nevada and adjacent to Silverado Ranch.","[South Point Hotel, Casino &amp; Spa] EVIDENCE:
+- The South Point Hotel and Casino consists of a 25-story hotel tower and 90000 sqft convention center located on a 60 acre site along Las Vegas Boulevard in Enterprise, Nevada and adjacent to Silverado Ranch.
+
+---
+
+[Cerro Pelon Ranch] EVIDENCE:
+- About thirty Hollywood productions have been filmed there, including ""Silverado"", ""Lonesome Dove"", ""Wild Wild West"", """", and ""Thor"". The film set originally constructed on the property for ""Silverado"" has been expanded and revised for each succeeding production.
+
+---
+
+[American Casino] EVIDENCE:
+- American Casino was an American reality television series which tracks the daily events of the managers and employees of the Green Valley Ranch Casino resort in Henderson, Nevada, a suburb of Las Vegas.
+
+---
+
+[MotorSport Ranch] EVIDENCE:
+- MotorSport Ranch is located in the Dallas Fort Worth Metroplex, complete with trackside homes, full outfitted racing garages, a multi-level clubhouse and more than 400 active members.
+
+---
+
+[Deals on Wheels] EVIDENCE:
+- For season 1 the show was set in a fictional garage.",not enough,
+54,5a87dd155542997e5c09a57f,3,What is the nationality of the actor who was nominated for Best Actor Filmfare awards for his performance in Gardish?,Indian,Gardish; Jackie Shroff,"[Gardish] Gardish is a 1993 Hindi film directed by Priyadarshan which stars Jackie Shroff and Dimple Kapadia.
+[Gardish]  Jackie Shroff was nominated for Best Actor Filmfare awards, and Dimpla Kapadia for the Best supporting Actress award.
+[Jackie Shroff] Jaikishen Kakubhai ""Jackie"" Shroff (born 1 February 1957) is an Indian actor.","[Ajay Devgn filmography] EVIDENCE:
+- Ajay Devgn is an Indian Bollywood film actor, director and producer who made his first screen appearance as a child artist in Bapu’s ""Pyari Behna"" (1985).
+- He garnered his first Filmfare Award for Best Actor nomination for his performance in the action drama ""Naajayaz"" (1995).
+
+---
+
+[Akshay Kumar filmography] EVIDENCE:
+- Akshay Kumar is a Legendary Indian film actor and producer who made his debut with a minor role in the 1987 Mahesh Bhatt directed Indian film ""Aaj"".
+- In 1994, Kumar earned his first nomination for Best Actor at the Filmfare Awards for his performance in the Yash Chopra-produced romance ""Yeh Dillagi"" and starred in ""Mohra"".
+
+---
+
+[John Abraham (actor)] EVIDENCE:
+- After modelling for numerous advertisements and companies, he made his film debut with ""Jism"" (2003), which earned him a Filmfare Best Debut Award nomination.
+- He received two Filmfare Award nominations, for his negative roles in ""Dhoom"", and in ""Zinda"" (2006).
+
+---
+
+[Anupam Kher] EVIDENCE:
+- For his performance in the 1988 film ""Vijay"" he won the Filmfare Award for Best Supporting Actor.",not enough,
+55,5a907d4655429916514e74de,2,What store in Ambarrukmo Plaza was established in 1981?,Giordano,Ambarrukmo Plaza; Giordano (store),"[Ambarrukmo Plaza]  The mall was opened in 2006 and consists of 7 floors with anchor tenants including Carrefour, Centro, Gramedia, Cineplex 21, Optik Seis, Nike, Giordano and Guess.
+[Giordano (store)]  Established in 1981, Giordano now employs over 8,100 staff with over 2,800 shops operating in more than 40 countries worldwide.","[Shoppers' Chain of Stores] EVIDENCE:
+- Shoppers' Chain of Stores started its operations with the opening of Shoppers' Plaza in 1981.
+- The recent branch of Shoppers' Chain of Stores is Shoppers' Center, which was opened in 2008.
+
+---
+
+[Plaza Río Tijuana] EVIDENCE:
+- It opened in 1981 as the first large American-style mall in the city; previously Downtown Tijuana was the leading shopping area.
+
+---
+
+[Red Eye Records (store)] EVIDENCE:
+- Established in 1981, it is the largest indie store in the country.",not enough,
+56,5ae043bf55429924de1b7082,3,"Which documentary film was released first: ""Flying Padre"", or ""Rembrandt's J'Accuse""?",Flying Padre,Flying Padre; Rembrandt's J'Accuse,"[Flying Padre] Flying Padre is a 1951 short subject black-and-white documentary film.
+[Rembrandt's J'Accuse] Rembrandt's J'Accuse is a 2008 Dutch, German and Finnish documentary film directed by Peter Greenaway about criticism of today's visual illiteracy argued by means of a forensic search of Rembrandt's painting ""The Night Watch"".","[Flying Padre] EVIDENCE:
+- Flying Padre is a 1951 short subject black-and-white documentary film.
+
+---
+
+[World Assembly of Youth (film)] EVIDENCE:
+- In the resume and covering letter, Kubrick lists working on this film alongside his other documentaries, ""The Seafarers"", ""Day of the Fight"", and ""Flying Padre"".
+
+---
+
+[J'accuse (album)] EVIDENCE:
+- J'accuse is an album by French singer-songwriter Damien Saez released in 2010 on Wagram Music label.
+
+---
+
+[J'accuse! (1938 film)] EVIDENCE:
+- It is a remake of the 1919 film of the same name, which was also directed by Gance.
+
+---
+
+[La Roue] EVIDENCE:
+- It was released in 1923.
+
+---
+
+[J'accuse (1919 film)] EVIDENCE:
+- J'accuse is a 1919 French silent film directed by Abel Gance.",not enough,
+57,5ab53214554299637185c4fe,4,"Which play has more acts, La sonnambula or Maskarade?",Maskarade,La sonnambula; Maskarade,"[La sonnambula] La sonnambula (""The Sleepwalker"") is an opera semiseria in two acts, with music in the ""bel canto"" tradition by Vincenzo Bellini set to an Italian libretto by Felice Romani, based on a scenario for a ""ballet-pantomime"" written by Eugène Scribe and choreographed by Jean-Pierre Aumer called ""La somnambule, ou L'arrivée d'un nouveau seigneur"".
+[Maskarade] Maskarade (""Masquerade"") is an opera in three acts by Carl Nielsen to a Danish libretto by Vilhelm Andersen, based on the comedy by Ludvig Holberg.","[La sonnambula] EVIDENCE:
+- La sonnambula (""The Sleepwalker"") is an opera semiseria in two acts, with music in the ""bel canto"" tradition by Vincenzo Bellini set to an Italian libretto by Felice Romani, based on a scenario for a ""ballet-pantomime"" written by Eugène Scribe and choreographed by Jean-Pierre Aumer called ""La somnambule, ou L'arrivée d'un nouveau seigneur"".
+
+---
+
+[Peter Jerndorff] EVIDENCE:
+- Amongst the roles he created were Dr. Rank in Ibsen's 1879 play ""A Doll's House"" and Leonard in Carl Nielsen's 1906 opera ""Maskarade"".
+
+---
+
+[Helge Nissen] EVIDENCE:
+- He notably created roles in the world premieres of two operas by composer Carl Nielsen: Abner in ""Saul og David"" (1902) and Henrik in ""Maskarade"" (1906).
+
+---
+
+[La fanciulla del West] EVIDENCE:
+- La fanciulla del West (""The Girl of the West"") is an opera in three acts by Giacomo Puccini to an Italian libretto by and , based on the play ""The Girl of the Golden West"" by the American author David Belasco.
+
+---
+
+[La Turista] EVIDENCE:
+- It is a two-act dramatic play.
+
+---
+
+[La source (Saint-Léon)] EVIDENCE:
+- ""La source (The Spring)"" is a ballet in three acts/four scenes with a score composed by Léo Delibes and Ludwig Minkus (Minkus: Act I & Act III-Scene 2/Delibes: Act II & Act III-Scene 1) which was premiered in 1866 with choreography by Arthur Saint-Léon.
+
+---
+
+[Histriomastix (play)] EVIDENCE:
+- Histriomastix or The Player Whipped is a late Elizabethan play, written by the satirist John Marston and acted in 1599.",not enough,
+58,5abb00b95542992ccd8e7ea9,4,The protagonist to the 1949 British film noir was born when?,16 September 1890,Ernst Deutsch; The Third Man,"[Ernst Deutsch] Ernst Deutsch, also known as Ernest Dorian (16 September 1890, Prague – 22 March 1969, Berlin), was an Austrian actor.
+[The Third Man] The Third Man is a 1949 British film noir directed by Carol Reed and written by Graham Greene.","[Le Parfum de la dame en noir (1949 film)] EVIDENCE:
+- Le Parfum de la dame en noir is a 1949 French crime film directed by Louis Daquin and starring Hélène Perdrière, Serge Reggiani and Marcel Herrand.
+
+---
+
+[Silent Dust] EVIDENCE:
+- Silent Dust is a 1949 British drama/thriller film directed by Lance Comfort and starring Sally Gray, Stephen Murray, Derek Farr and Nigel Patrick.
+
+---
+
+[Ernst Deutsch] EVIDENCE:
+- Deutsch also played the antihero Famulus in Paul Wegener's """" in 1920. He is known by English-speaking audiences for his role as Baron Kurtz in Carol Reed's 1949 ""film noir"", ""The Third Man"".
+
+---
+
+[Arizona Days (1928 film)] EVIDENCE:
+- Arizona Days is a 1928 American silent western film directed by J.P. McGowan, who also portrayed the protagonist.
+
+---
+
+[Heather Mason] EVIDENCE:
+- Heather Mason (ヘザー・メイソン , Hezā Meison ) is a fictional character first introduced as the reincarnation of Alessa Gillespie (アリッサ・ガレスピー , Arissa Garesupī ) and Cheryl Mason (シェリル・メイソン , Sheriru Meison ) in the first ""Silent Hill"" game, and as the protagonist and player character in ""Silent Hill 3"", a 2003 survival horror video game by Konami's Team Silent.
+- She is also the main character in the film adaptation, """", where her real name is Sharon Da Silva. Her alternative self, Cheryl Heather Mason, is also the true protagonist of """".
+
+---
+
+[Dynamite (1949 film)] EVIDENCE:
+- The film was released on January 18, 1949, by Paramount Pictures.
+
+---
+
+[The Crooked Way] EVIDENCE:
+- The Crooked Way is a 1949 film noir crime film directed by Robert Florey.",not enough,
+59,5ae8251d5542997ec2727731,1,"Felix Salmon is a financial journalist, formerly of an English-language magazine first published in what year?",1969,Felix Salmon; Euromoney,"[Felix Salmon] Felix Salmon (born 1972) is a financial journalist, formerly of ""Portfolio Magazine"" and ""Euromoney"" and a former finance blogger for Reuters, where he analyzed economic and occasionally social issues in addition to financial commentary.
+[Euromoney] Euromoney is an English-language monthly magazine focused on business and finance.
+[Euromoney]  First published in 1969, it is the flagship production of Euromoney Institutional Investor plc.","[Felix Salmon] EVIDENCE:
+- Felix Salmon (born 1972) is a financial journalist, formerly of ""Portfolio Magazine"" and ""Euromoney"" and a former finance blogger for Reuters, where he analyzed economic and occasionally social issues in addition to financial commentary.
+
+---
+
+[Liahona (magazine)] EVIDENCE:
+- The magazine began publication in 1977.",not enough,
+60,5a84b4e65542991dd0999d9f,2,"What 2005 film by Tim Fywell saw an appearance by the actress from ""Thank You for Smoking"" and ""Stuart Little?""",Ice Princess,Connie Ray; Ice Princess,"[Connie Ray] Constance ""Connie"" Ray (born July 10, 1956) is an American film and television actress and playwright.
+[Connie Ray]  Among her highest profile appearances are ""Thank You for Smoking"" (2006) and ""Stuart Little"" (1999), and the television drama ""ER"" (1997).
+[Connie Ray]  She also appeared in ""Ice Princess"" (2005) and on ""George Lopez"" (2002).
+[Ice Princess] Ice Princess is a 2005 American figure-skating film directed by Tim Fywell, written by Hadley Davis from a story by Meg Cabot and Davis, and starring Michelle Trachtenberg, Joan Cusack, Kim Cattrall and Hayden Panettiere.","[Connie Ray] EVIDENCE:
+- Among her highest profile appearances are ""Thank You for Smoking"" (2006) and ""Stuart Little"" (1999), and the television drama ""ER"" (1997).
+- She also appeared in ""Ice Princess"" (2005) and on ""George Lopez"" (2002).
+
+---
+
+[List of Stuart Little characters] EVIDENCE:
+- These include the original 1945 ""Stuart Little"" novel by E. B. White, the 1999 film adaptation of the novel, ""Stuart Little"", the 2002 sequel, ""Stuart Little 2"", the 2003 animated series, """", and the 2005 computer-animated direct-to-video sequel, """".
+
+---
+
+[Adam Brody] EVIDENCE:
+- Brody has appeared in the films ""Mr. & Mrs. Smith"" (2005), ""Thank You for Smoking"" (2006), ""In the Land of Women"" (2007), ""Jennifer's Body"" (2009), ""Cop Out"" (2010), ""Scream 4"" (2011), ""Lovelace"" (2013), ""Life Partners"" (2014), and ""Sleeping with Other People"" (2015).
+
+---
+
+[Maria Bello] EVIDENCE:
+- (2005), ""Thank You for Smoking""",not enough,
+61,5abd2db05542993062266bb3,1,Dicksboro is located Kilkenny which is administered buy a borough with a population of how much?,"8,711",Dicksboro GAA; Kilkenny,"[Dicksboro GAA] Dicksboro is a Gaelic Athletic Association club located in Kilkenny, Ireland.
+[Kilkenny]  The city is administered by a borough council (and a mayor), which is a level below that of city council in the local government of the state, although the Local Government Act 2001 allows for ""the continued use of the description city"".
+[Kilkenny]  The borough's population is 8,711, but the majority live outside the borough boundary: the 2011 Irish census gave the total population of the borough and environs as 24,423.","[Kilkenny] EVIDENCE:
+- The city is administered by a borough council (and a mayor), which is a level below that of city council in the local government of the state, although the Local Government Act 2001 allows for ""the continued use of the description city"".
+- The borough's population is 8,711, but the majority live outside the borough boundary: the 2011 Irish census gave the total population of the borough and environs as 24,423.",not enough,
+62,5abebc945542993fe9a41d3c,1,"Operation Mountain Viper was working to uncover hundreds of suspected rebels from the Sunni Islamic fundamentalist political movement, located where?",Afghanistan,Operation Mountain Viper; Taliban,"[Operation Mountain Viper] In Operation Mountain Viper, the United States Army and the Afghan National Army (nearly 1000 in number) worked together from August 30 to early September, 2003, to uncover hundreds of suspected Taliban rebels dug into the mountains of Daychopan district, Zabul province, Afghanistan.
+[Taliban] The Taliban (Pashto: ‎ ""ṭālibān "" ""students""), alternatively spelled Taleban, which refers to itself as the Islamic Emirate of Afghanistan (IEA), is a Sunni Islamic fundamentalist political movement in Afghanistan currently waging war (an insurgency, or jihad) within that country.","[Operation Mountain Viper] EVIDENCE:
+- In Operation Mountain Viper, the United States Army and the Afghan National Army (nearly 1000 in number) worked together from August 30 to early September, 2003, to uncover hundreds of suspected Taliban rebels dug into the mountains of Daychopan district, Zabul province, Afghanistan.",not enough,
+63,5a8baf235542996e8ac889c2,3,Jon Bokenkamp wrote the screen play for the film starring which two actors?,Angelina Jolie and Ethan Hawke,Jon Bokenkamp; Taking Lives (film),"[Jon Bokenkamp] Jon Bokenkamp is an American writer and producer best known for his role in writing the screenplay for ""Taking Lives"", ""The Call"", and creating the NBC series ""The Blacklist"" along with """".
+[Taking Lives (film)] Taking Lives is a 2004 American psychological thriller film starring Angelina Jolie and Ethan Hawke and directed by D. J. Caruso.","[The Tramp] EVIDENCE:
+- The Tramp is also the title of a silent film starring Chaplin, which Chaplin wrote and directed in 1915.
+
+---
+
+[Pilot (The Blacklist)] EVIDENCE:
+- It was written by series creator Jon Bokenkamp and was directed by Joe Carnahan.
+
+---
+
+[The Blacklist (TV series)] EVIDENCE:
+- Raymond ""Red"" Reddington (James Spader), a former U.S. Navy officer turned high-profile criminal, voluntarily surrenders to the FBI after eluding capture for decades.
+- The pilot episode was written by Jon Bokenkamp and directed by Joe Carnahan.
+
+---
+
+[The Blacklist (season 1)] EVIDENCE:
+- The season was produced by Davis Entertainment, Universal Television, and Sony Pictures Television, and the executive producers are Jon Bokenkamp, John Davis, John Eisendrath, John Fox, and Joe Carnahan.
+
+---
+
+[The Art of Being Straight] EVIDENCE:
+- He also wrote the screenplay and plays the lead role of Jon.",not enough,
+64,5abb00b95542992ccd8e7ea9,2,The protagonist to the 1949 British film noir was born when?,16 September 1890,Ernst Deutsch; The Third Man,"[Ernst Deutsch] Ernst Deutsch, also known as Ernest Dorian (16 September 1890, Prague – 22 March 1969, Berlin), was an Austrian actor.
+[The Third Man] The Third Man is a 1949 British film noir directed by Carol Reed and written by Graham Greene.","[Le Parfum de la dame en noir (1949 film)] EVIDENCE:
+- Le Parfum de la dame en noir is a 1949 French crime film directed by Louis Daquin and starring Hélène Perdrière, Serge Reggiani and Marcel Herrand.
+
+---
+
+[Silent Dust] EVIDENCE:
+- Silent Dust is a 1949 British drama/thriller film directed by Lance Comfort and starring Sally Gray, Stephen Murray, Derek Farr and Nigel Patrick.
+
+---
+
+[Ernst Deutsch] EVIDENCE:
+- Deutsch also played the antihero Famulus in Paul Wegener's """" in 1920. He is known by English-speaking audiences for his role as Baron Kurtz in Carol Reed's 1949 ""film noir"", ""The Third Man"".
+
+---
+
+[Arizona Days (1928 film)] EVIDENCE:
+- Arizona Days is a 1928 American silent western film directed by J.P. McGowan, who also portrayed the protagonist.",not enough,
+65,5a90c6465542995651fb51e5,2,What Scottish novelist created a character whose name is the title of a film starred in by Ozzie Devrish?,J. M. Barrie,Ozzie Devrish; Peter Pan,"[Ozzie Devrish] Ozzie Devrish is an Australian actor, director and producer, originally from Melbourne.
+[Ozzie Devrish]  His fame came with an Australian TV Series The Strip, following feature films such as, Peter Pan,  Chronicles of Narnia, The Condemned and many more prestigious productions that has enjoyed critical acclaim and international visibility.
+[Peter Pan] Peter Pan is a fictional character created by Scottish novelist and playwright J. M. Barrie.","[Ozzie Devrish] EVIDENCE:
+- One of his first roles was  Crocodile Dundee in Los Angeles.
+
+---
+
+[Ozzie (series)] EVIDENCE:
+- They all star Ozzie S. Otter (voiced by Haley Joel Osment), a curious and imaginative young 7-year-old orphaned sea otter pup who serves as the series' main protagonist.
+
+---
+
+[Ozzy (film)] EVIDENCE:
+- Ozzy is a 2016 Spanish-Canadian computer-animated comedy film.
+
+---
+
+[Richard Hannay] EVIDENCE:
+- Major-General Sir Richard Hannay, KCB, OBE, DSO, Legion of Honour, is a fictional character created by Scottish novelist John Buchan and further made popular by the 1935 Alfred Hitchcock film ""The 39 Steps"" (and other later film adaptations), very loosely based on Buchan's 1915 novel of the same name.
+
+---
+
+[O. A. Bushnell] EVIDENCE:
+- O. A. (Oswald Andrew) ""Ozzy"" Bushnell (11 May 1913 – 21 August 2002) was a microbiologist, historian, novelist, and professor at the University of Hawaiʻ i.",not enough,
+66,5adda9d35542997dc790700e,1,Are Pizza Ranch and Gino's East located in Florida?,no,Pizza Ranch; Gino's East,"[Pizza Ranch]  Pizza Ranch has over 200 locations in Colorado, Illinois, Iowa, Kansas, Michigan, Minnesota, Missouri, Montana, Nebraska, North Dakota, South Dakota, Wisconsin, and Wyoming.
+[Gino's East] Gino's East is a Chicago-based restaurant chain, notable for its deep-dish pizza (sometimes called Chicago-style pizza), and for its interior walls, which patrons have covered in graffiti and etchings.","[Pizza Ranch] EVIDENCE:
+- Pizza Ranch has over 200 locations in Colorado, Illinois, Iowa, Kansas, Michigan, Minnesota, Missouri, Montana, Nebraska, North Dakota, South Dakota, Wisconsin, and Wyoming.
+- Pizza Ranch is the largest regional pizza franchise in Iowa, Minnesota, North Dakota, and South Dakota.",not enough,
+67,5a7d1a7f55429909bec76953,1,Which American actress appeared on Dr. Alien and Little House on the Prairie?,Olivia Barash,Dr. Alien; Olivia Barash,"[Dr. Alien] Dr. Alien is a 1989 sci-fi comedy film starring Judy Landers, Billy Jacoby, and Olivia Barash.
+[Olivia Barash] Olivia Barash (born January 11, 1965, in Miami, Florida) is an American actress.
+[Olivia Barash]  As an adult, she has appeared in films, including the cult film ""Repo Man"", and on television as a child actress, including ""Little House on the Prairie"", ""Charlie's Angels"", ""Soap"", and as an adult in ""Fame"", and ""St. Elsewhere"".","[Mona Bruns] EVIDENCE:
+- She appeared in such television series as ""Dr. Kildare, Little House on the Prairie, Green Acres, Bonanza"", among others
+
+---
+
+[Jeanne Bal] EVIDENCE:
+- Today she is best remembered for playing Dr. McCoy's old flame Nancy Crater, who turned out to be the deadly shape-shifting alien which craves salt, in the """" episode ""The Man Trap"".
+
+---
+
+[Veronica Cartwright] EVIDENCE:
+- She is perhaps best known for her roles in the science fiction films ""Invasion of the Body Snatchers"" (1978) and ""Alien"" (1979), for which she won a Saturn Award for Best Supporting Actress.",not enough,
+68,5a7391f9554299623ed4abfc,3,"Which of these events came first, the release of the movie Toy Story or the death of marathon runner Stylianos Kyriakides?","Stylianos ""Stelios"" Kyriakides",Toy Story; Stylianos Kyriakides,"[Toy Story] Toy Story is a 1995 American computer-animated buddy comedy adventure film produced by Pixar Animation Studios for Walt Disney Pictures.
+[Stylianos Kyriakides] Stylianos ""Stelios"" Kyriakides (Greek: Στυλιανός ""Στέλιος"" Κυριακίδης ; January 15, 1910 (Paphos, Cyprus OS/NS) – December 1987) was a marathon runner who came first at the Boston Marathon in 1946, with the aim of raising money to provide food and shelter to the Greeks, who were experiencing severe poverty issues from the Second World War.","[Toy Story 2: Buzz Lightyear to the Rescue] EVIDENCE:
+- It was released for the Nintendo 64, PlayStation, Dreamcast, and Microsoft Windows in 1999 and 2000.
+
+---
+
+[Toy Story Racer] EVIDENCE:
+- The game was released in 2001 for the Game Boy Color and PlayStation systems.
+
+---
+
+[Disney's Animated Storybook: Toy Story] EVIDENCE:
+- It was released on April 24, 1996.
+
+---
+
+[Stelios Kyriakides Stadium] EVIDENCE:
+- Until 25 May 2017 its name was Pafiako Stadium (Greek: Παφιακό Στάδιο ), but Cyprus Sport Organisation change its name to Stelios Kyriakides Stadium after marathon runner Stelios Kyriakides.",not enough,
+69,5a81d0f05542990a1d231ed7,1,Do Super Furry Animals and Social Distortion have the same amount of current band members?,yes,Super Furry Animals; Social Distortion,"[Super Furry Animals]  Since their formation in Cardiff, Wales in 1993, the band has consisted of Gruff Rhys (lead vocals, guitar), Huw Bunford (lead guitar, vocals), Guto Pryce (bass guitar), Cian Ciaran (keyboards, synthesisers, various electronics, occasional guitar, vocals) and Dafydd Ieuan (drums, vocals).
+[Social Distortion]  The band currently consists of Mike Ness (lead vocals, lead guitar), Jonny Wickersham (rhythm guitar, backing vocals), Brent Harding (bass, backing vocals), David Hidalgo Jr. (drums), and David Kalish (keyboards).","[Super Furry Animals] EVIDENCE:
+- Since their formation in Cardiff, Wales in 1993, the band has consisted of Gruff Rhys (lead vocals, guitar), Huw Bunford (lead guitar, vocals), Guto Pryce (bass guitar), Cian Ciaran (keyboards, synthesisers, various electronics, occasional guitar, vocals) and Dafydd Ieuan (drums, vocals).
+
+---
+
+[Super Furry Animals discography] EVIDENCE:
+- The discography of Super Furry Animals, a Welsh indie rock band, consists of nine studio albums, four extended plays, twenty three singles and three video albums.",not enough,
+70,5ae5370f5542990ba0bbb232,1,Christmas Town starred the Canadian actress who also had a starring role in what cult film?,Cube,Christmas Town; Nicole de Boer,"[Christmas Town] Christmas Town is a 2008 direct-to-video film starring Nicole de Boer and Patrick Muldoon.
+[Nicole de Boer] Nicole de Boer (born December 20, 1970) is a Canadian actress.
+[Nicole de Boer]  She is known for starring in the cult film ""Cube"" as Joan Leaven, playing Ezri Dax on the final season of """" (1998–1999), and as Sarah Bannerman on the series ""The Dead Zone ""(2002–2007).","[Silent Night, Bloody Night] EVIDENCE:
+- The film stars Patrick O'Neal and cult actress Mary Woronov in leading roles, with John Carradine in a supporting performance.
+
+---
+
+[Deanna Milligan] EVIDENCE:
+- Deanna Milligan (born 1972) is a Canadian actress.",not enough,
+71,5a8e43e05542995a26add4ad,4,Ho Mann Jahaan is a  2016 coming-of-age drama film with dialogues by a Pakistani actor from where?,Islamabad,Ho Mann Jahaan; Yasir Hussain,"[Ho Mann Jahaan] Ho Mann Jahaan (Urdu: ‎ ) is a 2016 Pakistani coming-of-age drama film, written and directed by Asim Raza at his directorial debut.
+[Ho Mann Jahaan]  The screenplay was written by Rashna Abdi, Imtisal Abbasi and Asim Raza, while dialogues were written by Asim Raza, Imtisal Abbasi, Rashna Abdi and Yasir Hussain.
+[Yasir Hussain] Yasir Hussain is a Pakistani actor and writer from Islamabad best known for his comic roles.","[Ho Mann Jahaan] EVIDENCE:
+- Ho Mann Jahaan (Urdu: ‎ ) is a 2016 Pakistani coming-of-age drama film, written and directed by Asim Raza at his directorial debut.
+
+---
+
+[Asim Raza] EVIDENCE:
+- Asim Raza ( ; Urdu: ‎ ; born 21 August 1966) is a Pakistani, film and television commercial director and producer.
+- Asim marked his Feature film debut with a coming-of-age drama ""Ho Mann Jahaan"", Asim Raza owns a production company called The Vision Factory.
+
+---
+
+[Biswajeet Bora] EVIDENCE:
+- Biswajeet Bora (born 8 August 1979) is an Indian film director, actor, screenwriter and script writer from Assam.
+
+---
+
+[Jaan-E-Mann] EVIDENCE:
+- He also edited and wrote the dialogues and screenplay.
+
+---
+
+[Jai Ho Democracy] EVIDENCE:
+- Democracy, is a 2015 Indian comedy film written and directed by Ranjit Kapoor, who was also the dialogue writer of Jaane Bhi Do Yaaro and has been produced by Bikramjeet Bhullar of Indian Production House.
+
+---
+
+[Nastik (1954 film)] EVIDENCE:
+- The dialogues were by Mrs. Ramma Johar.
+- C. Ramchandra composed the music while the lyricist was Kavi Pradeep.",not enough,
+72,5a7370745542991f29ee2e1d,1,"Larry is the 10 Downing Street, official resident cat of the Prime Minister of the UK, also called? ",Chief Mouser to the Cabinet Office,Larry (cat); Chief Mouser to the Cabinet Office,"[Larry (cat)] Larry is the 10 Downing Street cat and is Chief Mouser to the Cabinet Office.
+[Chief Mouser to the Cabinet Office] The Chief Mouser to the Cabinet Office is the title of the official resident cat of the Prime Minister of the United Kingdom at 10 Downing Street.","[Chief Mouser to the Cabinet Office] EVIDENCE:
+- Only four cats, Humphrey, Sybil, Larry and Freya have been given the title officially; other cats were given this title affectionately, usually by the British press.
+
+---
+
+[Larry (cat)] EVIDENCE:
+- Larry is the 10 Downing Street cat and is Chief Mouser to the Cabinet Office.",not enough,
+73,5a8b743255429971feec470a,1,When was the Half-Life first-person shooter game released by game development community MapCore? ,1998,MapCore; Half-Life (video game),"[MapCore] MapCore is a game development community with origins in ""Half-Life"" mod production, which since its inception in 1999 has evolved into a thriving forum featuring all flavours of game development including level design, modelling, concept art, and programming.
+[Half-Life (video game)] Half-Life (stylized as HλLF-LIFE) is a science fiction first-person shooter video game developed by Valve, released in 1998 by Sierra Studios for Microsoft Windows.","[List of Valve Corporation video games] EVIDENCE:
+- Valve's first game was ""Half-Life"", a first-person shooter released in 1998.
+
+---
+
+[Half-Life 2] EVIDENCE:
+- It is the sequel to 1998's ""Half-Life"", and was released in November 2004 following a five-year, $40 million development phase.",not enough,
+74,5ae108bd554299422ee995da,4,The TV series James Callis joined in 2010 premiered on what date?,"July 18, 2006",James Callis; Eureka (U.S. TV series),"[James Callis]  He joined the cast of the TV Series ""Eureka"", on Syfy, in 2010.
+[Eureka (U.S. TV series)] Eureka is an American science fiction television series that premiered on Syfy on July 18, 2006.","[James Callis] EVIDENCE:
+- "" He joined the cast of the TV Series ""Eureka"", on Syfy, in 2010. In 2017 he voiced the character Alucard on the Netflix series ""Castlevania"", based on the video game of the same name.
+
+---
+
+[Castaway (TV series)] EVIDENCE:
+- It was delayed from its initial premiere date in 2010 and as a result first aired on Swedish television, premiering on 1 November 2010 and ending on 6 December 2010.
+
+---
+
+[Vacation with Derek] EVIDENCE:
+- It was announced on Family Channel and French-Canadian channel VRAK.TV in March 2010 that the movie would premiere on June 25, 2010 in Canada, while December 12, 2010 was listed as the premiere date in the trailer for the United States, but the move never actually aired in the U.S. when it was supposed to; the movie finally premiered in the United States on Starz Kids & Family on March 6, 2011.
+- A commercial on Nickelodeon Australia stated that it would premiere on June 19, 2010.
+- A commercial on TG4 stated the Irish premiere would be on the channel Thursday October 28, 2010 at 5:10 p.m., part of the channel's Mid-Term Halloween movie week.
+
+---
+
+[The Ultimate Merger] EVIDENCE:
+- A spin-off of ""The Apprentice"", the series premiered on TV One on June 17, 2010.
+
+---
+
+[Magi-Nation (TV series)] EVIDENCE:
+- The series premiered in Canada on September 8, 2007, on CBC Television and on September 22, 2007 in the U.S. on Kids' WB.
+
+---
+
+[Dating in the Dark Australia] EVIDENCE:
+- Dating in the Dark Australia premiered on the Fox8 subscription television on 1st December 2010.",not enough,
+75,5a81717255429903bc27b966,3,Which mountain is higher Gangkhar Puensum or Jongsong Peak ?,Gangkhar Puensum,Gangkhar Puensum; Jongsong Peak,"[Gangkhar Puensum] Gangkhar Puensum (Dzongkha: གངས་དཀར་སྤུན་གསུམ་ ""Kangkar Punsum "", alternatively, Gangkar Punsum or Gankar Punzum) is the highest mountain in Bhutan and a strong candidate for the highest unclimbed mountain in the world with an elevation of 7570 m and a prominence of 2995 m .
+[Jongsong Peak]  At 7462 m it is the 57th highest peak in the world, although it is dominated by 3rd highest, Kangchenjunga, 20 km to the south.","[Gangkhar Puensum] EVIDENCE:
+- Gangkhar Puensum (Dzongkha: གངས་དཀར་སྤུན་གསུམ་ ""Kangkar Punsum "", alternatively, Gangkar Punsum or Gankar Punzum) is the highest mountain in Bhutan and a strong candidate for the highest unclimbed mountain in the world with an elevation of 7570 m and a prominence of 2995 m .
+
+---
+
+[Liankang Kangri] EVIDENCE:
+- Liangkang Kangri is 7535 m high.
+- To the south, a ridge leads to the 7570 m Gangkhar Puensum 2 km to the south-southeast .
+
+---
+
+[List of European ultra prominent peaks] EVIDENCE:
+- The column ""Col"" denotes the highest elevation to which one must descend from a peak in order to reach peaks with higher elevations; note that the elevation of any peak is the sum of its prominence and col.
+
+---
+
+[Blackjack Mountains, Arizona] EVIDENCE:
+- They have a maximum elevation of 6,942 ft at Apache Peaks and a prominence of 2,580 ft .
+
+---
+
+[Black Peak (Washington)] EVIDENCE:
+- Black Peaks's prominence is 3450 ft , making it the 35th-most prominent peak in Washington.
+
+---
+
+[Doi Suthep] EVIDENCE:
+- It is 1,676 m in elevation and is one of the twin peaks of a granite mountain.
+
+---
+
+[Mount Batu] EVIDENCE:
+- Part of the Bale National Park, and located at , it reaches an elevation of 4,307 meters.",not enough,
+76,5ac1ba845542991316484bad,1,What event that Svetlana Radzivil participated in is organized by the Asian Athletics Association?,Asian Athletics Championships,Svetlana Radzivil; Asian Athletics Championships,"[Svetlana Radzivil]  She has also won two silver and one bronze medal at the Asian Athletics Championships.
+[Asian Athletics Championships] The Asian Athletics Championships is an event organized by the Asian Athletics Association.","[Svetlana Radzivil] EVIDENCE:
+- She won the Asian Games title two times running (2010 to 2014) and was the Asian champion in 2015.
+
+---
+
+[2012 Asian Junior Athletics Championships] EVIDENCE:
+- The 2012 Asian Junior Athletics Championships was the 15th edition of the international athletics competition for Asian under-20 athletes, organised by the Asian Athletics Association.",not enough,
+77,5a8cdb8f55429941ae14df1c,1,Are Monoral and Versus both rock bands?,yes,Monoral; Versus (band),"[Monoral] Monoral is a Japanese alternative rock band signed to Sony Music Japan.
+[Versus (band)] Versus is an American indie rock band formed in 1990 by Richard Baluyut, Fontaine Toups, and Edward Baluyut in New York City.","[Monoral] EVIDENCE:
+- Monoral is a Japanese alternative rock band signed to Sony Music Japan.
+
+---
+
+[List of Ergo Proxy episodes] EVIDENCE:
+- The series' opening theme song is ""Kiri"" by rock group Monoral, and is first shown in episode 3.",not enough,
+78,5a727f215542997f827839ee,1,What former Congressman served five terms in the United States House of Representatives?,Harold Ford Jr.,Emmitt Ford; Harold Ford Jr.,"[Emmitt Ford]  He was also an uncle of former United States Congressman Harold Ford Jr.
+[Harold Ford Jr.] Harold Eugene Ford Jr. (born May 11, 1970) is an American politician and author who served five terms in the United States House of Representatives as a member of the Democratic Party from  's 9 congressional district , centered in Memphis, from 1997 to 2007.","[Bill Sali] EVIDENCE:
+- William Thomas ""Bill"" Sali (born February 17, 1954) is a former congressman from Idaho.
+
+---
+
+[Bill Barrett] EVIDENCE:
+- William E. Barrett (February 9, 1929 – September 20, 2016) was a Republican politician from Nebraska who served five terms in the United States House of Representatives from 1991 to 2001 as the congressman for Nebraska's third congressional district.",not enough,
+79,5add50e55542995b365fab0a,1,"Bulawayo Railway Museum, is a railway museum located at Bulawayo railway station in Zimbabwe, formerly Rhodesia, its oldest exhibits date back to 1897, and include Cecil Rhodes' personal railway coach, he  was a British businessman, mining magnate and politician in which country?",South Africa,Bulawayo Railway Museum; Cecil Rhodes,"[Bulawayo Railway Museum]  Its oldest exhibits date back to 1897, and include Cecil Rhodes' personal railway coach.
+[Cecil Rhodes] Cecil John Rhodes PC (5 July 1853 – 26 March 1902) was a British businessman, mining magnate and politician in South Africa, who served as Prime Minister of the Cape Colony from 1890 to 1896.","[Cecil Rhodes] EVIDENCE:
+- Cecil John Rhodes PC (5 July 1853 – 26 March 1902) was a British businessman, mining magnate and politician in South Africa, who served as Prime Minister of the Cape Colony from 1890 to 1896.
+- An ardent believer in British imperialism, Rhodes and his British South Africa Company founded the southern African territory of Rhodesia (now Zimbabwe and Zambia), which the company named after him in 1895.",not enough,
+80,5ae0eb395542990adbacf6cb,1,what does The Freedom Force and Isis have in common?,television,The Freedom Force (TV series); Isis (DC Comics),"[The Freedom Force (TV series)] The Freedom Force is a 1978 animated television series produced by Filmation and aired on CBS as a segment of ""Tarzan and the Super 7"".
+[Isis (DC Comics)]  The television character appeared in several late 1970s DC Comics publications.","[The Freedom Force (TV series)] EVIDENCE:
+- It showcased a superhero team gathered by the heroine Isis from around the world to help fight evil.
+- Isis had previously appeared in the live-action television series, ""The Secrets of Isis"", although the actress who portrayed her, Joanna Cameron, did not reprise the role for the cartoon.",not enough,
+81,5abd00525542992ac4f38195,1,A Mother's Gift is by the mother of which television producer?,Bryan Spears,A Mother's Gift; Lynne Spears,"[A Mother's Gift] A Mother's Gift is a 2001 novel by pop music singer Britney Spears and her mother, Lynne Spears.
+[Lynne Spears] Lynne Irene Spears (born Lynne Irene Bridges; May 4, 1955) is an American author and mother of film and television producer Bryan Spears, pop singer Britney Spears, and country singer Jamie Lynn Spears.","[A Mother's Gift] EVIDENCE:
+- A Mother's Gift is a 2001 novel by pop music singer Britney Spears and her mother, Lynne Spears.",not enough,
+82,5ab53a8e554299637185c51d,2,The MTV Europe Music Award for Best Song was first award to a song performed by who?,Youssou N'Dour and Neneh Cherry,MTV Europe Music Award for Best Song; 7 Seconds (song),"[MTV Europe Music Award for Best Song]  It was first awarded in 1994, when ""7 Seconds"" won it, and has been given out since.
+[7 Seconds (song)]  It was released in 1994 as a single performed by Youssou N'Dour and Neneh Cherry.","[MTV Europe Music Award for Best Song] EVIDENCE:
+- It was first awarded in 1994, when ""7 Seconds"" won it, and has been given out since.
+
+---
+
+[Constant Craving] EVIDENCE:
+- ""Constant Craving"" is a song written by k.d. lang and Ben Mink, and performed by k.d. lang on her album ""Ingénue"".
+
+---
+
+[List of Good Charlotte awards and nominations] EVIDENCE:
+- Good Charlotte's songs and albums have received recognition at the MTV Australia Awards, the MTV Europe Music Awards, and the MTV Video Music Awards.
+
+---
+
+[Manga (band)] EVIDENCE:
+- In 2009, they won both the Best Turkish Act award from MTV Turkey and consequently the Best European Act award from MTV Networks Europe in MTV Europe Music Awards 2009.
+
+---
+
+[MTV Europe Music Award] EVIDENCE:
+- The MTV Europe Music Awards (""EMAs"" or ""EMA"") is an event presented by MTV Networks Europe which awards prizes to musicians and performers.
+
+---
+
+[MTV Video Music Award for Best Alternative Video] EVIDENCE:
+- The MTV Video Music Award for Best Alternative Video (also known as Best Alternative Music Video) was first given out at the 1991 MTV Video Music Awards.",not enough,
+83,5ac16f6b5542996f0d89cc80,1,In what region was Eddy Mazzoleni born?,"Lombardy, northern Italy",Eddy Mazzoleni; Bergamo,"[Eddy Mazzoleni] Eddy Mazzoleni (born July 29, 1973 in Bergamo) is an Italian professional road bicycle racer who most recently rode for UCI ProTour Astana Team.
+[Bergamo] Bergamo (Italian: ]    ; ,    from ""berg-heim"", the hill-town) is a city in Lombardy, northern Italy, about 40 km northeast of Milan, 30 km from the lakes Como and Iseo, 80 km (50 mi) from the lakes Garda and Maggiore.","[Eddy Mazzoleni] EVIDENCE:
+- Eddy Mazzoleni (born July 29, 1973 in Bergamo) is an Italian professional road bicycle racer who most recently rode for UCI ProTour Astana Team.",not enough,
+84,5ae0fcb9554299422ee995a0,2,"What person who had rap verses featured in ""Hail Mary"" was born on October 9, 1977?",Yaki Kadafi,Hail Mary (2Pac song); Yaki Kadafi,"[Hail Mary (2Pac song)]  The song, released after his September 1996 death, features rap verses by Kastro, Young Noble and Yaki Kadafi of The Outlawz and Prince Ital Joe.
+[Yaki Kadafi] Yafeu Akiyele Fula (October 9, 1977 – November 10, 1996), better known by his stage name Yaki Kadafi, was an American rapper who was best known as a founder and member of the rap groups Outlawz and Dramacydal.","[Hail Mary (2Pac song)] EVIDENCE:
+- ""Hail Mary"" is a single by American rapper Tupac Shakur from his final album """", under the new stage name, Makaveli. The song, released after his September 1996 death, features rap verses by Kastro, Young Noble and Yaki Kadafi of The Outlawz and Prince Ital Joe. A music video was shot for the song and can be found on the DualDisc of ""The Don Killuminati: The 7 Day Theory"".
+
+---
+
+[Kastro (Outlawz)] EVIDENCE:
+- He was also blood cousins with Shakur and is featured on many of the late rapper's songs such as ""Made Niggaz"", & ""Hail Mary"".
+
+---
+
+[Olive Fraser] EVIDENCE:
+- Olive Fraser (20 January 1909- 9 December 1977) was a Scottish poet born in Aberdeen.
+- She won the Calder Prize for English verse while studying English at the University of Aberdeen, and the Chancellor's Medal for English Verse at University of Cambridge in 1935, but did not complete her studies at Cambridge for health reasons.",not enough,
+85,5a78b364554299148911f948,1,Both Phil Dent and John Lloyd were in which profession?,professional tennis player.,Phil Dent; John Lloyd (tennis),"[Phil Dent] Philip Clive Dent (born 14 February 1950), is a former professional tennis player.
+[John Lloyd (tennis)] John Lloyd (born 27 August 1954) is a British former professional tennis player.","[Phil Dent] EVIDENCE:
+- Philip Clive Dent (born 14 February 1950), is a former professional tennis player.
+- Dent was also the Men's Doubles champion at the Australian Open in 1975 (with teammate John Alexander), and the Mixed Doubles champion at the US Open in 1976 (with teammate Billie Jean King).
+
+---
+
+[1973 Australian Indoor Championships – Singles] EVIDENCE:
+- Ken Rosewall won the play-off match for third place against Phil Dent in three sets, 4–6, 6–3, 6–0.",not enough,
+86,5ab238af554299340b52549e,2,Which director/actor was in a British comedy film directed  by Duncan Wood?,Eric Sykes,The Bargee; Eric Sykes,"[The Bargee] The Bargee is a 1964 British comedy film directed by Duncan Wood, and starring Harry H. Corbett, Hugh Griffith, Eric Sykes and Ronnie Barker.
+[Eric Sykes] Eric Sykes, CBE (4 May 1923 – 4 July 2012) was an English radio, stage, television and film writer, comedian, actor, and director whose performing career spanned more than 50 years.","[Pat and Margaret] EVIDENCE:
+- It stars Wood and her frequent comedy partner Julie Walters in the title roles, and features other past collaborators of Wood, including Dame Thora Hird, Celia Imrie and Duncan Preston.
+
+---
+
+[The Bargee] EVIDENCE:
+- The Bargee is a 1964 British comedy film directed by Duncan Wood, and starring Harry H. Corbett, Hugh Griffith, Eric Sykes and Ronnie Barker.
+
+---
+
+[Their Night Out] EVIDENCE:
+- Their Night Out is a 1933 British comedy film directed by Harry Hughes and starring Claude Hulbert, Renee Houston and Gus McNaughton.
+- The film's sets were designed by the art director Duncan Sutherland.
+
+---
+
+[No Funny Business] EVIDENCE:
+- No Funny Business is a 1933 British comedy film directed by Victor Hanbury and starring Laurence Olivier, Gertrude Lawrence, Jill Esmond and Edmund Breon.
+- The film's sets were designed by the art director Duncan Sutherland.",not enough,
+87,5ade1fa85542997c77aded5a,1,Kim Bo-mi is known for appearing in supporting roles in films and television dramas notably this blockbuster 2011 South Korean comedy-drama film that was directed by who,Kang Hyeong-cheol,Kim Bo-mi; Sunny (2011 film),"[Kim Bo-mi]  She has since appeared in supporting roles in films and television dramas, notably the blockbuster film ""Sunny"" (2011) and the popular dramedy ""My Love from the Star"" (2013).
+[Sunny (2011 film)] Sunny () is a 2011 South Korean comedy-drama film.
+[Sunny (2011 film)]  It is the second film by writer-director Kang Hyeong-cheol, who previously directed ""Scandal Makers"" (2008).","[Kim Bo-mi] EVIDENCE:
+- She has since appeared in supporting roles in films and television dramas, notably the blockbuster film ""Sunny"" (2011) and the popular dramedy ""My Love from the Star"" (2013).
+
+---
+
+[Amen (2011 film)] EVIDENCE:
+- Amen is a 2011 South Korean drama film written and directed by Kim Ki-duk, starring Kim Ye-na.",not enough,
+88,5ab291e3554299545a2cf98c,1,Where are the headquarters of the league the Denver Pioneers play in?,"Elmhurst, Illinois",Denver Pioneers men's basketball; Summit League,"[Denver Pioneers men's basketball] The Denver Pioneers men's basketball team represents the University of Denver and competes in the NCAA Division I men's college basketball in Denver, Colorado.
+[Denver Pioneers men's basketball]  They are coached by second year head coach Rodney Billups and are members of the Summit League.
+[Summit League]  League headquarters are in Elmhurst, Illinois.","[2013–14 Denver Pioneers men's basketball team] EVIDENCE:
+- The Pioneers, led by seventh year head coach Joe Scott, played their home games at Magness Arena and were first year members of The Summit League.
+
+---
+
+[Denver Pioneers men's basketball] EVIDENCE:
+- The Denver Pioneers men's basketball team represents the University of Denver and competes in the NCAA Division I men's college basketball in Denver, Colorado.
+- They are coached by second year head coach Rodney Billups and are members of the Summit League.",not enough,
+89,5a7b4baf55429931da12ca60,1,Trevor nunn has directed what non musical show besides Birdsong,Macbeth,Birdsong (play); Trevor Nunn,"[Birdsong (play)]  The text was written by Rachel Wagstaff and the premiere production directed by Trevor Nunn.
+[Trevor Nunn]  He has directed dramas for the stage, like ""Macbeth"", as well as opera and musicals, such as ""Cats"" (1981) and ""Les Misérables"" (1985).","[Trevor Nunn] EVIDENCE:
+- Nunn has been the Artistic Director for the Royal Shakespeare Company, the Royal National Theatre, and, currently, the Theatre Royal, Haymarket.
+- He has directed dramas for the stage, like ""Macbeth"", as well as opera and musicals, such as ""Cats"" (1981) and ""Les Misérables"" (1985).
+
+---
+
+[Gone with the Wind (musical)] EVIDENCE:
+- Gone with the Wind is a musical based on the Margaret Mitchell's novel of the same name and its 1939 film adaptation, with music and lyrics by Margaret Martin, and a book by Martin, adapted by Sir Trevor Nunn.",not enough,
+90,5ae77c3e55429952e35ea93f,2,What American businessman and guided the character Epick Mickey?,Bob Iger,Epic Mickey; Bob Iger,"[Epic Mickey]  The character was regained by The Walt Disney Company in 2006 under the guidance of Bob Iger.
+[Bob Iger] Robert Allen Iger ( ; born February 10, 1951) is an American businessman who is chairman and chief executive officer (CEO) of The Walt Disney Company.","[Leonard &quot;Boogie&quot; Weinglass] EVIDENCE:
+- Leonard ""Boogie"" Weinglass (born 1941) is a charismatic American businessman who founded retailer Merry-Go-Round, a chain of restaurants named Boogie’s Diner, and whose early life was portrayed by actor Mickey Rourke in the 1982 classic American film ""Diner"".
+
+---
+
+[Mickey Gates] EVIDENCE:
+- Michael Wayne Gates, known as Mickey Gates (born c. 1960), is a businessman from Hot Springs, Arkansas, who is a Republican member of the Arkansas House of Representatives for District 22, which encompasses Garland and Saline counties in the west central portion of his state.
+
+---
+
+[Epic Mickey] EVIDENCE:
+- Epic Mickey is a platform video game designed by Warren Spector and developed by Junction Point Studios for the Wii console.
+- The game focuses on Mickey Mouse, who accidentally damages a world created by Yen Sid for forgotten characters and concepts, and is forced to fix the world while combating antagonists with a magic paintbrush.
+- ""Epic Mickey"" notably features the first appearance of Oswald the Lucky Rabbit since 1943 as a major character, who was one of Walt Disney's first successful cartoon characters before the character was licensed under the ownership of Universal Studios.",not enough,
+91,5a820a43554299676cceb1f8,4,What type of gesture does Donets-Krivoy Rog Soviet Republic and have in common?,signed,Donets-Krivoy Rog Soviet Republic; Treaty of Brest-Litovsk,"[Donets-Krivoy Rog Soviet Republic]  The republic claimed ""self-determined"" territories in treaties of Brest-Litovsk; it was founded three days after the government of Ukraine signed the treaty with Germans, which recognised the borders of Ukrainian People's Republic, within which the Donetsk-Krivoy Rog Soviet Republic was located.
+[Treaty of Brest-Litovsk] The Treaty of Brest-Litovsk was a peace treaty signed on 3 March 1918 between the new Bolshevik government of Soviet Russia and the Central Powers (Germany, Austria-Hungary, Bulgaria, and the Ottoman Empire), that ended Russia's participation in World War I.","[Donets-Krivoy Rog Soviet Republic] EVIDENCE:
+- The Donetsk–Krivoy Rog Soviet Republic (Russian: Донецко-Криворожская советская республика ) was a self-declared Soviet republic of the Russian SFSR founded on 12 February 1918.
+
+---
+
+[Fyodor Sergeyev] EVIDENCE:
+- Sergeyev was an ideologist of the Donetsk-Krivoy Rog Soviet Republic.
+
+---
+
+[Donetsk People's Republic] EVIDENCE:
+- It formed an unrecognized confederation of Novorossiya, referencing the corresponding historical region and its name with the also unrecognized LPR until its 20 May 2015 suspension, and since February 2015 has postured itself as the successor to the historic Donetsk–Krivoy Rog Soviet Republic.
+
+---
+
+[46th Army (Soviet Union)] EVIDENCE:
+- During early 1944, it fought in the Nikopol–Krivoi Rog Offensive and the Odessa Offensive.
+
+---
+
+[Kryvyi Rih] EVIDENCE:
+- Kryvyi Rih (Ukrainian: Криви́й Ріг ] ;, ""Crooked Horn"") or Krivoy Rog (Russian: Кривой Рог ] ) is a city in the Dnipropetrovsk region of Ukraine; it is the 8th most populous city in the country.
+
+---
+
+[Sergei Palkin] EVIDENCE:
+- In July 2001, Mr. Palkin was appointed Deputy CEO for Budgeting & Economics at Krivoy Rog Cement & Mining Plant JSC, and was promoted to the Economics & Finance Director in 2002.
+
+---
+
+[Self-clasping handshake] EVIDENCE:
+- Russian leaders of the Soviet Union, such as Khrushchev, used the gesture to symbolise friendship when visiting the United States, and so risked misunderstanding.
+
+---
+
+[Lithuanian Soviet Socialist Republic (1918–19)] EVIDENCE:
+- While efforts were made to represent the LSSR as a product of a socialist revolution supported by local residents, it was largely a Moscow-orchestrated entity created to justify the Lithuanian–Soviet War.
+
+---
+
+[Donets] EVIDENCE:
+- The Siverskyi Donets (Ukrainian: Сіверський Донець ) or Seversky Donets (Russian: Северский Донец ), usually simply called the Donets, is a river on the south of the East European Plain.
+
+---
+
+[Autonomous republic] EVIDENCE:
+- Many of these republics were established during the Soviet period as Autonomous Soviet Socialist Republics, or ASSRs.",not enough,
+92,5a82f4bb5542995ce29dcd18,3,Who directed the 2005 film version of the famous musical The Producers?,Susan Stroman,The Producers (2005 film); The Producers (musical),"[The Producers (2005 film)] The Producers is a 2005 American musical comedy film directed by Susan Stroman and written by Mel Brooks and Thomas Meehan based on the eponymous 2001 Broadway musical, which in turn was based on Brooks's 1967 film of the same name starring Zero Mostel, Gene Wilder and Andreas Voutsinas.
+[The Producers (musical)] The Producers is a musical adapted by Mel Brooks and Thomas Meehan from Brooks's 1967 film of the same name, with lyrics written by Brooks and music composed by Brooks and arranged by Glen Kelly and Doug Besterman.","[Hammer &amp; Tongs] EVIDENCE:
+- Best known for their work on music videos for Blur (""Coffee & TV"") and Supergrass (""Pumping on Your Stereo""), Hammer & Tongs have moved on to directing movies, their debut being the 2005 film version of ""The Hitchhiker's Guide to the Galaxy"".
+
+---
+
+[Kick In (1922 film)] EVIDENCE:
+- The picture was directed by George Fitzmaurice, who previously directed a 1917 film version of the story.
+
+---
+
+[Francine McDougall] EVIDENCE:
+- Francine McDougall is an Australian film director, film producer, photographer, television director, television producer and screenwriter.
+
+---
+
+[Salaam Namaste] EVIDENCE:
+- It is directed by first-time director Siddharth Anand and produced by Aditya Chopra and Yash Chopra under the Yash Raj Films banner.",not enough,
+93,5ae10049554299422ee995b4,1,In which sport did the Czech stars Daniel Vacek and Hana Mandlíková gain professional status?,tennis,Daniel Vacek; Hana Mandlíková,"[Daniel Vacek] Daniel Vacek (born 1 April 1971) is a former tennis player from Czechoslovakia and the Czech Republic who turned professional in 1990.
+[Hana Mandlíková] Hana Mandlíková (born 19 February 1962) is a former professional tennis player from Czechoslovakia who later obtained Australian citizenship.","[Daniel Vacek] EVIDENCE:
+- Daniel Vacek (born 1 April 1971) is a former tennis player from Czechoslovakia and the Czech Republic who turned professional in 1990.
+
+---
+
+[1995 Kremlin Cup – Singles] EVIDENCE:
+- Alexander Volkov was the defending champion, but lost to Daniel Vacek in the quarterfinal.Carl-Uwe Steeb won in the final 7–6, 3–6, 7–6 against Daniel Vacek.",not enough,
+94,5ae52f835542992663a4f143,4,"What base is located west of ""Birdshit Island""?",Marine Corps Base Hawaii,Mokolea Rock; Marine Corps Base Hawaii,"[Mokolea Rock] Mōkōlea Rock is an islet in Kailua Bay along the windward coast of Oʻ ahu in Hawaiʻ i and located east of Marine Corps Base Hawaii (MCBH).
+[Mokolea Rock]  The islet is more commonly known to local residents as ""Birdshit Island"", ""Birdshit"", or simply ""Bird"" because its black lava rock surface is heavily coated with bird droppings.
+[Marine Corps Base Hawaii] Marine Corps Base Hawaii (MCBH), formerly Marine Corps Air Station Kaneohe Bay and originally Naval Air Station Kaneohe Bay, is a U.S. Marine Corps facility and air station located on the Mokapu Peninsula of windward O'ahu in the City & County of Honolulu.","[HMAS Stirling] EVIDENCE:
+- HMAS ""Stirling"" is a Royal Australian Navy (RAN) base that is part of fleet Base West situated on the west coast of Australia.
+- The base is located on Garden Island in the state of Western Australia, near the city of Perth.
+
+---
+
+[Runaway Island] EVIDENCE:
+- Runaway Island ( ) is a rocky island 0.7 nautical miles (1.3 km) west of the west tip of Neny Island and 0.2 nautical miles (0.4 km) northwest of surf rock, lying in Marguerite Bay off the west coast of Graham Land.
+
+---
+
+[Spaatz Island] EVIDENCE:
+- It lies south west of Alexander Island and west of the base of the Antarctic Peninsula, close to the coast of Palmer Land, 30 mi east of Smyley Island.
+
+---
+
+[Teniente Luis Carvajal Villaroel Antarctic Base] EVIDENCE:
+- The Teniente Luis Carvajal Villaroel Antarctic Base (Spanish: ""Teniente Carvajal"" ) is a non-permanent seasonal Chilean Antarctic base located on the south-west tip of Adelaide Island, in Graham Land off the west coast of the Antarctic Peninsula in the Chilean region of Magallanes.
+
+---
+
+[Cape Zevgari] EVIDENCE:
+- It is located in the Western Sovereign Base Area and forms the south-west point of the Akrotiri Peninsula which is the most southerly part of the island.
+
+---
+
+[Rockingham, Western Australia] EVIDENCE:
+- Offshore to the north-west is Australia's largest naval fleet and submarine base, Garden Island, connected to the mainland by an all-weather causeway.
+
+---
+
+[Base Presidente Eduardo Frei Montalva] EVIDENCE:
+- It is located at Fildes Peninsula, an ice-free area, in front of Fildes Bay (Maxwell Bay), west of King George Island, South Shetland Islands.",not enough,
+95,5ab42ee65542992339550048,2,Dave Peverett and Jimi Hendrix bother made music in what genre?,rock,Dave Peverett; Jimi Hendrix,"[Dave Peverett] David Jack Peverett (16 April 1943 – 7 February 2000), also known as Lonesome Dave, was an English singer and musician, best known as the original lead vocalist and rhythm guitarist of the rock band Foghat, which he founded following his tenure in Savoy Brown.
+[Jimi Hendrix] James Marshall ""Jimi"" Hendrix (born Johnny Allen Hendrix; November 27, 1942 – September 18, 1970) was an American rock guitarist, singer, and songwriter.","[Dave Peverett] EVIDENCE:
+- David Jack Peverett (16 April 1943 – 7 February 2000), also known as Lonesome Dave, was an English singer and musician, best known as the original lead vocalist and rhythm guitarist of the rock band Foghat, which he founded following his tenure in Savoy Brown.
+
+---
+
+[Stone Free: A Tribute to Jimi Hendrix] EVIDENCE:
+- The artists were drawn from many genres of popular music.
+- Contributors include his classic rock contemporaries Eric Clapton and Jeff Beck, blues man Buddy Guy, classical violinist Nigel Kennedy, alternative pop/rock bands Belly and Spin Doctors, hip hop artists P. M. Dawn, among others.
+
+---
+
+[The Kennedy Experience] EVIDENCE:
+- The album is largely derived from the music of rock guitarist Jimi Hendrix and the title references his group The Jimi Hendrix Experience.
+- According to a BBC interview with Kennedy, the violinist stated that the recording is ""an album of music inspired by Jimi Hendrix. It is an extended instrumental work in six movements, each movement a classical interpretation of a Hendrix song"".",not enough,
+96,5ab5b4865542992aa134a396,1,Democracy Day is possible federal holiday proposed by a politician that represents which US congressional district?,13th,Democracy Day (United States); John Conyers,"[Democracy Day (United States)] Democracy Day is the tentative name of a possible federal holiday in the United States, proposed by Democratic Representative John Conyers of Michigan.
+[John Conyers] John James Conyers Jr. (born May 16, 1929) is an American Democratic politician and the U.S. Representative for  's 13th congressional district .","[Democracy Day (United States)] EVIDENCE:
+- Democracy Day is the tentative name of a possible federal holiday in the United States, proposed by Democratic Representative John Conyers of Michigan.",not enough,
+97,5abae2d25542996cc5e49eda,2,"Which university was established first, Vanderbilt University or Bowdoin College?",Bowdoin College,Vanderbilt University; Bowdoin College,"[Vanderbilt University]  Founded in 1873, it was named in honor of shipping and rail magnate Cornelius Vanderbilt, who provided the school its initial $1 million endowment despite having never been to the South.
+[Bowdoin College] Bowdoin College ( ) is a private liberal arts college located in Brunswick, Maine.
+[Bowdoin College]  At the time Bowdoin was chartered in 1794, Maine was still a part of the Commonwealth of Massachusetts.","[1933 Vanderbilt Commodores football team] EVIDENCE:
+- 1933 was the first year of the SEC Vanderbilt was a founding member of the conference.
+
+---
+
+[1892 Vanderbilt Commodores football team] EVIDENCE:
+- The 1892 Vanderbilt Commodores football team represented Vanderbilt University during the 1892 college football season.
+- This was the first year for Vandy and University of Tennessee to play football also the first year to play at (Old) Dudley Field.
+
+---
+
+[Bowdoin College] EVIDENCE:
+- At the time Bowdoin was chartered in 1794, Maine was still a part of the Commonwealth of Massachusetts.",not enough,
+98,5a82713755429954d2e2eb49,1,"Ealdgyth, circa 992 – after 1016, modern English Edith may have been the name of the wife of Sigeferth son of Earngrim, thegn of the Seven Burghs, and later was King of England from 23 April to 30 November 1016, Edmund II, usually known as who?",Edmund Ironside,Ealdgyth (floruit 1015–1016); Edmund Ironside,"[Ealdgyth (floruit 1015–1016)] Ealdgyth (circa 992 – after 1016), modern English Edith may have been the name of the wife of Sigeferth son of Earngrim, thegn of the Seven Burghs, and later of King Edmund Ironside.
+[Edmund Ironside] Edmund II (died 30 November 1016), usually known as Edmund Ironside, was King of England from 23 April to 30 November 1016.","[Edmund Ironside] EVIDENCE:
+- Edmund II (died 30 November 1016), usually known as Edmund Ironside, was King of England from 23 April to 30 November 1016.
+
+---
+
+[Edward the Exile] EVIDENCE:
+- Edward the Exile (1016 – 19 April 1057), also called ""Edward Ætheling"", was the son of King Edmund Ironside and of Ealdgyth.",not enough,
+99,5ade52e85542997c77adedfa,2,"Dicksonia and Hardenbergia, are found in Australia?",no,Dicksonia; Hardenbergia,"[Dicksonia] Dicksonia is a genus of tree ferns in the order Cyatheales.
+[Hardenbergia] Hardenbergia is a small genus of leguminous vines from Australia.","[Dicksonia antarctica] EVIDENCE:
+- Dicksonia antarctica (soft tree fern, man fern) is a species of evergreen tree fern native to eastern Australia, ranging from south-east Queensland, coastal New South Wales and Victoria to Tasmania.
+
+---
+
+[Dicksonia youngiae] EVIDENCE:
+- Dicksonia youngiae, common name bristly tree fern, is a fern that comes from cool, sheltered rainforests in New South Wales and Queensland, Australia.
+
+---
+
+[Hardenbergia comptoniana] EVIDENCE:
+- Hardenbergia comptoniana is a species of flowering plant in the pea family Fabaceae, native to Western Australia.
+
+---
+
+[Hardenbergia violacea] EVIDENCE:
+- ""H. monophylla"" is a species of flowering plant in the pea family Fabaceae, native to Australia from Queensland to Tasmania.
+
+---
+
+[Hardenbergia] EVIDENCE:
+- Hardenbergia is a small genus of leguminous vines from Australia.",not enough,
+100,5abbdfe655429931dba145be,1,Who developed the game with whom the man who created the C programming language was incorrectly cited as a co-author?,Bell Labs,Darwin (programming game); Dennis Ritchie,"[Darwin (programming game)]  (Dennis Ritchie is sometimes incorrectly cited as a co-author, but was not involved.)
+[Darwin (programming game)]  The game was developed at Bell Labs, and played on an IBM 7090 mainframe there.
+[Dennis Ritchie]  He created the C programming language and, with long-time colleague Ken Thompson, the Unix operating system.","[The C Programming Language] EVIDENCE:
+- The C Programming Language (sometimes termed K&R, after its authors' initials) is a computer programming book written by Brian Kernighan and Dennis Ritchie, the latter of whom originally designed and implemented the language, as well as co-designed the Unix operating system with which development of the language was closely intertwined.
+
+---
+
+[Toi (programming language)] EVIDENCE:
+- The language was designed and developed from the ground-up by Paul Longtine.
+
+---
+
+[D (programming language)] EVIDENCE:
+- Bright was joined in the design and development effort in 2007 by Andrei Alexandrescu.",not enough,
