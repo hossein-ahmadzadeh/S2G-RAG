@@ -8,6 +8,8 @@
     python s2g_team/a2_client.py --out a2_stub --questions 8 --parts stdio
     # only rebuild the table from the files in --out
     python s2g_team/a2_client.py --out runs/a2 --parts ""
+    # A3: the same loop with another search mode; the server needs E5_INDEX_DIR (see s2g_mcp/e5_search.py)
+    python s2g_team/a2_client.py --backend real --out runs/a3_e5 --questions 1000 --parts strict --mode e5
 
 All parts answer the first --questions questions of Task 1 and are compared with Task 1 (results/runs/..._full).
 
@@ -20,7 +22,7 @@ The row "runner against runner" needs no GPU: it compares the first judge texts 
 first judge call has the same input (Task 1 and Task 6, no extractor).
 
 Files in --out:
-    answers_<part>.jsonl   one line per question: answer, turns, task content, all judge texts, seconds
+    answers_<part>.jsonl   one line per question: answer, turns, task content, all judge texts, page ids seen, seconds
     calls_<part>.jsonl     one line per tool call: client ms and the server's compute_ms, wait_ms, batch_size
     batches_<part>.jsonl   the server's batch log
     a2.json, table_a1.md   Table A1, rebuilt from the files after every part
@@ -89,7 +91,7 @@ class TimedClient:
         return r
 
 
-async def client_loop(c, s2g, question, qid, dataset="hotpotqa", max_turns=4, k=6):
+async def client_loop(c, s2g, question, qid, dataset="hotpotqa", max_turns=4, k=6, mode="bm25"):
     """The loop of docs/mcp_tools.md for one question, keeping what parity compares.
 
     Same steps as main_batch: the judge speaks first (also on empty evidence), a "sufficient" at turn 0 still forces
@@ -112,27 +114,29 @@ async def client_loop(c, s2g, question, qid, dataset="hotpotqa", max_turns=4, k=
         if enough or turn == max_turns:
             break
         query = s2g.build_query_from_missing(question, gaps, dataset_name=dataset)
-        ids = [p["id"] for p in (await call("search", query=query, k=k, exclude=seen))["pages"]]
+        ids = [p["id"] for p in (await call("search", query=query, k=k, mode=mode, exclude=seen))["pages"]]
         seen += ids
         new = (await call("extract_evidence", question=question, page_ids=ids, gap_items=gaps))["evidence"]
         evidence = s2g.append_evidence_context(evidence, new)
         task = s2g.update_task_with_evidence(task, query, new)  # also holds the queries, as in Task 1
     answer = (await call("answer", task_content=task))["answer"]
-    return {"answer": s2g.normalize_answer(answer), "turns": turn + 1, "task": task, "judge_raw": judge_raw}
+    return {"answer": s2g.normalize_answer(answer), "turns": turn + 1, "task": task, "judge_raw": judge_raw,
+            "seen": seen}
 
 
-async def run_strict(c, s2g, refs, batch_size=8):
+async def run_strict(c, s2g, refs, mode, batch_size=8):
     rows = []
     for b, i in enumerate(range(0, len(refs), batch_size)):
         batch, t = refs[i:i + batch_size], time.perf_counter()
-        out = await strict_loop(c, s2g, [r["q"] for r in batch], b)
+        out = await strict_loop(c, s2g, [r["q"] for r in batch], b, mode=mode)
         seconds = round((time.perf_counter() - t) / len(batch), 2)  # the batch's time, shared
-        rows += [{"qid": r["id"], **{key: o[key] for key in COMPARED}, "seconds": seconds} for r, o in zip(batch, out)]
+        rows += [{"qid": r["id"], **{key: o[key] for key in COMPARED}, "seen": o["seen"], "seconds": seconds}
+                 for r, o in zip(batch, out)]
         print(f"[a2] strict batch {b + 1}: {len(rows)} of {len(refs)} questions", flush=True)
     return rows
 
 
-async def run_normal(c, s2g, refs, workers=8):
+async def run_normal(c, s2g, refs, mode, workers=8):
     """workers questions at a time on one shared client; a worker takes the next question when it is done."""
     todo, rows = collections.deque(refs), []
 
@@ -141,7 +145,7 @@ async def run_normal(c, s2g, refs, workers=8):
             ref, t = todo.popleft(), time.perf_counter()
             row = {"qid": ref["id"]}
             try:
-                row.update(await client_loop(c, s2g, ref["q"], ref["id"]))
+                row.update(await client_loop(c, s2g, ref["q"], ref["id"], mode=mode))
             except Exception as e:  # count it and go on
                 row["error"] = repr(e)
             row["seconds"] = round(time.perf_counter() - t, 2)
@@ -182,13 +186,13 @@ async def run_part(part, a, s2g, refs, judge_date=None):
     async with open_client(part, a, batch_log) as raw:
         c = TimedClient(raw, calls)
         t = time.perf_counter()
-        rows = await (run_strict(c, s2g, refs) if part == "strict" else run_normal(c, s2g, refs))
+        rows = await (run_strict(c, s2g, refs, a.mode) if part == "strict" else run_normal(c, s2g, refs, a.mode))
         seconds = time.perf_counter() - t
     write_jsonl(os.path.join(a.out, f"calls_{part}.jsonl"), calls)
     write_jsonl(os.path.join(a.out, f"answers_{part}.jsonl"), rows)
     with open(os.path.join(a.out, f"part_{part}.json"), "w", encoding="utf-8") as f:
         json.dump({"part": part, "backend": a.backend, "questions": len(refs), "seconds": round(seconds, 1),
-                   "judge_date": judge_date}, f)
+                   "judge_date": judge_date, "mode": a.mode}, f)
     print(f"[a2] {part}: {len(rows)} questions in {seconds:.1f} s, {sum('error' in r for r in rows)} errors", flush=True)
 
 
@@ -362,6 +366,8 @@ def main():
     p.add_argument("--parts", default="strict,normal,http", help=f"some of {','.join(PARTS)}; stdio alone with real models")
     p.add_argument("--reference", default=TASK1, help="runner run folder to compare with (default: Task 1)")
     p.add_argument("--port", type=int, default=8000)
+    p.add_argument("--mode", choices=["bm25", "e5", "hybrid"], default="bm25",
+                   help="search mode (A3); e5 and hybrid need E5_INDEX_DIR, see s2g_mcp/e5_search.py")
     p.add_argument("--judge_date", default=JUDGE_DATE,
                    help=f"real models: date in the judge prompt (default {JUDGE_DATE}, the day of Task 1); \"\" = today")
     sys.exit(0 if asyncio.run(run(p.parse_args())) else 1)
