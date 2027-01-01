@@ -1,0 +1,10 @@
+{
+  "name": "memory_plan",
+  "logits_to_keep": false,
+  "memory_test": true,
+  "longest_prompt_tokens": 827,
+  "longest_answer_tokens": 84,
+  "trained_tokens_prompt_plus_answer": 2069,
+  "ok": false,
+  "error": "out of memory: CUDA out of memory. Tried to allocate 1.96 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.37 GiB is free. Including non-PyTorch memory, this process has 13.19 GiB memory in use. Of the allocated memory 10.89 GiB is allocated by PyTorch, and 2.17 GiB is reserved by PyTorch but unallocated. I"
+}

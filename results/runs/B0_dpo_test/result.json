@@ -1,0 +1,203 @@
+{
+  "experiment": "b03_dpo_test",
+  "task": "B0.3 short DPO test",
+  "checks": {
+    "1 memory: the longest input fits": true,
+    "2 libraries: the DPO run finished, the loss is a number, every layer changed": true,
+    "3 JSON: at least 99% valid after DPO": true
+  },
+  "start_judge": "released (LoraCheckpoint)",
+  "beta": 0.1,
+  "learning_rate": 2e-05,
+  "grad_accum": 16,
+  "steps": 20,
+  "max_length": 2048,
+  "max_prompt_length": 1792,
+  "seed": 13,
+  "judge_date": "12 Dec 2026",
+  "logits_to_keep": true,
+  "memory": {
+    "plan": {
+      "name": "memory_plan",
+      "logits_to_keep": false,
+      "memory_test": true,
+      "longest_prompt_tokens": 827,
+      "longest_answer_tokens": 84,
+      "trained_tokens_prompt_plus_answer": 2069,
+      "ok": false,
+      "error": "out of memory: CUDA out of memory. Tried to allocate 1.96 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.37 GiB is free. Including non-PyTorch memory, this process has 13.19 GiB memory in use. Of the allocated memory 10.89 GiB is allocated by PyTorch, and 2.17 GiB is reserved by PyTorch but unallocated. I"
+    },
+    "keep": {
+      "name": "memory_keep",
+      "logits_to_keep": true,
+      "memory_test": true,
+      "longest_prompt_tokens": 827,
+      "longest_answer_tokens": 84,
+      "trained_tokens_prompt_plus_answer": 2069,
+      "ok": true,
+      "steps": 3,
+      "seconds": 42.8,
+      "seconds_per_pair": 14.28,
+      "peak_gib": 10.21,
+      "reserved_gib": 11.36,
+      "gpu_gib": 14.56,
+      "first_loss": 0.6937,
+      "last_loss": 0.4898,
+      "adapter_layers_changed": 196,
+      "adapter_layers": 196,
+      "log": [
+        {
+          "loss": 0.6937,
+          "grad_norm": 4.871847152709961,
+          "learning_rate": 2e-05,
+          "rewards/chosen": -0.0008865356794558465,
+          "rewards/rejected": 0.000217437744140625,
+          "rewards/accuracies": 0.0,
+          "rewards/margins": -0.0011039734818041325,
+          "logps/chosen": -69.88386535644531,
+          "logps/rejected": -79.9353256225586,
+          "logits/chosen": 1.1562694311141968,
+          "logits/rejected": 1.5572024583816528,
+          "epoch": 0.25,
+          "step": 1
+        },
+        {
+          "loss": 0.5965,
+          "grad_norm": 4.587080001831055,
+          "learning_rate": 1.3333333333333333e-05,
+          "rewards/chosen": 0.049939729273319244,
+          "rewards/rejected": -0.15380249917507172,
+          "rewards/accuracies": 1.0,
+          "rewards/margins": 0.20374223589897156,
+          "logps/chosen": -69.37560272216797,
+          "logps/rejected": -81.47552490234375,
+          "logits/chosen": 1.1500909328460693,
+          "logits/rejected": 1.55348539352417,
+          "epoch": 0.5,
+          "step": 2
+        },
+        {
+          "loss": 0.4898,
+          "grad_norm": 4.276503086090088,
+          "learning_rate": 6.666666666666667e-06,
+          "rewards/chosen": 0.11003494262695312,
+          "rewards/rejected": -0.3487869203090668,
+          "rewards/accuracies": 1.0,
+          "rewards/margins": 0.4588218629360199,
+          "logps/chosen": -68.77465057373047,
+          "logps/rejected": -83.42536926269531,
+          "logits/chosen": 1.1424453258514404,
+          "logits/rejected": 1.5481780767440796,
+          "epoch": 0.75,
+          "step": 3
+        },
+        {
+          "train_runtime": 30.3291,
+          "train_samples_per_second": 0.099,
+          "train_steps_per_second": 0.099,
+          "total_flos": 0.0,
+          "train_loss": 0.593326191107432,
+          "epoch": 0.75,
+          "step": 3
+        }
+      ]
+    }
+  },
+  "train": {
+    "name": "train",
+    "logits_to_keep": true,
+    "memory_test": false,
+    "longest_prompt_tokens": 827,
+    "longest_answer_tokens": 84,
+    "trained_tokens_prompt_plus_answer": 844,
+    "held_out_before": {
+      "eval_loss": 0.6931827068328857,
+      "eval_model_preparation_time": 0.0195,
+      "eval_runtime": 8.8339,
+      "eval_samples_per_second": 1.924,
+      "eval_steps_per_second": 1.924,
+      "eval_rewards/chosen": -2.478431269992143e-05,
+      "eval_rewards/rejected": 4.634857032215223e-05,
+      "eval_rewards/accuracies": 0.3529411852359772,
+      "eval_rewards/margins": -7.113287574611604e-05,
+      "eval_logps/chosen": -7.019090175628662,
+      "eval_logps/rejected": -13.63023853302002,
+      "eval_logits/chosen": 1.199439525604248,
+      "eval_logits/rejected": 1.094019889831543
+    },
+    "ok": true,
+    "steps": 20,
+    "seconds": 612.2,
+    "seconds_per_pair": 1.91,
+    "peak_gib": 7.38,
+    "reserved_gib": 9.18,
+    "gpu_gib": 14.56,
+    "first_loss": 0.6931,
+    "last_loss": 0.3991,
+    "adapter_layers_changed": 196,
+    "adapter_layers": 196
+  },
+  "probe": {
+    "released": {
+      "judge": "released",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 91.3,
+      "f1_enough_%": 87.0,
+      "says_enough_%": 33.3,
+      "wrong_enough": 13,
+      "wrong_not_enough": 13,
+      "gap_target_match_%": 59.9,
+      "string_booleans": 0,
+      "seconds": 280.5
+    },
+    "dpo_joined": {
+      "judge": "dpo_joined",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 80.3,
+      "f1_enough_%": 58.7,
+      "says_enough_%": 14.3,
+      "wrong_enough": 1,
+      "wrong_not_enough": 58,
+      "gap_target_match_%": 60.3,
+      "string_booleans": 0,
+      "seconds": 281.3
+    },
+    "dpo_two_step": {
+      "judge": "dpo_two_step",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 80.3,
+      "f1_enough_%": 58.7,
+      "says_enough_%": 14.3,
+      "wrong_enough": 1,
+      "wrong_not_enough": 58,
+      "gap_target_match_%": 60.3,
+      "string_booleans": 0,
+      "seconds": 287.3
+    }
+  },
+  "same_text_%": {
+    "joined = two step": 98.0,
+    "joined = released": 59.7
+  },
+  "gpu": [
+    "Tesla T4, 15360 MiB",
+    "Tesla T4, 15360 MiB"
+  ],
+  "versions": {
+    "torch": "2.9.1+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.18.0",
+    "accelerate": "1.12.0",
+    "datasets": "4.4.2",
+    "trl": "0.26.2"
+  },
+  "fork_branch": "main",
+  "fork_commit": "1f1a7d9b83dd3bb2f0c8f231b2e005088db03805",
+  "finished": "2026-12-29 00:34"
+}

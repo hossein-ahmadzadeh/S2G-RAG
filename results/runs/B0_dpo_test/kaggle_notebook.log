@@ -1,0 +1,103 @@
+6.9s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.9s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.9s 3 0.00s - to python to disable frozen modules.
+6.9s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.5s 7 0.00s - to python to disable frozen modules.
+7.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.6s 9 Tesla T4, 15360 MiB
+8.6s 10 Tesla T4, 15360 MiB
+8.6s 11 results: /kaggle/working/results/runs/b03_dpo_test
+9.8s 12 access OK: meta-llama/Llama-3.2-3B-Instruct
+9.8s 13 $ /usr/bin/python3 -m pip install -q uv
+13.8s 14 $ /usr/bin/python3 -m uv venv /tmp/s2g/venv_train --python 3.12 -q --clear
+14.4s 15 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv_train/bin/python torch==2.9.1 --index-url https://download.pytorch.org/whl/cu126
+57.2s 16 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv_train/bin/python --exclude-newer 2026-01-17T00:00:00Z transformers==4.57.6 peft==0.18.0 accelerate==1.12.0 datasets==4.4.2 trl==0.26.2 sentencepiece protobuf
+61.9s 17 {'torch': '2.9.1+cu126', 'transformers': '4.57.6', 'peft': '0.18.0', 'accelerate': '1.12.0', 'datasets': '4.4.2', 'trl': '0.26.2'}
+61.9s 18 $ git clone -q --depth 1 --branch main https://github.com/hossein-ahmadzadeh/S2G-RAG.git /tmp/s2g/repo
+70.5s 19 branch main | commit 1f1a7d9b83
+71.4s 20 Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+71.8s 21 Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:03,  2.31it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:03,  2.31it/s]
+98.0s 22 Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:03,  2.31it/s]Fetching 8 files:  38%|███▊      | 3/8 [00:26<00:49,  9.88s/it]Fetching 8 files: 100%|██████████| 8/8 [00:26<00:00,  3.35s/it]
+98.1s 23 base model: /tmp/s2g/hf/hub/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95
+98.1s 24 Fetching 8 files:  38%|███▊      | 3/8 [00:26<00:49,  9.88s/it]Fetching 8 files: 100%|██████████| 8/8 [00:26<00:00,  3.35s/it]
+98.1s 25 
+98.1s 26 Fetching 8 files:  38%|███▊      | 3/8 [00:26<00:49,  9.88s/it]Fetching 8 files: 100%|██████████| 8/8 [00:26<00:00,  3.35s/it]
+98.2s 27 train: 80 pairs, 17 questions, 19 with 'enough' chosen
+98.2s 28 held_out: 17 pairs, 4 questions, 8 with 'enough' chosen
+98.2s 29 {
+98.2s 30 "question": "Are both Tim McIlrath and Spike Slawson American punk rock musicians?",
+98.2s 31 "context": "[Tim McIlrath] EVIDENCE:\n- Timothy James \"Tim\" McIlrath (born November 3, 1978) is an American punk rock musician.\n- He is the lead singer, rhythm guitarist, songwriter and co-founder of the American punk rock band Rise Against.",
+98.2s 32 "label": false,
+98.2s 33 "chosen": "{\"sufficient\": false, \"gap_items\": [{\"category\": \"attribute\", \"target\": \"Spike Slawson\", \"slot\": \"national origin\", \"description\": \"Identify Spike Slawson's national origin as one side of the comparison with Tim McIlrath.\"}]}",
+98.2s 34 "rejected": "{\"sufficient\": true, \"gap_items\": []}"
+98.2s 35 }
+98.2s 36 written: /tmp/s2g/dpo_judge.py
+98.2s 37 [  1.5 min] GPU 0: start memory_plan
+98.2s 38 [  1.5 min] GPU 1: start memory_keep
+162.3s 39 [  2.6 min] GPU 0: end   memory_plan, exit 0, 1.1 min
+176.2s 40 [  2.8 min] GPU 1: end   memory_keep, exit 0, 1.3 min
+176.2s 41 plan {'ok': False, 'error': 'out of memory: CUDA out of memory. Tried to allocate 1.96 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.37 GiB is free. Including non-PyTorch memory, this process has 13.19 GiB memory in use. Of the allocated memory 10.89 GiB is allocated by PyTorch, and 2.17 GiB is reserved by PyTorch but unallocated. I', 'trained_tokens_prompt_plus_answer': 2069, 'peak_gib': None, 'reserved_gib': None, 'gpu_gib': None, 'seconds_per_pair': None}
+176.2s 42 keep {'ok': True, 'error': None, 'trained_tokens_prompt_plus_answer': 2069, 'peak_gib': 10.21, 'reserved_gib': 11.36, 'gpu_gib': 14.56, 'seconds_per_pair': 14.28}
+176.2s 43 the DPO run uses logits_to_keep = True
+176.2s 44 [  2.8 min] GPU 0: start train
+476.3s 45 [  7.8 min] GPU 0: train:  40%|████      | 8/20 [03:34<05:20, 26.70s/it]
+776.3s 46 [ 12.8 min] GPU 0: train:  90%|█████████ | 18/20 [08:19<00:55, 27.68s/it]
+822.3s 47 [ 13.6 min] GPU 0: end   train, exit 0, 10.8 min
+822.3s 48 step 1 {'loss': 0.6931, 'rewards/margins': 0.0, 'grad_norm': 1.312}
+822.3s 49 step 2 {'loss': 0.6903, 'rewards/margins': 0.0057, 'grad_norm': 1.4604}
+822.3s 50 step 3 {'loss': 0.6711, 'rewards/margins': 0.0448, 'grad_norm': 1.585}
+822.3s 51 step 4 {'loss': 0.6527, 'rewards/margins': 0.0834, 'grad_norm': 1.736}
+822.3s 52 step 5 {'loss': 0.6281, 'rewards/margins': 0.1364, 'grad_norm': 1.7708}
+822.3s 53 step 5 {'eval_loss': 0.6957, 'eval_rewards/accuracies': 0.5294, 'eval_rewards/margins': -0.0}
+822.3s 54 step 6 {'loss': 0.5971, 'rewards/margins': 0.2048, 'grad_norm': 1.5237}
+822.3s 55 step 7 {'loss': 0.5635, 'rewards/margins': 0.2833, 'grad_norm': 1.6455}
+822.3s 56 step 8 {'loss': 0.5523, 'rewards/margins': 0.319, 'grad_norm': 1.4884}
+822.3s 57 step 9 {'loss': 0.5479, 'rewards/margins': 0.3348, 'grad_norm': 1.425}
+822.3s 58 step 10 {'loss': 0.5691, 'rewards/margins': 0.3013, 'grad_norm': 1.3927}
+822.3s 59 step 10 {'eval_loss': 0.7124, 'eval_rewards/accuracies': 0.5294, 'eval_rewards/margins': -0.0027}
+822.3s 60 step 11 {'loss': 0.482, 'rewards/margins': 0.5107, 'grad_norm': 1.5296}
+822.3s 61 step 12 {'loss': 0.4369, 'rewards/margins': 0.616, 'grad_norm': 1.8307}
+822.3s 62 step 13 {'loss': 0.4843, 'rewards/margins': 0.505, 'grad_norm': 1.5813}
+822.3s 63 step 14 {'loss': 0.5553, 'rewards/margins': 0.3678, 'grad_norm': 1.5198}
+822.3s 64 step 15 {'loss': 0.4488, 'rewards/margins': 0.6385, 'grad_norm': 1.3338}
+822.3s 65 step 15 {'eval_loss': 0.7345, 'eval_rewards/accuracies': 0.5294, 'eval_rewards/margins': -0.0012}
+822.3s 66 step 16 {'loss': 0.4919, 'rewards/margins': 0.5444, 'grad_norm': 1.5015}
+822.3s 67 step 17 {'loss': 0.4095, 'rewards/margins': 0.7387, 'grad_norm': 1.5442}
+822.3s 68 step 18 {'loss': 0.4412, 'rewards/margins': 0.6673, 'grad_norm': 1.3698}
+822.3s 69 step 19 {'loss': 0.4275, 'rewards/margins': 0.702, 'grad_norm': 1.3497}
+822.3s 70 step 20 {'loss': 0.3991, 'rewards/margins': 0.7741, 'grad_norm': 1.5133}
+822.3s 71 step 20 {'eval_loss': 0.7465, 'eval_rewards/accuracies': 0.5294, 'eval_rewards/margins': -0.0023}
+822.3s 72 $ /tmp/s2g/venv_train/bin/python /tmp/s2g/join_adapters.py /tmp/s2g/repo/LoraCheckpoint /tmp/s2g/dpo/dpo_lora /tmp/s2g/joined_lora meta-llama/Llama-3.2-3B-Instruct
+824.3s 73 joined adapter: r 32 | layers 196
+824.7s 74 written: /tmp/s2g/judge_probe.py
+825.4s 75 [ 13.6 min] GPU 0: start released
+825.4s 76 [ 13.6 min] GPU 1: start dpo_joined
+1121.5s 77 [ 18.5 min] GPU 0: end   released, exit 0, 4.9 min
+1121.5s 78 [ 18.5 min] GPU 0: start dpo_two_step
+1123.4s 79 [ 18.6 min] GPU 1: end   dpo_joined, exit 0, 5.0 min
+1125.4s 80 [ 18.6 min] GPU 0: dpo_two_step:
+1423.5s 81 [ 23.6 min] GPU 0: end   dpo_two_step, exit 0, 5.0 min
+1423.5s 82 n  valid_json_%  parsed_by_system_%  accuracy_%  f1_enough_%  says_enough_%  wrong_enough  wrong_not_enough  gap_target_match_%  string_booleans  seconds
+1423.5s 83 judge
+1423.5s 84 released      300         100.0               100.0        91.3         87.0           33.3            13                13                59.9                0    280.5
+1423.5s 85 dpo_joined    300         100.0               100.0        80.3         58.7           14.3             1                58                60.3                0    281.3
+1423.5s 86 dpo_two_step  300         100.0               100.0        80.3         58.7           14.3             1                58                60.3                0    287.3
+1423.6s 87 peak GPU memory, longest input: {'plan': 'out of memory: CUDA out of memory. Tried to allocate 1.96 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.37 GiB is free. Including non-PyTorch memory, this process has 13.19 GiB memory in use. Of the allocated memory 10.89 GiB is allocated by PyTorch, and 2.17 GiB is reserved by PyTorch but unallocated. I', 'keep': 10.21} GiB of 14.56
+1423.6s 88 held-out before training: loss 0.6932 (must be about 0.693)
+1423.6s 89 same text: {'joined = two step': 98.0, 'joined = released': 59.7}
+1423.6s 90 speed: 1.91 s per pair, so 1,000 pairs x 2 epochs take about 1.1 h (short inputs, estimate)
+1423.6s 91 PASS | 1 memory: the longest input fits
+1423.6s 92 PASS | 2 libraries: the DPO run finished, the loss is a number, every layer changed
+1423.6s 93 PASS | 3 JSON: at least 99% valid after DPO
+1423.6s 94 B0.3 PASSED
+1423.6s 95 total time: 24 min
+1426.3s 96 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1426.3s 97 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1426.5s 98 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1426.5s 99 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1427.2s 100 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1427.3s 101 [NbConvertApp] Writing 66509 bytes to __notebook__.ipynb
+1429.8s 102 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1430.4s 103 [NbConvertApp] Writing 406146 bytes to __results__.html
