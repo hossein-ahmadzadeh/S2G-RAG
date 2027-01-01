@@ -1,0 +1,76 @@
+{
+  "decisions": 6324,
+  "hand_labels": 136,
+  "hand_labels_that_change_the_label": 36,
+  "decisions_with_a_pair": 2279,
+  "of_these_doubtful": 950,
+  "doubtful_kept": false,
+  "seed": 13,
+  "available_pairs": {
+    "train": {
+      "late_stop": 552,
+      "early_stop": 636,
+      "gap": 899
+    },
+    "held_out": {
+      "late_stop": 55,
+      "early_stop": 77,
+      "gap": 89
+    }
+  },
+  "splits": {
+    "train": {
+      "pairs": 1236,
+      "questions": 697,
+      "by_type_and_source": {
+        "late_stop": {
+          "sample": 276,
+          "correction": 136
+        },
+        "early_stop": {
+          "sample": 331,
+          "correction": 81
+        },
+        "gap": {
+          "sample": 412,
+          "correction": 0
+        }
+      },
+      "by_turn": {
+        "0": 159,
+        "1": 428,
+        "2": 285,
+        "3": 193,
+        "4": 171
+      },
+      "corrections_%": 17.6
+    },
+    "held_out": {
+      "pairs": 135,
+      "questions": 76,
+      "by_type_and_source": {
+        "late_stop": {
+          "sample": 29,
+          "correction": 16
+        },
+        "early_stop": {
+          "sample": 39,
+          "correction": 6
+        },
+        "gap": {
+          "sample": 45,
+          "correction": 0
+        }
+      },
+      "by_turn": {
+        "0": 14,
+        "1": 46,
+        "2": 35,
+        "3": 22,
+        "4": 18
+      },
+      "corrections_%": 16.3
+    }
+  },
+  "gap_hits": true
+}

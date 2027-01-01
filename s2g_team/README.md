@@ -13,6 +13,8 @@ Nothing in the authors' folders is edited. Everything of ours lives here.
 | `a2_client.py` | A2: the paper's loop as an MCP client. Parity with Task 1 (strict and normal batches) and ms per call for in-memory, stdio and HTTP: Table A1. |
 | `kaggle/a1_server.ipynb` | Runs these scripts on Kaggle. Choose `JOB` in cell 1. |
 | `b1_labels.py` | B1: labels for a mining run. Strict rule (a supporting sentence of every gold page in the evidence) and page rule, mixed decisions, 100 decisions for the hand check. |
+| `b2_pairs.py` | B2: preference pairs for DPO from the B1 decisions (early stop, late stop, useful gap). Balanced, at most 3 pairs per question and 30% written corrections, 10% of the questions held out. Doubtful labels are left out, hand labels replace the automatic ones. |
+| `kaggle/b2_gap_search.ipynb` | B2, step 1 on Kaggle (no GPU): searches BM25 with every gap, checks the replay against the mining run, then builds the pairs. |
 | `b4_replay.py` | B4: offline replay. Each judge answers B1's held-out decisions again, with no search: decision accuracy, early and late stops, valid JSON. Kaggle: `kaggle/b4_replay.ipynb`. Results: `results/runs/B4_replay/`. |
 | `tests/test_mcp_*.py` | CPU tests for the server, with fake models. |
 
