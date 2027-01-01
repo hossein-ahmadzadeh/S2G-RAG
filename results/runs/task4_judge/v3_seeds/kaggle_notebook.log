@@ -1,0 +1,145 @@
+7.9s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.9s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.9s 3 0.00s - to python to disable frozen modules.
+7.9s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.5s 7 0.00s - to python to disable frozen modules.
+8.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.6s 9 Tesla T4, 15360 MiB
+9.6s 10 Tesla T4, 15360 MiB
+9.6s 11 QUICK_TEST = False | results: /kaggle/working/results/runs/judge_v3_seeds
+10.7s 12 access OK: meta-llama/Llama-3.2-3B-Instruct
+10.7s 13 $ /usr/bin/python3 -m pip install -q uv
+15.4s 14 $ /usr/bin/python3 -m uv venv /tmp/s2g/venv_train --python 3.12 -q --clear
+15.9s 15 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv_train/bin/python torch==2.9.1 --index-url https://download.pytorch.org/whl/cu126
+59.2s 16 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv_train/bin/python --exclude-newer 2026-01-17T00:00:00Z transformers==4.57.6 peft==0.18.0 accelerate==1.12.0 datasets==4.4.2 trl==0.26.2 sentencepiece protobuf
+64.7s 17 {'torch': '2.9.1+cu126', 'transformers': '4.57.6', 'peft': '0.18.0', 'accelerate': '1.12.0', 'datasets': '4.4.2', 'trl': '0.26.2'}
+64.7s 18 $ git clone -q --depth 1 --branch main https://github.com/hossein-ahmadzadeh/S2G-RAG.git /tmp/s2g/repo
+76.5s 19 branch main | commit 0367c8003f
+76.5s 20 train: 3000 examples, 1000 enough, 2000 not enough
+76.5s 21 validation: 300 examples, 100 enough, 200 not enough
+77.4s 22 Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+77.7s 23 Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  3.81it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  3.81it/s]
+101.8s 24 Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  3.81it/s]Fetching 8 files:  38%|███▊      | 3/8 [00:24<00:45,  9.07s/it]Fetching 8 files: 100%|██████████| 8/8 [00:24<00:00,  3.07s/it]
+101.9s 25 base model: /tmp/s2g/hf/hub/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95
+101.9s 26 Fetching 8 files:  38%|███▊      | 3/8 [00:24<00:45,  9.07s/it]Fetching 8 files: 100%|██████████| 8/8 [00:24<00:00,  3.07s/it]
+101.9s 27 
+101.9s 28 Fetching 8 files:  38%|███▊      | 3/8 [00:24<00:45,  9.07s/it]Fetching 8 files: 100%|██████████| 8/8 [00:24<00:00,  3.07s/it]
+101.9s 29 --- authors
+101.9s 30 +++ v3_seed44
+101.9s 31 @@ -144,2 +144,16 @@
+101.9s 32 
+101.9s 33 +# ours: train with the prompt that inference/inference_bm25.py uses
+101.9s 34 +import ast as _ast, sys as _sys
+101.9s 35 +_sys.path.insert(0, '/tmp/s2g/repo')
+101.9s 36 +from utils.prompt_template import SUFF_SYSTEM_PROMPT as SYSTEM_PROMPT  # noqa: E402
+101.9s 37 +_tree = _ast.parse(open('/tmp/s2g/repo/inference/inference_bm25.py', encoding="utf-8").read())
+101.9s 38 +_tree.body = [n for n in _tree.body if isinstance(n, _ast.FunctionDef) and n.name == "build_suff_user_prompt"]
+101.9s 39 +assert len(_tree.body) == 1
+101.9s 40 +exec(compile(_tree, "inference_bm25.py", "exec"))
+101.9s 41 +
+101.9s 42 +
+101.9s 43 +def build_user_prompt(example):
+101.9s 44 +    return build_suff_user_prompt(example["question"], example["context"])
+101.9s 45 +
+101.9s 46 +
+101.9s 47 def main() -> None:
+101.9s 48 @@ -202,3 +216,3 @@
+101.9s 49 device_map="auto",
+101.9s 50 -        torch_dtype="auto",
+101.9s 51 +        torch_dtype="float16",  # ours: the T4 has no native bf16
+101.9s 52 )
+101.9s 53 @@ -207,2 +221,4 @@
+101.9s 54 
+101.9s 55 +    from transformers import set_seed
+101.9s 56 +    set_seed(44)  # ours: LoRA start values
+101.9s 57 model = get_peft_model(base_model, build_lora_config())
+101.9s 58 @@ -216,3 +232,5 @@
+101.9s 59 texts.append(format_example_to_text(example, tokenizer)["text"])
+101.9s 60 -        return {"text": texts}
+101.9s 61 +        mark = "<|start_header_id|>assistant<|end_header_id|>\n\n"  # ours: loss only on the judge's answer
+101.9s 62 +        cuts = [t.rindex(mark) + len(mark) for t in texts]
+101.9s 63 +        return {"prompt": [t[:c] for t, c in zip(texts, cuts)], "completion": [t[c:] for t, c in zip(texts, cuts)]}
+101.9s 64 
+101.9s 65 @@ -232,2 +250,3 @@
+101.9s 66 training_args = build_sft_config(args)
+101.9s 67 +    training_args.seed = 44  # ours: order and dropout
+101.9s 68 
+101.9s 69 
+101.9s 70 [  1.5 min] GPU 0: start v3_seed43
+101.9s 71 [  1.5 min] GPU 1: start v3_seed44
+402.0s 72 [  6.5 min] GPU 0: v3_seed43:   4%|▎         | 19/507 [04:09<1:48:36, 13.35s/it]
+402.0s 73 [  6.5 min] GPU 1: v3_seed44:   4%|▍         | 20/507 [04:16<1:48:11, 13.33s/it]
+702.0s 74 [ 11.5 min] GPU 0: v3_seed43:   8%|▊         | 43/507 [09:17<1:39:46, 12.90s/it]
+702.0s 75 [ 11.5 min] GPU 1: v3_seed44:   8%|▊         | 43/507 [09:15<1:38:41, 12.76s/it]
+1002.0s 76 [ 16.5 min] GPU 0: v3_seed43:  13%|█▎        | 66/507 [14:12<1:33:27, 12.71s/it]
+1002.0s 77 [ 16.5 min] GPU 1: v3_seed44:  13%|█▎        | 66/507 [14:15<1:36:06, 13.08s/it]
+1302.1s 78 [ 21.5 min] GPU 0: v3_seed43:  18%|█▊        | 89/507 [19:13<1:33:37, 13.44s/it]
+1302.1s 79 [ 21.5 min] GPU 1: v3_seed44:  18%|█▊        | 89/507 [19:10<1:28:46, 12.74s/it]
+1602.1s 80 [ 26.5 min] GPU 0: v3_seed43:  22%|██▏       | 112/507 [24:09<1:25:07, 12.93s/it]
+1602.1s 81 [ 26.5 min] GPU 1: v3_seed44:  22%|██▏       | 113/507 [24:19<1:23:28, 12.71s/it]
+1902.2s 82 [ 31.5 min] GPU 0: v3_seed43:  27%|██▋       | 136/507 [29:17<1:19:56, 12.93s/it]
+1902.2s 83 [ 31.5 min] GPU 1: v3_seed44:  27%|██▋       | 136/507 [29:18<1:23:34, 13.52s/it]
+2202.2s 84 [ 36.5 min] GPU 0: v3_seed43:  31%|███▏      | 159/507 [34:17<1:13:13, 12.63s/it]
+2202.2s 85 [ 36.5 min] GPU 1: v3_seed44:  32%|███▏      | 160/507 [34:19<1:11:44, 12.40s/it]
+2502.2s 86 [ 41.5 min] GPU 0: v3_seed43:  36%|███▌      | 182/507 [39:14<1:10:27, 13.01s/it]
+2502.2s 87 [ 41.5 min] GPU 1: v3_seed44:  36%|███▌      | 183/507 [39:07<1:08:15, 12.64s/it]
+2802.2s 88 [ 46.5 min] GPU 0: v3_seed43:  88%|████████▊ | 132/150 [01:10<00:08,  2.03it/s][A
+2802.2s 89 [ 46.5 min] GPU 1: v3_seed44:                                                  [A
+3102.3s 90 [ 51.5 min] GPU 0: v3_seed43:  44%|████▍     | 222/507 [49:15<1:05:39, 13.82s/it]
+3102.3s 91 [ 51.5 min] GPU 1: v3_seed44:  44%|████▍     | 223/507 [49:07<1:01:54, 13.08s/it]
+3402.3s 92 [ 56.5 min] GPU 0: v3_seed43:  48%|████▊     | 245/507 [54:12<54:36, 12.51s/it]
+3402.3s 93 [ 56.5 min] GPU 1: v3_seed44:  49%|████▊     | 246/507 [54:06<58:06, 13.36s/it]
+3702.3s 94 [ 61.5 min] GPU 0: v3_seed43:  53%|█████▎    | 268/507 [59:08<50:14, 12.61s/it]
+3702.3s 95 [ 61.5 min] GPU 1: v3_seed44:  53%|█████▎    | 270/507 [59:15<51:32, 13.05s/it]
+4002.4s 96 [ 66.5 min] GPU 0: v3_seed43:  58%|█████▊    | 292/507 [1:04:15<47:05, 13.14s/it]
+4002.4s 97 [ 66.5 min] GPU 1: v3_seed44:  58%|█████▊    | 294/507 [1:04:19<44:22, 12.50s/it]
+4302.4s 98 [ 71.5 min] GPU 0: v3_seed43:  62%|██████▏   | 315/507 [1:09:13<41:48, 13.06s/it]
+4302.4s 99 [ 71.5 min] GPU 1: v3_seed44:  63%|██████▎   | 317/507 [1:09:18<38:23, 12.13s/it]
+4602.4s 100 [ 76.5 min] GPU 0: v3_seed43:  67%|██████▋   | 339/507 [1:14:08<33:39, 12.02s/it]
+4602.4s 101 [ 76.5 min] GPU 1: v3_seed44:  67%|██████▋   | 340/507 [1:14:12<34:01, 12.23s/it]
+4902.5s 102 [ 81.5 min] GPU 0: v3_seed43:  72%|███████▏  | 363/507 [1:19:17<30:35, 12.75s/it]
+4902.5s 103 [ 81.5 min] GPU 1: v3_seed44:  72%|███████▏  | 363/507 [1:19:13<30:31, 12.72s/it]
+5202.5s 104 [ 86.5 min] GPU 0: v3_seed43:  76%|███████▌  | 385/507 [1:24:07<28:15, 13.89s/it]
+5202.5s 105 [ 86.5 min] GPU 1: v3_seed44:  76%|███████▋  | 387/507 [1:24:18<24:24, 12.21s/it]
+5502.6s 106 [ 91.5 min] GPU 0: v3_seed43:  79%|███████▉  | 402/507 [1:29:08<52:25, 29.95s/it]
+5502.6s 107 [ 91.5 min] GPU 1: v3_seed44:  80%|███████▉  | 404/507 [1:29:14<35:55, 20.92s/it]
+5802.6s 108 [ 96.6 min] GPU 0: v3_seed43:  84%|████████▍ | 425/507 [1:34:09<16:50, 12.33s/it]
+5802.6s 109 [ 96.6 min] GPU 1: v3_seed44:  84%|████████▍ | 427/507 [1:34:08<17:04, 12.81s/it]
+6102.6s 110 [101.6 min] GPU 0: v3_seed43:  88%|████████▊ | 448/507 [1:39:08<12:23, 12.60s/it]
+6102.6s 111 [101.6 min] GPU 1: v3_seed44:  89%|████████▉ | 451/507 [1:39:15<11:39, 12.49s/it]
+6402.7s 112 [106.6 min] GPU 0: v3_seed43:  93%|█████████▎| 472/507 [1:44:16<07:37, 13.07s/it]
+6402.7s 113 [106.6 min] GPU 1: v3_seed44:  93%|█████████▎| 474/507 [1:44:09<06:59, 12.70s/it]
+6702.7s 114 [111.6 min] GPU 0: v3_seed43:  98%|█████████▊| 495/507 [1:49:20<02:33, 12.80s/it]
+6702.7s 115 [111.6 min] GPU 1: v3_seed44:  98%|█████████▊| 498/507 [1:49:16<01:58, 13.17s/it]
+6816.7s 116 [113.5 min] GPU 1: end   v3_seed44, exit 0, 111.9 min
+6860.7s 117 [114.2 min] GPU 0: end   v3_seed43, exit 0, 112.6 min
+6860.8s 118 v3_seed43 | train (50, 0.5158) -> (500, 0.1966) | validation [(200, 0.3138068616390228), (400, 0.30860576033592224)]
+6860.8s 119 v3_seed44 | train (50, 0.4996) -> (500, 0.1919) | validation [(200, 0.3100305497646332), (400, 0.3032280504703522)]
+6860.8s 120 trained in 113 min. Compare with seed 42: train 0.523 -> 0.203, validation 0.312.
+6860.8s 121 written: /tmp/s2g/judge_probe.py
+6861.9s 122 [114.2 min] GPU 0: start test__v3_seed43
+6861.9s 123 [114.2 min] GPU 1: start test__v3_seed44
+7161.9s 124 [119.2 min] GPU 1: end   test__v3_seed44, exit 0, 5.0 min
+7161.9s 125 [119.2 min] GPU 0: test__v3_seed43: Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+7162.0s 126 [119.2 min] GPU 1: start test__released
+7165.9s 127 [119.3 min] GPU 0: end   test__v3_seed43, exit 0, 5.1 min
+7448.0s 128 [124.0 min] GPU 1: end   test__released, exit 0, 4.8 min
+7448.0s 129 n  valid_json_%  accuracy_%  f1_enough_%  says_enough_%  wrong_enough  wrong_not_enough  gap_target_match_%
+7448.0s 130 judge
+7448.0s 131 test__v3_seed43  300         100.0        92.0         87.8           32.0            10                14                60.0
+7448.0s 132 test__v3_seed44  300         100.0        92.3         88.3           32.3            10                13                62.1
+7448.0s 133 test__released   300         100.0        91.3         87.0           33.3            13                13                59.9
+7448.1s 134 test__v3_seed43: accuracy 92.0 against 91.3 for the released judge | {'only_ours_right': 6, 'only_released_right': 4, 'mcnemar_p': 0.7539}
+7448.1s 135 test__v3_seed44: accuracy 92.3 against 91.3 for the released judge | {'only_ours_right': 7, 'only_released_right': 4, 'mcnemar_p': 0.5488}
+7448.1s 136 seed 42 (earlier run): accuracy 90.3, F1 84.7
+7448.1s 137 total time: 124 min
+7451.3s 138 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+7451.3s 139 cells[i][c] = re.sub('\\\\\|', '|', cell)
+7451.5s 140 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+7451.5s 141 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+7452.3s 142 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+7452.4s 143 [NbConvertApp] Writing 57188 bytes to __notebook__.ipynb
+7455.0s 144 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+7455.6s 145 [NbConvertApp] Writing 392029 bytes to __results__.html

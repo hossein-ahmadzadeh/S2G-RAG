@@ -1,0 +1,79 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.16s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.04s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.36s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 8/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 16/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 24/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 32/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 40/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 48/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 56/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 64/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 72/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 80/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 88/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 96/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 104/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 112/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 120/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 128/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 136/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 144/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 152/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 160/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 168/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 176/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 184/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 192/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 200/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 208/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 216/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 224/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 232/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 240/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 248/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 256/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 264/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 272/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 280/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 288/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 296/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+dev__v2_prompt: 300/300
+{"judge": "dev__v2_prompt", "n": 300, "valid_json_%": 100.0, "parsed_by_system_%": 100.0, "accuracy_%": 88.3, "f1_enough_%": 82.4, "says_enough_%": 30.0, "wrong_enough": 8, "wrong_not_enough": 27, "gap_target_match_%": 54.6, "string_booleans": 0, "seconds": 255.9}

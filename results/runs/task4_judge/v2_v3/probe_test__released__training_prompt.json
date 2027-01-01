@@ -1,0 +1,14 @@
+{
+  "judge": "test__released__training_prompt",
+  "n": 300,
+  "valid_json_%": 81.0,
+  "parsed_by_system_%": 81.0,
+  "accuracy_%": 75.7,
+  "f1_enough_%": 49.0,
+  "says_enough_%": 14.3,
+  "wrong_enough": 8,
+  "wrong_not_enough": 65,
+  "gap_target_match_%": 61.5,
+  "string_booleans": 0,
+  "seconds": 265.3
+}

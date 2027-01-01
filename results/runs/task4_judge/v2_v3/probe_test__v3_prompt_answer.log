@@ -1,0 +1,79 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.33s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.55s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.82s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 8/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 16/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 24/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 32/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 40/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 48/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 56/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 64/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 72/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 80/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 88/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 96/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 104/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 112/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 120/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 128/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 136/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 144/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 152/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 160/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 168/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 176/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 184/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 192/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 200/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 208/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 216/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 224/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 232/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 240/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 248/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 256/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 264/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 272/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 280/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 288/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 296/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_prompt_answer: 300/300
+{"judge": "test__v3_prompt_answer", "n": 300, "valid_json_%": 100.0, "parsed_by_system_%": 100.0, "accuracy_%": 90.3, "f1_enough_%": 84.7, "says_enough_%": 29.7, "wrong_enough": 9, "wrong_not_enough": 20, "gap_target_match_%": 63.4, "string_booleans": 0, "seconds": 277.7}

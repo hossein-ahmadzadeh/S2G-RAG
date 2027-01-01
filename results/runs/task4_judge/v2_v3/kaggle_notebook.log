@@ -1,0 +1,164 @@
+8.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.8s 3 0.00s - to python to disable frozen modules.
+8.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.4s 7 0.00s - to python to disable frozen modules.
+9.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.6s 9 Tesla T4, 15360 MiB
+10.6s 10 Tesla T4, 15360 MiB
+10.6s 11 QUICK_TEST = False | results: /kaggle/working/results/runs/judge_v2_v3
+11.8s 12 access OK: meta-llama/Llama-3.2-3B-Instruct
+11.8s 13 $ /usr/bin/python3 -m pip install -q uv
+16.6s 14 $ /usr/bin/python3 -m uv venv /tmp/s2g/venv_train --python 3.12 -q --clear
+17.2s 15 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv_train/bin/python torch==2.9.1 --index-url https://download.pytorch.org/whl/cu126
+57.6s 16 $ /usr/bin/python3 -m uv pip install -q --python /tmp/s2g/venv_train/bin/python --exclude-newer 2026-01-17T00:00:00Z transformers==4.57.6 peft==0.18.0 accelerate==1.12.0 datasets==4.4.2 trl==0.26.2 sentencepiece protobuf
+60.3s 17 {'torch': '2.9.1+cu126', 'transformers': '4.57.6', 'peft': '0.18.0', 'accelerate': '1.12.0', 'datasets': '4.4.2', 'trl': '0.26.2'}
+60.4s 18 $ git clone -q --depth 1 --branch main https://github.com/hossein-ahmadzadeh/S2G-RAG.git /tmp/s2g/repo
+72.1s 19 branch main | commit 0367c8003f
+72.1s 20 train: 3000 examples, 1000 enough, 2000 not enough
+72.1s 21 validation: 300 examples, 100 enough, 200 not enough
+73.2s 22 Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+73.5s 23 Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  3.72it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  3.72it/s]
+98.4s 24 Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  3.72it/s]Fetching 8 files:  38%|███▊      | 3/8 [00:25<00:46,  9.37s/it]Fetching 8 files: 100%|██████████| 8/8 [00:25<00:00,  3.17s/it]
+98.5s 25 base model: /tmp/s2g/hf/hub/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95
+98.5s 26 Fetching 8 files:  38%|███▊      | 3/8 [00:25<00:46,  9.37s/it]Fetching 8 files: 100%|██████████| 8/8 [00:25<00:00,  3.17s/it]
+98.5s 27 
+98.5s 28 Fetching 8 files:  38%|███▊      | 3/8 [00:25<00:46,  9.37s/it]Fetching 8 files: 100%|██████████| 8/8 [00:25<00:00,  3.17s/it]
+98.5s 29 --- authors
+98.5s 30 +++ v3_prompt_answer
+98.5s 31 @@ -144,2 +144,16 @@
+98.5s 32 
+98.5s 33 +# ours: train with the prompt that inference/inference_bm25.py uses
+98.5s 34 +import ast as _ast, sys as _sys
+98.5s 35 +_sys.path.insert(0, '/tmp/s2g/repo')
+98.5s 36 +from utils.prompt_template import SUFF_SYSTEM_PROMPT as SYSTEM_PROMPT  # noqa: E402
+98.5s 37 +_tree = _ast.parse(open('/tmp/s2g/repo/inference/inference_bm25.py', encoding="utf-8").read())
+98.5s 38 +_tree.body = [n for n in _tree.body if isinstance(n, _ast.FunctionDef) and n.name == "build_suff_user_prompt"]
+98.5s 39 +assert len(_tree.body) == 1
+98.5s 40 +exec(compile(_tree, "inference_bm25.py", "exec"))
+98.5s 41 +
+98.5s 42 +
+98.5s 43 +def build_user_prompt(example):
+98.5s 44 +    return build_suff_user_prompt(example["question"], example["context"])
+98.5s 45 +
+98.5s 46 +
+98.5s 47 def main() -> None:
+98.5s 48 @@ -202,3 +216,3 @@
+98.5s 49 device_map="auto",
+98.5s 50 -        torch_dtype="auto",
+98.5s 51 +        torch_dtype="float16",  # ours: the T4 has no native bf16
+98.5s 52 )
+98.5s 53 @@ -216,3 +230,5 @@
+98.5s 54 texts.append(format_example_to_text(example, tokenizer)["text"])
+98.5s 55 -        return {"text": texts}
+98.5s 56 +        mark = "<|start_header_id|>assistant<|end_header_id|>\n\n"  # ours: loss only on the judge's answer
+98.5s 57 +        cuts = [t.rindex(mark) + len(mark) for t in texts]
+98.5s 58 +        return {"prompt": [t[:c] for t, c in zip(texts, cuts)], "completion": [t[c:] for t, c in zip(texts, cuts)]}
+98.5s 59 
+98.5s 60 
+98.5s 61 [  1.5 min] GPU 0: start v2_prompt
+98.5s 62 [  1.5 min] GPU 1: start v3_prompt_answer
+398.6s 63 [  6.5 min] GPU 0: v2_prompt:   4%|▍         | 22/507 [04:22<1:38:36, 12.20s/it]
+398.6s 64 [  6.5 min] GPU 1: v3_prompt_answer:   4%|▍         | 20/507 [04:11<1:46:41, 13.14s/it]
+698.6s 65 [ 11.5 min] GPU 0: v2_prompt:   9%|▉         | 46/507 [09:14<1:30:31, 11.78s/it]
+698.6s 66 [ 11.5 min] GPU 1: v3_prompt_answer:   8%|▊         | 43/507 [09:15<1:41:03, 13.07s/it]
+998.6s 67 [ 16.5 min] GPU 0: v2_prompt:  14%|█▍        | 70/507 [14:15<1:33:53, 12.89s/it]
+998.6s 68 [ 16.5 min] GPU 1: v3_prompt_answer:  13%|█▎        | 66/507 [14:22<1:36:46, 13.17s/it]
+1298.8s 69 [ 21.5 min] GPU 0: v2_prompt:  19%|█▊        | 95/507 [19:19<1:24:38, 12.33s/it]
+1298.8s 70 [ 21.5 min] GPU 1: v3_prompt_answer:  17%|█▋        | 88/507 [19:12<1:31:06, 13.05s/it]
+1598.7s 71 [ 26.5 min] GPU 0: v2_prompt:  24%|██▎       | 120/507 [24:23<1:19:53, 12.39s/it]
+1598.7s 72 [ 26.5 min] GPU 1: v3_prompt_answer:  22%|██▏       | 111/507 [24:15<1:26:24, 13.09s/it]
+1898.7s 73 [ 31.5 min] GPU 0: v2_prompt:  28%|██▊       | 144/507 [29:15<1:15:22, 12.46s/it]
+1898.7s 74 [ 31.5 min] GPU 1: v3_prompt_answer:  26%|██▋       | 134/507 [29:19<1:21:36, 13.13s/it]
+2198.7s 75 [ 36.5 min] GPU 0: v2_prompt:  33%|███▎      | 169/507 [34:17<1:01:31, 10.92s/it]
+2198.7s 76 [ 36.5 min] GPU 1: v3_prompt_answer:  31%|███       | 157/507 [34:21<1:17:27, 13.28s/it]
+2498.8s 77 [ 41.5 min] GPU 0: v2_prompt:  38%|███▊      | 193/507 [39:15<1:06:03, 12.62s/it]
+2498.8s 78 [ 41.5 min] GPU 1: v3_prompt_answer:  36%|███▌      | 180/507 [39:20<1:11:17, 13.08s/it]
+2798.8s 79 [ 46.5 min] GPU 0: v2_prompt:  42%|████▏     | 212/507 [44:19<1:02:17, 12.67s/it]
+2798.8s 80 [ 46.5 min] GPU 1: v3_prompt_answer:  42%|████▏     | 63/150 [00:33<00:45,  1.92it/s][A
+3098.8s 81 [ 51.5 min] GPU 0: v2_prompt:  47%|████▋     | 237/507 [49:21<53:14, 11.83s/it]
+3098.8s 82 [ 51.5 min] GPU 1: v3_prompt_answer:  43%|████▎     | 219/507 [49:19<1:04:51, 13.51s/it]
+3398.9s 83 [ 56.5 min] GPU 0: v2_prompt:  51%|█████▏    | 261/507 [54:16<50:56, 12.42s/it]
+3398.9s 84 [ 56.5 min] GPU 1: v3_prompt_answer:  48%|████▊     | 242/507 [54:15<56:46, 12.85s/it]
+3698.9s 85 [ 61.5 min] GPU 0: v2_prompt:  56%|█████▋    | 286/507 [59:17<44:00, 11.95s/it]
+3698.9s 86 [ 61.5 min] GPU 1: v3_prompt_answer:  52%|█████▏    | 265/507 [59:23<52:43, 13.07s/it]
+3998.9s 87 [ 66.5 min] GPU 0: v2_prompt:  61%|██████▏   | 311/507 [1:04:24<39:49, 12.19s/it]
+3998.9s 88 [ 66.5 min] GPU 1: v3_prompt_answer:  57%|█████▋    | 288/507 [1:04:20<45:05, 12.36s/it]
+4298.9s 89 [ 71.5 min] GPU 0: v2_prompt:  66%|██████▌   | 335/507 [1:09:20<35:08, 12.26s/it]
+4299.0s 90 [ 71.5 min] GPU 1: v3_prompt_answer:  61%|██████    | 310/507 [1:09:13<43:53, 13.37s/it]
+4599.0s 91 [ 76.5 min] GPU 0: v2_prompt:  71%|███████   | 359/507 [1:14:13<31:00, 12.57s/it]
+4599.0s 92 [ 76.5 min] GPU 1: v3_prompt_answer:  66%|██████▌   | 333/507 [1:14:18<38:18, 13.21s/it]
+4899.0s 93 [ 81.5 min] GPU 0: v2_prompt:  76%|███████▌  | 384/507 [1:19:19<23:54, 11.66s/it]
+4899.0s 94 [ 81.5 min] GPU 1: v3_prompt_answer:  70%|███████   | 356/507 [1:19:20<32:53, 13.07s/it]
+5199.1s 95 [ 86.5 min] GPU 0: v2_prompt:  79%|███████▉  | 402/507 [1:24:21<50:05, 28.63s/it]
+5199.1s 96 [ 86.5 min] GPU 1: v3_prompt_answer:  75%|███████▍  | 378/507 [1:24:16<29:16, 13.61s/it]
+5499.1s 97 [ 91.5 min] GPU 0: v2_prompt:  84%|████████▍ | 426/507 [1:29:13<16:02, 11.88s/it]
+5499.1s 98 [ 91.5 min] GPU 1: v3_prompt_answer:  19%|█▊        | 28/150 [00:14<01:02,  1.96it/s][A
+5799.1s 99 [ 96.5 min] GPU 0: v2_prompt:  89%|████████▉ | 451/507 [1:34:18<11:18, 12.11s/it]
+5799.1s 100 [ 96.5 min] GPU 1: v3_prompt_answer:  82%|████████▏ | 417/507 [1:34:13<19:08, 12.76s/it]
+6099.2s 101 [101.5 min] GPU 0: v2_prompt:  94%|█████████▎| 475/507 [1:39:15<06:51, 12.85s/it]
+6099.2s 102 [101.5 min] GPU 1: v3_prompt_answer:  87%|████████▋ | 440/507 [1:39:17<14:22, 12.87s/it]
+6399.2s 103 [106.5 min] GPU 0: v2_prompt:  99%|█████████▉| 501/507 [1:44:23<01:10, 11.81s/it]
+6399.2s 104 [106.5 min] GPU 1: v3_prompt_answer:  91%|█████████▏| 463/507 [1:44:18<09:40, 13.19s/it]
+6471.2s 105 [107.7 min] GPU 0: end   v2_prompt, exit 0, 106.2 min
+6699.2s 106 [111.5 min] GPU 1: v3_prompt_answer:  96%|█████████▌| 486/507 [1:49:23<04:29, 12.82s/it]
+6965.2s 107 [115.9 min] GPU 1: end   v3_prompt_answer, exit 0, 114.4 min
+6965.3s 108 v2_prompt | train (50, 1.1154) -> (500, 0.6083) | validation [(200, 0.687422513961792), (400, 0.6674351096153259)]
+6965.3s 109 v3_prompt_answer | train (50, 0.5231) -> (500, 0.2026) | validation [(200, 0.3121810555458069), (400, 0.3116494119167328)]
+6965.3s 110 trained in 114 min. The losses of v2 and v3 cannot be compared: they count different tokens.
+6965.3s 111 written: /tmp/s2g/judge_probe.py
+6968.0s 112 Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 3000 examples [00:00, 149467.39 examples/s]
+6968.2s 113 Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 3000 examples [00:00, 149467.39 examples/s]
+6968.2s 114 
+6968.2s 115 Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 3000 examples [00:00, 149467.39 examples/s]
+6968.5s 116 held-out examples: 300 (some of their questions also appear in the training part, at another turn)
+6970.1s 117 first judge (v1): /kaggle/input/notebooks/hosseinahmadzadeh/s2g-our-judge-backup/s2g-our-judge
+6970.1s 118 [116.0 min] GPU 0: start dev__v2_prompt
+6970.1s 119 [116.0 min] GPU 1: start dev__v3_prompt_answer
+7242.1s 120 [120.5 min] GPU 0: end   dev__v2_prompt, exit 0, 4.5 min
+7242.1s 121 [120.5 min] GPU 0: start test__v2_prompt
+7264.1s 122 [120.9 min] GPU 1: end   dev__v3_prompt_answer, exit 0, 4.9 min
+7264.1s 123 [120.9 min] GPU 1: start test__v3_prompt_answer
+7270.1s 124 [121.0 min] GPU 0: test__v2_prompt: Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+7270.1s 125 [121.0 min] GPU 1: test__v3_prompt_answer: Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+7520.2s 126 [125.2 min] GPU 0: end   test__v2_prompt, exit 0, 4.6 min
+7520.2s 127 [125.2 min] GPU 0: start test__released
+7556.2s 128 [125.8 min] GPU 1: end   test__v3_prompt_answer, exit 0, 4.9 min
+7556.2s 129 [125.8 min] GPU 1: start test__released__training_prompt
+7570.2s 130 [126.0 min] GPU 0: test__released: Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+7570.2s 131 [126.0 min] GPU 1: test__released__training_prompt: Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+7798.2s 132 [129.8 min] GPU 0: end   test__released, exit 0, 4.6 min
+7798.2s 133 [129.8 min] GPU 0: start test__v1
+7836.2s 134 [130.4 min] GPU 1: end   test__released__training_prompt, exit 0, 4.7 min
+7836.2s 135 [130.4 min] GPU 1: start test__v1__training_prompt
+7870.2s 136 [131.0 min] GPU 0: test__v1: Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+7870.2s 137 [131.0 min] GPU 1: test__v1__training_prompt: Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+8082.2s 138 [134.5 min] GPU 0: end   test__v1, exit 0, 4.7 min
+8120.2s 139 [135.2 min] GPU 1: end   test__v1__training_prompt, exit 0, 4.7 min
+8120.3s 140 n  valid_json_%  accuracy_%  f1_enough_%  says_enough_%  wrong_enough  wrong_not_enough  gap_target_match_%
+8120.3s 141 judge
+8120.3s 142 dev__v2_prompt                   300         100.0        88.3         82.4           30.0             8                27                54.6
+8120.3s 143 dev__v3_prompt_answer            300         100.0        93.3         90.7           35.0             8                12                61.2
+8120.3s 144 test__v2_prompt                  300         100.0        86.7         78.0           27.3            11                29                56.1
+8120.3s 145 test__v3_prompt_answer           300         100.0        90.3         84.7           29.7             9                20                63.4
+8120.3s 146 test__released                   300         100.0        91.3         87.0           33.3            13                13                59.9
+8120.3s 147 test__released__training_prompt  300          81.0        75.7         49.0           14.3             8                65                61.5
+8120.3s 148 test__v1                         300         100.0        84.3         72.2           23.0             8                39                56.8
+8120.3s 149 test__v1__training_prompt        300         100.0        87.3         78.9           26.7             9                29                57.6
+8120.3s 150 chosen on the held-out part of train: v3_prompt_answer
+8120.3s 151 test__v2_prompt: accuracy 86.7 against 91.3 for the released judge | {'only_ours_right': 8, 'only_released_right': 22, 'mcnemar_p': 0.0161}
+8120.3s 152 test__v3_prompt_answer: accuracy 90.3 against 91.3 for the released judge | {'only_ours_right': 5, 'only_released_right': 8, 'mcnemar_p': 0.5811}
+8120.3s 153 test__released__training_prompt: accuracy 75.7 against 91.3 for the released judge | {'only_ours_right': 6, 'only_released_right': 53, 'mcnemar_p': 0.0}
+8120.3s 154 test__v1: accuracy 84.3 against 91.3 for the released judge | {'only_ours_right': 9, 'only_released_right': 30, 'mcnemar_p': 0.0011}
+8120.3s 155 test__v1__training_prompt: accuracy 87.3 against 91.3 for the released judge | {'only_ours_right': 10, 'only_released_right': 22, 'mcnemar_p': 0.0501}
+8120.3s 156 total time: 135 min
+8123.3s 157 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+8123.3s 158 cells[i][c] = re.sub('\\\\\|', '|', cell)
+8123.5s 159 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+8123.5s 160 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+8124.3s 161 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+8124.3s 162 [NbConvertApp] Writing 62394 bytes to __notebook__.ipynb
+8126.8s 163 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+8127.4s 164 [NbConvertApp] Writing 400654 bytes to __results__.html

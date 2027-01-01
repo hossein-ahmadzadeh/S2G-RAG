@@ -1,0 +1,88 @@
+{
+  "experiment": "judge_training_ours",
+  "task": "T4 judge SFT",
+  "quick_test": false,
+  "base_model": "meta-llama/Llama-3.2-3B-Instruct",
+  "data": "data/hotpotqa_lora/train.jsonl",
+  "n_examples": 3000,
+  "validation_ratio": 0.1,
+  "epochs": 3,
+  "learning_rate": 0.0001,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "max_length": 2048,
+  "seed": 42,
+  "precision": "float16 base, fp16 mixed precision",
+  "train_minutes": 107.5,
+  "first_train_loss": 1.109,
+  "last_train_loss": 0.6148,
+  "validation_loss": [
+    [
+      200,
+      0.6950716972351074
+    ],
+    [
+      400,
+      0.6754224896430969
+    ]
+  ],
+  "probe": [
+    {
+      "judge": "ours",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 84.3,
+      "f1_enough_%": 72.2,
+      "says_enough_%": 23.0,
+      "wrong_enough": 8,
+      "wrong_not_enough": 39,
+      "gap_target_match_%": 56.2,
+      "string_booleans": 0,
+      "seconds": 270.6
+    },
+    {
+      "judge": "released",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 91.3,
+      "f1_enough_%": 87.0,
+      "says_enough_%": 33.3,
+      "wrong_enough": 13,
+      "wrong_not_enough": 13,
+      "gap_target_match_%": 59.9,
+      "string_booleans": 0,
+      "seconds": 265.0
+    },
+    {
+      "judge": "untrained",
+      "n": 300,
+      "valid_json_%": 99.0,
+      "parsed_by_system_%": 99.0,
+      "accuracy_%": 68.3,
+      "f1_enough_%": 9.5,
+      "says_enough_%": 1.7,
+      "wrong_enough": 0,
+      "wrong_not_enough": 95,
+      "gap_target_match_%": 16.5,
+      "string_booleans": 0,
+      "seconds": 401.4
+    }
+  ],
+  "gpu": [
+    "Tesla T4, 15360 MiB",
+    "Tesla T4, 15360 MiB"
+  ],
+  "versions": {
+    "torch": "2.9.1+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.18.0",
+    "accelerate": "1.12.0",
+    "datasets": "4.4.2",
+    "trl": "0.26.2"
+  },
+  "fork_branch": "main",
+  "fork_commit": "0367c8003fdcc986f54e2e72d6720e3c9ac94e1b",
+  "finished": "2026-12-24 19:54"
+}
