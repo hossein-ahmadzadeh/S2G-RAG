@@ -1,0 +1,7 @@
+--- authors
++++ ours
+@@ -202,3 +202,3 @@
+         device_map="auto",
+-        torch_dtype="auto",
++        torch_dtype="float16",  # ours: the T4 has no native bf16
+     )

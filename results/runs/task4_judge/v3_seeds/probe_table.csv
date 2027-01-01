@@ -1,0 +1,4 @@
+judge,n,valid_json_%,parsed_by_system_%,accuracy_%,f1_enough_%,says_enough_%,wrong_enough,wrong_not_enough,gap_target_match_%,string_booleans,seconds
+test__v3_seed43,300,100.0,100.0,92.0,87.8,32.0,10,14,60.0,0,287.6
+test__v3_seed44,300,100.0,100.0,92.3,88.3,32.3,10,13,62.1,0,283.1
+test__released,300,100.0,100.0,91.3,87.0,33.3,13,13,59.9,0,270.9

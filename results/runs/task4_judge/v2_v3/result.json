@@ -1,0 +1,285 @@
+{
+  "experiment": "judge_v2_v3",
+  "task": "T4 judge SFT, second try",
+  "quick_test": false,
+  "base_model": "meta-llama/Llama-3.2-3B-Instruct",
+  "changes": {
+    "v2_prompt": "inference prompt in training",
+    "v3_prompt_answer": "inference prompt, loss only on the answer"
+  },
+  "epochs": 3,
+  "learning_rate": 0.0001,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "max_length": 2048,
+  "seed": 42,
+  "validation_ratio": 0.1,
+  "train_minutes": 114.4,
+  "loss": {
+    "v2_prompt": {
+      "train": [
+        [
+          50,
+          1.1154
+        ],
+        [
+          100,
+          0.768
+        ],
+        [
+          150,
+          0.7168
+        ],
+        [
+          200,
+          0.6954
+        ],
+        [
+          250,
+          0.6692
+        ],
+        [
+          300,
+          0.6661
+        ],
+        [
+          350,
+          0.6561
+        ],
+        [
+          400,
+          0.6261
+        ],
+        [
+          450,
+          0.6217
+        ],
+        [
+          500,
+          0.6083
+        ]
+      ],
+      "validation": [
+        [
+          200,
+          0.687422513961792
+        ],
+        [
+          400,
+          0.6674351096153259
+        ]
+      ]
+    },
+    "v3_prompt_answer": {
+      "train": [
+        [
+          50,
+          0.5231
+        ],
+        [
+          100,
+          0.3897
+        ],
+        [
+          150,
+          0.3874
+        ],
+        [
+          200,
+          0.3146
+        ],
+        [
+          250,
+          0.2794
+        ],
+        [
+          300,
+          0.2886
+        ],
+        [
+          350,
+          0.2598
+        ],
+        [
+          400,
+          0.2034
+        ],
+        [
+          450,
+          0.1877
+        ],
+        [
+          500,
+          0.2026
+        ]
+      ],
+      "validation": [
+        [
+          200,
+          0.3121810555458069
+        ],
+        [
+          400,
+          0.3116494119167328
+        ]
+      ]
+    }
+  },
+  "chosen_on_dev": "v3_prompt_answer",
+  "probe": [
+    {
+      "judge": "dev__v2_prompt",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 88.3,
+      "f1_enough_%": 82.4,
+      "says_enough_%": 30.0,
+      "wrong_enough": 8,
+      "wrong_not_enough": 27,
+      "gap_target_match_%": 54.6,
+      "string_booleans": 0,
+      "seconds": 255.9
+    },
+    {
+      "judge": "dev__v3_prompt_answer",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 93.3,
+      "f1_enough_%": 90.7,
+      "says_enough_%": 35.0,
+      "wrong_enough": 8,
+      "wrong_not_enough": 12,
+      "gap_target_match_%": 61.2,
+      "string_booleans": 0,
+      "seconds": 276.8
+    },
+    {
+      "judge": "test__v2_prompt",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 86.7,
+      "f1_enough_%": 78.0,
+      "says_enough_%": 27.3,
+      "wrong_enough": 11,
+      "wrong_not_enough": 29,
+      "gap_target_match_%": 56.1,
+      "string_booleans": 0,
+      "seconds": 262.1
+    },
+    {
+      "judge": "test__v3_prompt_answer",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 90.3,
+      "f1_enough_%": 84.7,
+      "says_enough_%": 29.7,
+      "wrong_enough": 9,
+      "wrong_not_enough": 20,
+      "gap_target_match_%": 63.4,
+      "string_booleans": 0,
+      "seconds": 277.7
+    },
+    {
+      "judge": "test__released",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 91.3,
+      "f1_enough_%": 87.0,
+      "says_enough_%": 33.3,
+      "wrong_enough": 13,
+      "wrong_not_enough": 13,
+      "gap_target_match_%": 59.9,
+      "string_booleans": 0,
+      "seconds": 262.3
+    },
+    {
+      "judge": "test__released__training_prompt",
+      "n": 300,
+      "valid_json_%": 81.0,
+      "parsed_by_system_%": 81.0,
+      "accuracy_%": 75.7,
+      "f1_enough_%": 49.0,
+      "says_enough_%": 14.3,
+      "wrong_enough": 8,
+      "wrong_not_enough": 65,
+      "gap_target_match_%": 61.5,
+      "string_booleans": 0,
+      "seconds": 265.3
+    },
+    {
+      "judge": "test__v1",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 84.3,
+      "f1_enough_%": 72.2,
+      "says_enough_%": 23.0,
+      "wrong_enough": 8,
+      "wrong_not_enough": 39,
+      "gap_target_match_%": 56.8,
+      "string_booleans": 0,
+      "seconds": 268.6
+    },
+    {
+      "judge": "test__v1__training_prompt",
+      "n": 300,
+      "valid_json_%": 100.0,
+      "parsed_by_system_%": 100.0,
+      "accuracy_%": 87.3,
+      "f1_enough_%": 78.9,
+      "says_enough_%": 26.7,
+      "wrong_enough": 9,
+      "wrong_not_enough": 29,
+      "gap_target_match_%": 57.6,
+      "string_booleans": 0,
+      "seconds": 270.1
+    }
+  ],
+  "against_released": {
+    "test__v2_prompt": {
+      "only_ours_right": 8,
+      "only_released_right": 22,
+      "mcnemar_p": 0.0161
+    },
+    "test__v3_prompt_answer": {
+      "only_ours_right": 5,
+      "only_released_right": 8,
+      "mcnemar_p": 0.5811
+    },
+    "test__released__training_prompt": {
+      "only_ours_right": 6,
+      "only_released_right": 53,
+      "mcnemar_p": 0.0
+    },
+    "test__v1": {
+      "only_ours_right": 9,
+      "only_released_right": 30,
+      "mcnemar_p": 0.0011
+    },
+    "test__v1__training_prompt": {
+      "only_ours_right": 10,
+      "only_released_right": 22,
+      "mcnemar_p": 0.0501
+    }
+  },
+  "gpu": [
+    "Tesla T4, 15360 MiB",
+    "Tesla T4, 15360 MiB"
+  ],
+  "versions": {
+    "torch": "2.9.1+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.18.0",
+    "accelerate": "1.12.0",
+    "datasets": "4.4.2",
+    "trl": "0.26.2"
+  },
+  "fork_branch": "main",
+  "fork_commit": "0367c8003fdcc986f54e2e72d6720e3c9ac94e1b",
+  "finished": "2026-12-25 02:06"
+}

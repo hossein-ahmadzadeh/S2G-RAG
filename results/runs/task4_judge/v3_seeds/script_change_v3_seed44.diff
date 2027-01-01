@@ -1,0 +1,40 @@
+--- authors
++++ v3_seed44
+@@ -144,2 +144,16 @@
+ 
++# ours: train with the prompt that inference/inference_bm25.py uses
++import ast as _ast, sys as _sys
++_sys.path.insert(0, '/tmp/s2g/repo')
++from utils.prompt_template import SUFF_SYSTEM_PROMPT as SYSTEM_PROMPT  # noqa: E402
++_tree = _ast.parse(open('/tmp/s2g/repo/inference/inference_bm25.py', encoding="utf-8").read())
++_tree.body = [n for n in _tree.body if isinstance(n, _ast.FunctionDef) and n.name == "build_suff_user_prompt"]
++assert len(_tree.body) == 1
++exec(compile(_tree, "inference_bm25.py", "exec"))
++
++
++def build_user_prompt(example):
++    return build_suff_user_prompt(example["question"], example["context"])
++
++
+ def main() -> None:
+@@ -202,3 +216,3 @@
+         device_map="auto",
+-        torch_dtype="auto",
++        torch_dtype="float16",  # ours: the T4 has no native bf16
+     )
+@@ -207,2 +221,4 @@
+ 
++    from transformers import set_seed
++    set_seed(44)  # ours: LoRA start values
+     model = get_peft_model(base_model, build_lora_config())
+@@ -216,3 +232,5 @@
+             texts.append(format_example_to_text(example, tokenizer)["text"])
+-        return {"text": texts}
++        mark = "<|start_header_id|>assistant<|end_header_id|>\n\n"  # ours: loss only on the judge's answer
++        cuts = [t.rindex(mark) + len(mark) for t in texts]
++        return {"prompt": [t[:c] for t, c in zip(texts, cuts)], "completion": [t[c:] for t, c in zip(texts, cuts)]}
+ 
+@@ -232,2 +250,3 @@
+     training_args = build_sft_config(args)
++    training_args.seed = 44  # ours: order and dropout
+ 

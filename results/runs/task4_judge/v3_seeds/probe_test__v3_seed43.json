@@ -1,0 +1,14 @@
+{
+  "judge": "test__v3_seed43",
+  "n": 300,
+  "valid_json_%": 100.0,
+  "parsed_by_system_%": 100.0,
+  "accuracy_%": 92.0,
+  "f1_enough_%": 87.8,
+  "says_enough_%": 32.0,
+  "wrong_enough": 10,
+  "wrong_not_enough": 14,
+  "gap_target_match_%": 60.0,
+  "string_booleans": 0,
+  "seconds": 287.6
+}

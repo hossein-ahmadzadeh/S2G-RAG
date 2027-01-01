@@ -1,0 +1,79 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.84s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.35s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.57s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 8/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 16/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 24/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 32/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 40/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 48/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 56/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 64/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 72/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 80/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 88/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 96/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 104/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 112/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 120/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 128/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 136/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 144/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 152/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 160/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 168/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 176/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 184/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 192/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 200/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 208/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 216/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 224/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 232/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 240/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 248/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 256/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 264/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 272/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 280/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 288/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 296/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v1: 300/300
+{"judge": "test__v1", "n": 300, "valid_json_%": 100.0, "parsed_by_system_%": 100.0, "accuracy_%": 84.3, "f1_enough_%": 72.2, "says_enough_%": 23.0, "wrong_enough": 8, "wrong_not_enough": 39, "gap_target_match_%": 56.8, "string_booleans": 0, "seconds": 268.6}

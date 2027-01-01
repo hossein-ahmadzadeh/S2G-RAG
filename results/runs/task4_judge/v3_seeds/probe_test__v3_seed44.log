@@ -1,0 +1,79 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.20s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.07s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.39s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 8/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 16/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 24/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 32/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 40/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 48/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 56/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 64/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 72/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 80/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 88/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 96/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 104/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 112/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 120/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 128/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 136/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 144/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 152/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 160/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 168/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 176/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 184/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 192/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 200/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 208/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 216/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 224/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 232/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 240/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 248/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 256/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 264/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 272/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 280/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 288/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 296/300
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+test__v3_seed44: 300/300
+{"judge": "test__v3_seed44", "n": 300, "valid_json_%": 100.0, "parsed_by_system_%": 100.0, "accuracy_%": 92.3, "f1_enough_%": 88.3, "says_enough_%": 32.3, "wrong_enough": 10, "wrong_not_enough": 13, "gap_target_match_%": 62.1, "string_booleans": 0, "seconds": 283.1}

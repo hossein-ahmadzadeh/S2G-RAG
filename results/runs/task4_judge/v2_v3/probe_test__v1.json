@@ -1,0 +1,14 @@
+{
+  "judge": "test__v1",
+  "n": 300,
+  "valid_json_%": 100.0,
+  "parsed_by_system_%": 100.0,
+  "accuracy_%": 84.3,
+  "f1_enough_%": 72.2,
+  "says_enough_%": 23.0,
+  "wrong_enough": 8,
+  "wrong_not_enough": 39,
+  "gap_target_match_%": 56.8,
+  "string_booleans": 0,
+  "seconds": 268.6
+}
